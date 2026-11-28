@@ -105,6 +105,7 @@ translate_each_file会调用ollama_translate_v2文件。通过修改ollama_trans
 
 刻风雫
 SeaP1
+时间&回廊~
 
 ### 免责声明
 
