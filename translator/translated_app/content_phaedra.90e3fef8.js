@@ -5970,7 +5970,7 @@
             : output(
                 "启动硬光束带，让闪耀肉棒在她脸上显现",
               ),
-          output("."),
+          output("。"),
           output("\n\n"),
           e >= 0
             ? output(
@@ -6770,7 +6770,7 @@
               : output(
                   "已经解除，让你可以进入星舰的非必要区域",
                 ),
-            output("."),
+            output("。"),
             1 !== flags.KIHAN_GYNOID_QUEST_HACKED_REACTOR_LOCKDOWN
               ? addButton(
                   0,
@@ -6797,7 +6797,7 @@
                 )
               : window.kihanReputation() >= 10
                 ? output("，同时向你送出飞吻，又眨了眨眼。")
-                : output("."),
+                : output("。"),
             addButton(
               e,
               "赛恩",
@@ -8042,7 +8042,7 @@
                           xn ||
                             (xn = (0, et.Z)([
                               "",
-                              "the radglow reels back its tentacles to whip at you. ",
+                              "辐光怪向后收紧触手，准备抽打你。",
                             ])),
                           e.isTripped()
                             ? "它试图利用你毫无防备的姿势，"
@@ -14525,7 +14525,7 @@
                 output(
                   "，而你用[pc.cumColor][pc.cumNoun]涂满了她的头发",
                 )),
-          output("."),
+          output("。"),
           output(
             "\n\n几分钟后，你的身体终于停止扭动，而塞勒涅依然" +
               (t
@@ -15157,7 +15157,7 @@
             output(
               "，欢快地用你的[pc.milkFlavor][pc.milkNoun]灌满她小巧的乳房",
             ),
-          output("."),
+          output("。"),
           output(
             "\n\n<i>“唔，你的身体真甜美，宠物。我们不会把你玩坏得太厉害，”</i>她顽皮坏笑道。女主人调笑过后，用双臂环住你的脖子，在紧密拥抱中将自己的嘴唇锁上[pc.lips]。她丰腴的双腿顺滑缠住[pc.hips]，而主人粗糙的双手则牢牢握住你的喉咙与头，为即将到来的粗暴撞击摆好姿势。",
           ),
@@ -15173,7 +15173,7 @@
             output(
               "，以超乎自然的热切从中挤出美味[pc.milkNoun]",
             ),
-          output("."),
+          output("。"),
           output(
             "\n\n没过多久，女主人便将整根鸡巴插进你的[pc.vagina " +
               o +
@@ -18394,7 +18394,7 @@
                   "结果她以有力而粗暴的动作挑起你的直肠快感后，你很快便不知羞耻地失败了|结果她那有力而粗暴的动作再次将你彻底征服",
                 ),
               output(
-                "." +
+                "。" +
                   (pc.hasCock()
                     ? "现在，你能感觉到她兴奋的热度摩擦着前列腺，仅仅一瞬接触就让肌肉在高潮中收紧，引得你的新首领发出一声带着喘息的轻笑。"
                     : ""),
@@ -19172,7 +19172,7 @@
             : output(
                 "你的[pc.knotBallsHilt " + e + "]在她下巴处停住",
               ),
-          output("."),
+          output("。"),
           output(
             "\n\n现在好戏开场了：你以毫不松懈的节奏操她的脸，",
           ),
@@ -19185,7 +19185,7 @@
                   e +
                   "]的挺刺都会换来一个湿漉漉的吻",
               ),
-          output("."),
+          output("。"),
           output("\n\n"),
           pc.cocks[e].cLength() >= 16 &&
             output(
@@ -19223,7 +19223,7 @@
             pc.balls > 0
               ? output("浓精" + (pc.balls > 1 ? "⁠" : ""))
               : output("蓄积已久的种子"),
-            output(".")),
+            output("。")),
           output(
             "而狂奔穿越荒原。你细细思量，差点当场射出来。那条深喉像爱人的手抚摸脸颊般揉弄着你",
           ),
@@ -19231,7 +19231,7 @@
             output(
               "，而你棒身上密布的凸点则将她彻底刷洗一遍",
             ),
-          output("."),
+          output("。"),
           output(
             "\n\n猛压 - 你把全身重量都倾向她，将她的喉咙砸成永久精液桶。你让她不断作呕，翻白的双眼明确宣告了投降！",
           ),
@@ -20637,7 +20637,7 @@
                   output(
                     "琪罗很快便会提醒你这一点：她把你拉进胸口哄你入睡，并在打起瞌睡时轻声说道：<i>“爱你，天使，”</i>",
                   ),
-            output(".")),
+            output("。")),
           processTime(180 + rand(60)),
           (days += 21 + rand(7)),
           badEnd());
@@ -21497,7 +21497,7 @@
                   )
                 : pc.isCrotchExposedByArmor()
                   ? output(
-                      " [pc.isCrotchExposedByArmor| pull his face down towards your crotch, forcing him to smell[pc.hasCock| the[pc.cockRange 0 5.1 10 14| cute|| raging| massive] bulge on] your [pc.lowerUndergarment].",
+                      "[pc.isCrotchExposedByArmor|把他的脸拉向你的胯部，逼他嗅闻你[pc.hasCock|[pc.cockRange 0 5.1 10 14|可爱||怒胀|硕大]的隆起]的[pc.lowerUndergarment]。",
                     )
                   : output(
                       "打开裆部护片，再把他的脸拉下来，强迫他嗅闻[pc.isCrotchExposedByLowerUndergarment|你的[pc.hasCock| [pc.multiCocks]| [pc.vaginas]]。|[pc.hasCock|[pc.cockRange 0 5.1 10 14|可爱的||怒胀的|巨大的]隆起在]你的[pc.lowerUndergarment]上。]",
@@ -28678,7 +28678,7 @@
                                 "，让骚穴[pc.hasVaginas|们]摩擦[beheA.hisHer]搏动的睾丸，同时用[pc.cupRange flat A|[pc.chest]|[pc.breasts]]取悦[beheA.hisHer]肉棒",
                               ),
                               pc.hasBackGenitals() && output("和触手"),
-                              output(".")),
+                              output("。")),
                           pc.hasTailCock()
                             ? (output(
                                 "。为了彻底摧毁[beheA.hisHer]理智，你用[pc.tailCocks]猛烈抽插[beheA.isHerm|她的G点[pc.hasTails|们]|他的前列腺]，让[beheA.himHer]高潮得比平常猛烈、持久数倍；即使[beheA.hisHer]",
@@ -28748,7 +28748,7 @@
                                 output(
                                   "[pc.hasTailCock|并]喷遍[beheA.isHerm|她的巨乳|他的宽厚胸肌]",
                                 ),
-                            output("."))
+                            output("。"))
                           : (pc.hasCock()
                               ? output(
                                   "[pc.hasTailCock|并]喷遍[beheA.isHerm|她的巨乳|他的宽厚胸肌]",
@@ -28756,7 +28756,7 @@
                               : output(
                                   "[pc.hasBackGenitals|[pc.hasTailCock| and] all over[beheA.isHerm| her huge breasts| his huge pecs]",
                                 ),
-                            output(".")),
+                            output("。")),
                         (pc.hasVagina() || pc.hasTailCunt()) && output("那些"));
                     } else
                       (pc.hasVagina() || pc.hasTailCunt()) && output(" ⁠");
@@ -28813,7 +28813,7 @@
             output(
               "；[beheA.hisHer]睾丸缩小到不足原来的五分之一[pc.hasTailCunt|，而你的尾穴[pc.hasTails|们]在吸吮太用力的位置留下了一个个吻痕]。[pc.hasTailCock|你的种液[pc.cumVol 0 1000|缓缓渗出|喷涌而出][beheA.isHerm|她的骚穴[pc.hasTails|们]|他原本未经人事的屁股]，而你已经拔出了尾巴鸡巴[pc.hasTails|们]。]你敢说这个[beheA.isHerm|双性巨兽|雄性]从此再也无法满足于普通性爱——任何事物、任何人都永远无法像你一样满足[beheA.himHer]",
             ),
-          output("."),
+          output("。"),
           output(
             "\n\n你身上自然也沾满怪兽精液。部分意识很想陪巨兽打个盹，但你还有地方要去，而且没人知道这只生物在[beheA.heShe]醒来后会如何反应。就连你的性爱耐力也存在极限" +
               (pc.hasPerk("Amazonian Endurance")
@@ -31102,7 +31102,7 @@
           ),
           1 === pc.vaginas[0].clits
             ? output("，而且还额外长出了一颗阴蒂！")
-            : output("."),
+            : output("。"),
           output(
             "\n\n<b>你现在有两个一模一样的阴部了！</b>看来你的伴侣以后得拿出双倍耐力，毕竟有两个阴部等着满足；又或者，你可以再多找几个伴侣？真叫人纠结...",
           ),
@@ -31376,7 +31376,7 @@
               : "F" === flags.BEHEMOTH_BABY_GENDERS[2]
                 ? output("女孩")
                 : output("双性孩子")),
-          output("."),
+          output("。"),
           output(
             "\n\n你趁机" +
               (pc.isLactating()
@@ -31989,7 +31989,7 @@
                 (output(
                   "".concat(
                     yt.m.numToText(e),
-                    " extra inches, give or take. A layer of craggy, [pc.scaleColor] scales cover the entirety of your arms, from your hands to your shoulders; and strangely, you can feel through them, almost as if it were skin. Along the outer sides of your arms, some of the scales have elongated into the shape of short, rocky-looking ‘spikes’. The more prominent spikes are located on your elbows and right below your shoulders, though they’re not long or sharp enough to cause real harm. Probably.",
+                    "英寸左右。粗砺的[pc.scaleColor]鳞片覆盖双臂，从手掌一直延伸到肩膀；奇怪的是，你能透过鳞片感受触碰，仿佛那就是皮肤。手臂外侧有些鳞片拉长成短小、岩石般的“尖刺”。最显眼的尖刺位于肘部与肩膀下方，不过还没长到足以造成真正伤害的长度或锋利程度。大概吧。",
                   ),
                 ),
                   output(
@@ -32134,7 +32134,7 @@
                   output(
                     "\n\n你的巨兽尾巴硕大而强健，从根部到末端都覆盖着一层粗糙的[pc.scaleColor]鳞片。上方排列着一列岩石般的短刺，腹面却意外地光秃，只有坚韧的皮革提供保护。它连接肛门的根部附近触摸起来颇为色情" +
                       (pc.IQ() < 50
-                        ? "."
+                        ? "。"
                         : "；你猜这应该与阴部神经相连。"),
                   ),
                   (pc.analVirgin && pc.vaginalVirgin) ||
@@ -34520,11 +34520,11 @@
                             pT ||
                               (pT = (0, et.Z)([
                                 "",
-                                " break",
-                                " off the eye contact just in time, closing ",
-                                " eyes and averting ",
-                                " head. The sensation of scorching wind rushes past ",
-                                " closed-off passions, leaving nothing more debilitating than tingles of excitement. <i>Resisted!</i>",
+                                "挣",
+                                "脱离目光接触，好在动作及时；",
+                                "闭上双眼，把",
+                                "头扭开。炽热狂风掠过",
+                                "封闭起来的激情，最后只留下令人兴奋的酥麻。<i>抵抗成功！</i>",
                               ])),
                             yt.m.capitalize(e.getCombatName(), !1),
                             e.isPlural || e.isPlayer() ? "" : "⁠",
@@ -34603,8 +34603,8 @@
                                 wT ||
                                   (wT = (0, et.Z)([
                                     "",
-                                    " duck",
-                                    " just in time, avoiding the perilous strike!",
+                                    "俯身",
+                                    "及时躲过这危险的一击！",
                                   ])),
                                 yt.m.capitalize(e.getCombatName(), !1),
                                 e.isPlural || e.isPlayer() ? "" : "⁠",
@@ -34676,7 +34676,7 @@
                                       (vT = (0, et.Z)([
                                         "",
                                         " ",
-                                        " surrounded by hissing, burning acid!",
+                                        "被嘶嘶作响、不断灼烧的酸液包围！",
                                       ])),
                                     yt.m.capitalize(a.getCombatName(), !1),
                                     a.isPlural || a.isPlayer() ? "⁠" : "⁠",
@@ -34712,8 +34712,8 @@
                                 AT ||
                                   (AT = (0, et.Z)([
                                     "",
-                                    " dodge",
-                                    " out of the blast zone!",
+                                    "闪身",
+                                    "避开了爆炸区域！",
                                   ])),
                                 yt.m.capitalize(a.getCombatName(), !1),
                                 a.isPlural || a.isPlayer() ? "" : "⁠",
@@ -34747,9 +34747,9 @@
                             IT ||
                               (IT = (0, et.Z)([
                                 "",
-                                " tr",
-                                " to back away, but the nimble acrobat twists in midair, reversing her spin and buying an extra couple feet of reach for her strike. The boot cracks against ",
-                                " head like a thunderbolt!",
+                                "⁠",
+                                "后退，但敏捷的杂技演员在半空扭转身体，反向旋转，为这一击又争取到几英尺的攻击距离。那只靴子如雷霆般砸中",
+                                "的头部！",
                               ])),
                             yt.m.capitalize(e.getCombatName(), !1),
                             e.isPlural || e.isPlayer() ? "尝试" : "尝试",
@@ -34783,8 +34783,8 @@
                             YT ||
                               (YT = (0, et.Z)([
                                 "",
-                                " dive",
-                                " to the side, avoiding the acrobatic rush just in time!",
+                                "猛冲",
+                                "向一旁，千钧一发地避开那记杂技般的冲撞！",
                               ])),
                             yt.m.capitalize(e.getCombatName(), !1),
                             e.isPlural || e.isPlayer() ? "" : "⁠",
@@ -34864,9 +34864,9 @@
                             HT ||
                               (HT = (0, et.Z)([
                                 "",
-                                " avoid",
-                                " the blast and hear",
-                                " it crackle against a tree some distance behind.",
+                                "躲过",
+                                "爆炸，并听见",
+                                "它在远处的一棵树上噼啪炸响。",
                               ])),
                             yt.m.capitalize(e.getCombatName(), !1),
                             e.isPlural || e.isPlayer() ? "" : "⁠",
@@ -35316,8 +35316,8 @@
                                 _T ||
                                   (_T = (0, et.Z)([
                                     "",
-                                    " shift",
-                                    " aside at the last moment, dodging the pernicious payload!",
+                                    "一下挪动",
+                                    "，在最后一刻闪到一旁，避开这枚恶毒弹药！",
                                   ])),
                                 yt.m.capitalize(e.getCombatName(), !1),
                                 e.isPlural || e.isPlayer() ? "" : "⁠",
@@ -35330,10 +35330,10 @@
                                   (GT = (0, et.Z)([
                                     "",
                                     " ",
-                                    " tempted to try sucking the venom out, but before ",
-                                    " can even try, the effects kick in. ",
-                                    " heartbeat races fast enough to fill ",
-                                    " ears with pounding lust",
+                                    "很想试着把毒液吸出来，可还没等",
+                                    "付诸行动，毒效便发作了。",
+                                    "的心跳快得让",
+                                    "耳中尽是欲火般的轰鸣",
                                   ])),
                                 yt.m.capitalize(e.getCombatName(), !1),
                                 e.isPlural || e.isPlayer() ? "⁠" : "⁠",
@@ -38932,7 +38932,7 @@
                 "支付1万",
                 "".concat(
                   qH.toLocaleString(),
-                  " credits is a steep price for transport, but if you fly around enough, maybe it’ll be worth it. Maybe it’ll be worth it regardless.\n\nMaybe.",
+                  "信用点作为交通费着实昂贵，但如果经常飞来飞去，也许确实值得。或许无论如何都值得。\n\n也许吧。",
                 ),
                 "<b>费用：</b>".concat(qH.toLocaleString(), "信用点"),
               )
@@ -39144,7 +39144,7 @@
                   : output(
                       "以一种愉悦而色情的方式。骑得够久，你就会像个彻头彻尾的荡妇一样射得满座都是。.",
                     ),
-              output("."),
+              output("。"),
               pc.exhibitionism() >= 66 &&
                 pc.libido() >= 66 &&
                 output(
@@ -39154,7 +39154,7 @@
                 "\n\n盖尔点点头，以轻松得令人怀疑她也觉醒了灵能力量的杂技动作跃上摩托前座" +
                   (pc.characterClass === GLOBAL.CLASS_PSION
                     ? "——或许是另一个动能操控者？"
-                    : ".") +
+                    : "。") +
                   "。她回头看你，头部触须随之晃动，说道：<i>“快来，别吊我胃口。”</i>她伸手拍了拍身后的长座椅，上面缀满各种尺寸与样式的皮带和卡扣。<i>“鲁米还在等我们...”</i>她目光飘远，舔了舔嘴唇，胸前那对嘴也噘了起来。",
               ),
               output(
@@ -39200,7 +39200,7 @@
               ),
               (pc.lust() >= 75 || pc.libido() >= 66) &&
                 output("，尤其是你高潮时那声幸福的尖叫"),
-              output("."),
+              output("。"),
               (pc.lust() >= 75 || pc.libido() >= 66) &&
                 pc.hasGenitals() &&
                 (pc.hasVagina() &&
@@ -39220,7 +39220,7 @@
                         ? "，把你的[pc.cum]射进空中，由风裹挟着洒落在下方地面"
                         : "，让困在装备里的[pc.cumNoun]四处泛滥"),
                   ),
-                output("."),
+                output("。"),
                 (e = !0))),
             e || (t = !0))
           : 1 === o
@@ -39326,7 +39326,7 @@
                       ? "。很高兴这次不会有人朝你开火"
                       : ""),
                 ),
-              output("."))
+              output("。"))
             : output(
                 "盖尔把车停进两块较大飞船残骸之间的凹处；残骸上仍能正常工作的炮塔警戒般来回摆动，显然正在放哨。只要拉米和盖尔还活着，就没人能偷走这个宝贝。",
               ),
@@ -40573,7 +40573,7 @@
               pc.isErect()
                 ? output("，早已硬得像铁，骄傲地挺立着")
                 : output("，此刻正顺利硬起"),
-              output("."))
+              output("。"))
             : output("伸手释放你的[pc.multiCocks]。"),
           output(" <i>“我大老远给盖尔带了份点心。”</i>"),
           output("\n\n"),
@@ -40687,7 +40687,7 @@
                       (pc.cumQ() >= 1e4 ? "大量" : "") +
                       "先液",
                   ));
-              (output("."),
+              (output("。"),
                 o < 20
                   ? (output("\n\n"),
                     output(
@@ -40763,7 +40763,7 @@
                     (output(
                       "的先走液不断渗出，但当她自信微笑着离开时，你仍能感觉双唇紧密环住[pc.cock]，开始再次下滑，舌头像上次一样扭动；然而盖尔实际正坐在脚跟上，像淘气的猫般朝你微笑，舔去唇上残留。她的手安抚般停在[pc.thigh]上，嗓音再次回到脑海。\n\n\t\t<i>还记得灵能力量吗？我猜你会喜欢一边填满其他嘴，一边持续感受这张嘴的动作。</i>盖尔扭动肩膀，让胸前两张已经流涎的嘴朝你摇晃。<i>你可以操它们，两个都操，前后相接".concat(
                         1 === pc.cockTotal()
-                          ? "."
+                          ? "。"
                           : "，也可以同时进行，随你选择。",
                         "。不用哪怕一秒放弃我第一对甜美嘴唇，也能体验口交中的嘴操。</i>盖尔俯身，将食指插进一张乳头嘴，不断向外撑开，直到滑腻粉红的内部完全显露，召唤你将其填满。<i>你会喜欢的。</i>",
                       ),
@@ -42019,7 +42019,7 @@
                             "勃起一路攀升，最终挺成一根完全硬挺、剧烈搏动的肉棒",
                           ),
                         ),
-                    output("."))
+                    output("。"))
                   : output(
                       (0, it.zI)(
                         ex ||
@@ -42074,7 +42074,7 @@
                   : pc.isMischievous()
                     ? output("露出恶棍般的笑容")
                     : output("眼中燃烧着钢铁般的欲望"),
-                output("."),
+                output("。"),
                 output("\n\n"),
                 output(
                   (0, it.zI)(
@@ -42115,7 +42115,7 @@
                             "勃起一路攀升，最终挺成一根完全硬挺、剧烈搏动的肉棒",
                           ),
                         ),
-                    output("."))
+                    output("。"))
                   : output(
                       (0, it.zI)(
                         ix ||
@@ -42235,10 +42235,10 @@
                 (0, it.zI)(
                   gx ||
                     (gx = (0, et.Z)([
-                      "ore lube is always a bonus. You twist off the cap",
-                      ". Then it’s Gayll’s turn. You step behind her harness-spread legs and examine the flushed lips of her cunt, already shining with a coat of her own ardor. The fragrance of her need tickles your",
+                      "多些润滑总是好事。你拧开瓶盖",
+                      "。接下来轮到盖尔。你走到她被束具撑开的双腿后方，端详着她泛红的阴唇；那里早已因自身欲火而覆上一层亮泽。她迫切渴望的气息撩拨着你的",
                       "",
-                      ".\n\n\t\t\t<i>“Flood me.”</i>",
+                      "。\n\n\t\t\t<i>“把我灌满。”</i>",
                     ])),
                   pc.isTaur()
                     ? "，俯身钻到桶状身体下方，把一大团液体挤到[pc.cockNoun]上"
@@ -42912,9 +42912,9 @@
                   (0, it.zI)(
                     Mx ||
                       (Mx = (0, et.Z)([
-                        "Your [pc.butt] clenches, softly bouncing against the tabletop when your [pc.hips] jump back at Gayll’s face. <i>“Ah!”</i> Pleasure-gasps won’t stop coming out of you.\n\n\t\tOn the other side of the shop, Rummi bites her knuckle. Her feathers ruffle as she squirms, no doubt sliding her giant cock around on a tide of all the precum she’s making from watching her girlfriend work you over.\n\n\t\t<i>One more,</i> Gayll teases while planting gentle smooch after gentle smooch on your [pc.clit]. <i>You can hold on for one more, right?</i>\n\n\t\tYour mouth opens. So does Gayll’s. Her tongue spears through your gates with firm intent, this time higher, rubbing against the tender spots along the uppermost curvature of your vagina’s channel, finding the spongiest, most sensitive spots to slither back and forth against. It curves around the whole top half like a snowboarder on a pipe, left first, then back out. Then the nuka’s muscular massager plunges back in, it curves right, thrusting through the echo of a corkscrew.\n\n\t\tWhat few thoughts you managed to gather shatter apart under the tripled assault. One low, one high, and a corkscrew twisting through and against both of the others. Her tongue feels like it’s feathering your G-spots. The nuka’s obscenely plush lips bathe your [pc.clits] in warm and spit. Her breath is a tingling wash of superheated enjoyment. The sounds coming out of you don’t sound human in the slightest, almost animal. Your eyes roll back as your [pc.hips] convulse. Climax boils out of your [pc.vagina] in consciousness-buffeting waves of roiling bliss - a seemingly endless tide that makes your whole body clench while simultaneously draining the strength out of your [pc.legs].\n\n\t\tYou whimper. ",
+                        "你的[pc.butt]猛然夹紧，当你的[pc.hips]迎着盖尔的脸向后弹去时，臀肉也在桌面上轻轻晃动。<i>“啊！”</i>欢愉的喘息不断从你口中溢出。\n\n\t\t商店另一头，鲁米咬住指节。她不安扭动时羽毛纷纷竖起，毫无疑问，眼看女友如此摆弄你，她那根巨屌正浸在自己涌出的大量前列腺液中来回滑动。\n\n\t\t<i>再来一次，</i>盖尔一边在你的[pc.clit]上落下一个又一个轻柔的吻，一边挑逗道：<i>你还能再坚持一次，对吧？</i>\n\n\t\t你张开嘴，盖尔也一样。她的舌头意图明确而坚定地刺入你的门户，这次位置更高，来回摩擦阴道内壁上方弧线沿途的娇嫩部位，找出最为绵软、敏感的地方不断游移。她的舌头环绕上半圈滑动，仿佛滑雪板选手驰骋在U形槽里，先向左，再抽出来。接着，努卡那条肌肉发达的按摩器再次插入，向右弯曲，沿着螺旋钻的轨迹挺进。\n\n\t\t你好不容易才聚拢的寥寥思绪，在这三重攻势下彻底粉碎。一道在低处，一道在高处，还有一道螺旋穿行其间，同时与另外两处相互摩擦。她的舌头仿佛正轻扫着你的G点。努卡淫荡而丰润的双唇用温热的唾液沐浴着你的[pc.clits]。她呼出的气息如一股过热的愉悦暖流，令你浑身酥麻。你口中发出的声音丝毫不像人类，几乎与野兽无异。你的双眼向后翻去，[pc.hips]剧烈抽搐。高潮从你的[pc.vagina]中沸腾而出，一波又一波翻涌的极乐冲击着你的意识 - 那股仿佛永无止境的浪潮令你全身绷紧，同时抽干了[pc.legs]中的所有力气。\n\n\t\t你呜咽起来。",
                         "",
-                        " And still, the biker babe keeps sucking, keeps slurping, and keeps forcing you to feel the licks until it gets too hard to stand, even braced as you were.\n\n\t\tYou slump.\n\n\t\tGayll catches you.",
+                        "可摩托辣妹仍不停吮吸、不停啜弄，逼迫你承受每一下舔舐，直到即便有所支撑也再难站立。\n\n\t\t你瘫软下去。\n\n\t\t盖尔接住了你。",
                       ])),
                     pc.isSquirter(e)
                       ? "[pc.GirlCum]喷了盖尔满脸，而她仍像个意志坚定的舔穴者一样不停吮舔，从你身体里拨弄出更多断断续续的喷溅，直到你感觉自己像块被拧干的海绵。"
@@ -43149,7 +43149,7 @@
                         ? output(
                             "，与其说实用，不如说只是可爱的装饰。",
                           )
-                        : output(".")),
+                        : output("。")),
                   output(
                     "七八台伺服马达同时嗡鸣起来，将整套装置收紧成一股压迫而稳固的支撑力。你再次被悬吊在地板上方，面朝下，做好了被插入的准备。",
                   )),
@@ -43343,7 +43343,7 @@
                       "，让你丰满的臀瓣轻轻拍合、荡起波纹",
                     )
                   : output("，可爱地宣告你已准备就绪"),
-              output(". "),
+              output("。 "),
               pc.wetness(e) >= 5
                 ? output(
                     "天然润液从你体内汩汩涌出，让空气中充满饥渴的女性气味。这是对准备就绪的喷涌宣告——证明那箱弹性油充其量不过是装饰。你这样的小穴会自己把自己润滑得油光水亮；它已经尽可能准备好了，饥渴地想感受自己紧紧包覆鲁米惊人的粗大。一阵不由自主的收缩，让你在地板上喷出一道可爱的小水线。",
@@ -44788,7 +44788,7 @@
                     : output(
                         "你的乳头看起来几乎像淫荡的阴户。它们肿胀得无以复加，内侧柔软的表面一时从“内陷”的缝隙中淫靡地鼓出，几乎像是一对小穴，是渴望被填满的滚烫通道；不过你毫不怀疑，这种鼓胀最终会消退..",
                       ),
-                  output("."),
+                  output("。"),
                   output(
                     "\n\n<i>“完成了，”</i>园丁托住你的[pc.hasBreasts|[pc.boobs]|胸膛]说道。<i>“你丰饶的身体已经完全准备好，能够接受我受膏之种和辐射林守护者的受精与赐福。现在，余烬之子，准备体验你前所未见的欢愉吧。”</i>",
                   ))
@@ -44983,11 +44983,11 @@
               textify(
                 wR ||
                   (wR = (0, et.Z)([
-                    "The scaly gardener looks at you with lustful eyes. Her radglow tongue licks her lush lips, adding a thic[silly\n\t\t|c\n\t\t|k\n\t] sheen to them. However, from your point of view, what catches your attention the most remains her oozing, alien prick and her floral womanhood. Her sticky juices water the grassy soil with a warm rain that slowly seeds the glade with more tainted material.\n\t\n\tShe leans closer and [pc.isNaga\n\t\t|pushes your nectar-soaked coils out of the way, revealing your\n\t\t|spreads your nectar-soaked legs to reveal your\n\t] [pc.cockVagBothNeither\n\t\t|[pc.cocks][pc.hasBalls\n\t\t\t| and [pc.balls]\n\t\t]\n\t\t|[pc.vaginas]\n\t\t|[pc.cocks] and [pc.vaginas]\n\t\t|smooth groin\n\t].\n\t\n\t[pc.hasVagina\n\t\t|She runs a finger across your wet vulva, where your flesh is soft, tender, and malleable.\n\t\t\n\t\t<i>“No, that won’t do. Your body isn’t fit to fulfill the spirits’ great plan. You are lucky, Emberian, for you’ll experience pleasures beyond comprehension.”</i>\n\t\t\n\t\tWithout explaining further, she straightens up and produces a vial filled with glowing greenish liquid. She gathers a couple of berries and stalks then squeezes their juices into the container. Next comes a droplet of alien honey and some drool fresh from her veiny tongue. Last but not least, she splits a red nut in two and adds its spongy kernel to the mixture before shaking it. Slowly, the green stuff transitions to a bubbling, yellow-orange luminance. Once all of the solid components dissolved into it, she closes the vial with her palm and waits for a couple of seconds. The content turns radiant pink and, the moment she removes her hand, [silly|magenta|fuchsia] fumes rise from the bottleneck.\n\t\t\n\t\t<i>“Rejoice, Emberian! You are stepping closer to godhood!”</i>\n\t\t\n\t\tTrapped in choking vines, there’s nothing you can do to stop her. She pours the liquid all over your [pc.vagina ",
+                    "鳞甲园丁以欲火炽烈的目光望着你。她那泛着辐光的舌头舔过丰润双唇，给它们添上一层浓[silly\n\t\t|稠\n\t\t|厚\n\t]光泽。然而，在你看来，最吸引注意的仍是她渗着液体的异星肉棒和花朵般的女性器官。黏稠汁液化作温暖细雨浇灌草地，慢慢在这片林间空地播下更多受污染的物质。\n\t\n\t她凑近过来，[pc.isNaga\n\t\t|把你沾满花蜜的盘曲身体推开，露出你的\n\t\t|分开你沾满花蜜的双腿，露出你的\n\t] [pc.cockVagBothNeither\n\t\t|[pc.cocks][pc.hasBalls\n\t\t\t|和[pc.balls]\n\t\t]\n\t\t|[pc.vaginas]\n\t\t|[pc.cocks]和[pc.vaginas]\n\t\t|光滑的胯间\n\t]。\n\t\n\t[pc.hasVagina\n\t\t|她用一根手指划过你湿润的外阴；那里的血肉柔软、娇嫩而富有可塑性。\n\t\t\n\t\t<i>“不，这可不行。你的身体不适合完成精灵们的伟大计划。你很幸运，余烬之民，因为你将体验超越理解的快感。”</i>\n\t\t\n\t\t她没有进一步解释，而是直起身，取出一瓶泛着绿光的液体。她采来几颗浆果和茎秆，将汁液挤入容器；接着加入一滴异星蜂蜜，以及刚从她布满静脉的舌头上取得的唾液。最后，她把一颗红色坚果掰成两半，将海绵般的果仁放入混合物并摇匀。绿色液体逐渐转变成冒泡的黄橙色光液。所有固体成分溶入其中后，她用手掌封住瓶口，等待数秒。内容物变成灿烂的粉色；就在她移开手掌的瞬间，[silly|洋红色|紫红色]烟雾从瓶口升起。\n\t\t\n\t\t<i>“欢呼吧，余烬之民！你正一步步接近神性！”</i>\n\t\t\n\t\t你被令人窒息的藤蔓困住，根本无力阻止她。她把液体全部倒在你的[pc.vagina ",
                   ])),
               ) +
                 0 +
-                "]. A sharp, debilitating warmth spreads through your veins. You pant and gasp as a new sensitivity overtakes your honeypot’s every cell. The mellowed liquid starts bubbling, just like a strong acid, but without causing you any of the pain.\n\t\t\n\t\tThe cheeky divrani steals a kiss, lighting a rabid fire in your loins. She places a wet trail of smooches along your neck, [pc.hasBreasts|[pc.boobs]|chest], and [pc.belly] before checking on your crotch. The native locks your [pc.isTaur|hindquarters|[pc.hips]] into place before starting to work on you. She rubs the Glow-tainted tincture deep into your pussy, almost kneading your mass like dough. Her scaly knuckles plunge into your folds and coats them with her tainted concoction. Stars, it feels so good! Her meaty fingers stretch your sensitive walls wide and short-circuits your brain with a dazzling ecstasy.\n\t\t\n\t\tDazing waves of pleasure rock your muscles as she stimulates your shifting nerves, as if for the first time. You shiver in your botanical bindings, muffling throaty moans as she applies more of the aphrodisiac-laced gunk into you. Each new rub blinds you with blissful fireworks. Her hands are magic. The fiendish droplets seep into your pussywalls with devious intent, turning your bloodstream into a magmatic, lust-laced river. If she keeps going on like this, she’ll make you cum with her massage alone!\n\t\t\n\t\t<i>“Almost there. Soon, you’ll be worthy of servicing the Radwoods’ delicate denizens.”</i>\n\t\t\n\t\tYour desperate whimpers fill the glade with helpless, lurid screams. Slowly but surely, her relentless fingerbang remodels your fertile passage into one fit to praise her woodland masters. Her deep caresses shower your mind with ecstatic pleasure. They feel so heavy, as if she drained all of your energy to regrow something new [pc.isNaga|near your crotch|between your legs] — something snug, moist, and incredibly soft.\n\t\t\n\t\tA minute of kneading later, she finally removes her hand from you and admires her work. She smiles then produces a polished piece of metal and angles it to show you her work.\n\t\t\n\t\t<i>“Not bad, don’t you think? You might be my greatest work this far!”</i>\n\t\t\n\t\tYou gawk in shock at the sight of your [var0|floral pussy. It looks so ripe and glossy, like a grenade about to burst. Your engorged pussywalls are fountaining [pc.girlCum] all over the grass. Their steamy hot folds breathe, drool, and quiver like a beast desperate to savor a sweet, girthy meal.|new vagina. Its gushing lips look like a blooming flower with vibrant petals and a cute cum button. Your folds are leaking with fruit-like juices that have a faint smell of apple and pear. They ripple as the wind gently caresses their sensitive flesh, which in turn delivers mind-numbing pleasure to your brains. <b>It’ll take some time to get accustomed to your new beautiful, dryad pussy!</b>]|She runs a finger [pc.hasGenitals|[pc.hasBalls|between your taut gonads|between your throbbing shaft[pc.hasCocks|s]]|along your featureless crotch] and [pc.asshole], where your flesh is soft, tender, and malleable.\n\t\t\n\t\t<i>“No, that won’t do. Your body isn’t fit to fulfill the spirits’ great plan. You are lucky, Emberian, for you’ll experience pleasures beyond comprehension.”</i>\n\t\t\n\t\tWithout explaining further, she straightens up and produces a vial filled with glowing greenish liquid. She gathers a couple of berries and stalks then squeezes their juices into the container. Next comes a droplet of alien honey and some drool fresh from her veiny tongue. Last but not least, she splits a red nut in two and adds its spongy kernel to the mixture before shaking it. Slowly, the green stuff transitions to a bubbling, yellow-orange luminance. Once all of the solid components are dissolved, she closes the vial with her palm and waits for a couple of seconds. The content turns a radiant pink and, the moment she removes her hand, [silly|magenta|fuchsia] fumes rise from the bottleneck.\n\t\t\n\t\t<i>“Rejoice, Emberian! You are stepping closer to godhood!”</i>\n\t\t\n\t\tTrapped in choking vines, there’s nothing you can do to stop her. She pours the liquid all over your featureless groin. A sharp, debilitating warmth spreads through your veins. You pant and gasp as a new sensitivity overtakes your every cell. The mellowed liquid starts bubbling, just like a strong acid, but without causing you any pain.\n\t\t\n\t\tThe cheeky divrani steals a kiss, lighting a rabid fire in your loins. She places a wet trail of smooches along your neck, [pc.hasBreasts|[pc.boobs]|chest], and [pc.belly] before checking on your crotch. The native locks your [pc.isTaur|hindquarters|[pc.hips]] into place before starting to work on you. She rubs the Glow-tainted tincture deep into your flesh, almost kneading your mass like dough. Her scaly knuckles plunge into your body, exploring the new, flowering depths the concoction is blossoming inside of you. Stars, it feels so good! Her meaty fingers stretch your sensitive walls wide as they form and short-circuits your brain with bliss.\n\t\t\n\t\tDazing waves of pleasure rock your muscles as she stimulates your untrained nerves for the first time. You shiver in your botanical bindings, muffling throaty moans as she applies more of the aphrodisiac-laced gunk into you. Each new rub blinds you with blissful fireworks. Her hands are magic. The fiendish droplets seep into you with devious intent, turning your bloodstream into a magmatic, lust-laced river. If she keeps going on like this, she’ll make you cum with her massage alone!\n\t\t\n\t\t<i>“Almost there. Soon, you’ll be worthy of servicing the Radwoods’ delicate denizens.”</i>\n\t\t\n\t\tYour desperate whimpers fill the glade with helpless, lurid screams. Slowly but surely, you can feel your abdomen shift to make room for a big, throbbing, inner warmth. Her deep caresses shower your mind with ecstatic pleasure, a raw joy that debilitates your limbs. They feel so heavy, as if she drained all of your energy to create something new [pc.isNaga|near your crotch|between your legs] — something snug, moist, and incredibly soft.\n\t\t\n\t\tA minute of kneading later, she finally removes her hand from you and admires her work. She smiles then produces a polished piece of metal and angles it to show you the result.\n\t\t\n\t\t<i>“Not bad, don’t you think? You might be my greatest work this far!”</i>\n\t\t\n\t\tYou gawk in shock at the sight of your new vagina. Its gushing lips look like a blooming flower with vibrant petals and a cute cum button. Your folds are leaking with fruit-like juices that have a faint smell of apple and pear. They ripple as the wind gently caresses their sensitive flesh, which in turn delivers mind-blanking pleasure to your brain. <b>It’ll take some time to get accustomed to your new beautiful, dryad pussy!</b>\n\t]\n\t\n\tShe lets you stare at your flowery sex for long seconds. She’s leaking creamy spunk and translucent girljuices profusely; it’s a miracle she didn’t thrust her girthy tongue into you already.\n\t\n\t<i>“You look mighty fine, Emberian. Now, it’s time to consecrate your holy vessel with divine essence.”</i>\n\t\n\tThe gardener picks a large leaf, coats it in fresh nectar, then uses it as a makeshift blindfold. A dark veil falls over your [pc.eyes], leaving you even more helpless than before. You try to writhe out of the drying vines pinning you down but she nimbly stops your escape with a firm rub. Your entire body tenses and a loud moan crosses your [pc.lips] as her scaly fingers press against your clit and part your velvety vulva. She steals a deep, tongue-filled kiss from your parted lips, her radglow bulb frenching you deeply, even straying into a shallow throatfuck for long, pleasant seconds.\n\t\n\tStringy ropes of spittle link your mouth as you helplessly fight her ravenous lips. To help keep you down, she presses her gushing udders against your [pc.hasBreasts|[pc.boobs]|chest]. Her warm milk trickles down your [pc.hasBreasts|cleavage|bust] and [pc.belly], the lustful rivers finishing their course between your thighs and in your new sex. You breathlessly gasp as the fiendish cream streams into your oversensitive, drugged slit. Torrents of bliss weaken your resistance, finishing the job of turning you into her helpless puppet.\n\t\n\tHer tongue bulges your gullet a couple more times before pulling free to rub against your cheeks. She slobbers all over your face, marking you as hers. <i>“Delicious. Your body will make a fine offering for the Radwoods’ denizens.”</i>\n\t\n\tWithout further warning, she wraps her chitinous tail around your lower body and lifts you up. In your state, you can’t do anything but gasp as she brings you to a remote part of her glade. The air becomes thic[silly|c|k]er, warmer, heavier. Arousing pheromones infiltrate your lungs, kindling your inner fire and flaring your nostrils with aphrodisiac-laced scents. [var1|The smell is so strong, so potent... as if you were stuck in a stable filled with plant studs in rut|The smell reminds you of radglow bulbs, but it’s far more potent... as if dozens of them were planted all in the same place]!\n\t\n\tThe air becomes denser and denser, as if it were made out of suffocating, acrid smoke. Your burning chest struggles to rise, and the divrani’s grasp doesn’t help. Her knuckles caress your engorged outer lips, milking lewd whines out of you. More concerningly, you feel sinful, snake-like tendrils slithering along your [pc.arms] and waist. They don’t hiss, but their large heads spit slick gunk all over your [pc.skinFurScales]. They wrap around your [pc.hasBreasts|[pc.breasts]|torso], neck and crotch, coming closer and closer to your mouth, [pc.hasFuckableNipples|[pc.hasLipples|lipples|cuntnips], ]vagina and [pc.asshole].\n\t\n\t<i>“Benevolent sprouts and fertile roots: heed me! I offer our waiting bodies to you. Bathe us with your holy seed and fill us to the brim with your heavenly warmth!”</i>\n\t\n\tShe barely has the time to place you on the soft mud before being[pc.isTaur| lifted up and plopped down on your hindquarter,] tied back-to-back against you. Veiny vines tangle you together in a sticky, smothering embrace. They coil around your muscles on their way to your crotch[pc.hasFuckableNipples|, [pc.hasLipples|lipples|[pc.nipples]],] and [pc.lips]. Their wicked warmth washes over your [pc.skinFurScales], messing you even more with their flowering fluids. They squeeze your [pc.thighs][pc.hasBreasts| [pc.boobs],] and [pc.ass] tightly, making them swell and quiver like juicy slabs of meat.\n\t\n\tBehind you, the entranced alien greedily coos. You hear her wet slurps and gurgling sounds — sounds of smooth, oily skin thrashing against something equally oily, but a lot firmer. Her body ripples sharply, as if something was rocking it to its core. Alarmed by her state, you can’t imagine what awaits you.",
+                "]上。一股尖锐、令人虚弱的热意沿血管扩散。你喘息着倒抽气，一种全新的敏感席卷蜜穴里的每一个细胞。柔和的液体开始冒泡，宛如强酸，却没有带来任何疼痛。\n\t\t\n\t\t顽皮的迪弗拉尼偷走一吻，在你胯间点燃狂热烈火。她沿你的脖颈、[pc.hasBreasts|[pc.boobs]|胸膛]与[pc.belly]留下一串湿润吻痕，随后检查你的胯间。这个当地人固定住你的[pc.isTaur|后躯|[pc.hips]]，开始对你下手。她把受辉光污染的酊剂深深揉进你的小穴，几乎像揉面团般揉捏你的肉体。她覆着鳞片的指节没入肉缝，为其涂满污染药剂。天哪，感觉真棒！她粗壮的手指把敏感内壁撑得大开，耀眼的极乐令你的大脑短路。\n\t\t\n\t\t她仿佛第一次刺激你正在变化的神经，令人失神的快感波浪撼动全身肌肉。你在植物束缚中颤抖；她把更多掺有催情剂的黏液抹进你体内时，你强忍着低沉呻吟。每一次新的揉擦，都让绚烂快感在眼前炸开。她的双手简直有魔力。邪恶液滴怀着险恶意图渗入小穴内壁，把你的血液化作岩浆般滚烫、浸满情欲的河流。如果她继续这样下去，光靠按摩就能让你高潮！\n\t\t\n\t\t<i>“快好了。很快，你就有资格服侍辐射林中那些娇贵的居民。”</i>\n\t\t\n\t\t你绝望的呜咽在林间空地化作无助而淫荡的尖叫。她无情的指交缓慢却坚定地改造着你肥沃的通道，使其成为适合赞美那些林地领主的器官。她深沉的爱抚为心灵洒下欣快。四肢沉重得仿佛她抽走了你所有能量，只为在[pc.isNaga|胯边|双腿之间]重新长出某种新事物——某种紧致、湿润而柔软无比的东西。\n\t\t\n\t\t揉捏一分钟后，她终于从你体内抽出手，欣赏自己的杰作。她微笑着拿出一块抛光金属，调整角度让你看见成果。\n\t\t\n\t\t<i>“还不错，你不觉得吗？这可能是我迄今最伟大的作品！”</i>\n\t\t\n\t\t你震惊地盯着自己的[var0|花朵小穴。它饱满油亮，像一枚即将爆炸的手榴弹。充血的小穴内壁正把[pc.girlCum]喷得到处都是。滚烫褶皱呼吸、流涎、颤动，宛如一头渴望品尝甜美粗壮大餐的野兽。|新阴道。喷涌的阴唇像一朵盛开的鲜花，拥有鲜艳花瓣和可爱的高潮按钮。肉缝渗出带着淡淡苹果与梨香的果汁般液体。微风轻抚敏感血肉，令它们泛起波纹，也为你的大脑送去令人神志麻木的快感。<b>你需要一些时间，才能适应这个美丽崭新的树精小穴！</b>]|她用一根手指划过[pc.hasGenitals|[pc.hasBalls|你绷紧的性腺之间|你搏动的肉棒[pc.hasCocks|s]之间]|你光滑无性器的胯间]和[pc.asshole]；那里的血肉柔软、娇嫩而富有可塑性。\n\t\t\n\t\t<i>“不，这可不行。你的身体不适合完成精灵们的伟大计划。你很幸运，余烬之民，因为你将体验超越理解的快感。”</i>\n\t\t\n\t\t她没有进一步解释，而是直起身，取出一瓶泛着绿光的液体。她采来几颗浆果和茎秆，将汁液挤入容器；接着加入一滴异星蜂蜜，以及刚从她布满静脉的舌头上取得的唾液。最后，她把一颗红色坚果掰成两半，将海绵般的果仁放入混合物并摇匀。绿色液体逐渐转变成冒泡的黄橙色光液。所有固体成分溶解后，她用手掌封住瓶口，等待数秒。内容物变成灿烂的粉色；就在她移开手掌的瞬间，[silly|洋红色|紫红色]烟雾从瓶口升起。\n\t\t\n\t\t<i>“欢呼吧，余烬之民！你正一步步接近神性！”</i>\n\t\t\n\t\t你被令人窒息的藤蔓困住，根本无力阻止她。她把液体全部倒在你光滑无性器的胯间。一股尖锐、令人虚弱的热意沿血管扩散。你喘息着倒抽气，一种全新的敏感席卷每一个细胞。柔和的液体开始冒泡，宛如强酸，却没有带来任何疼痛。\n\t\t\n\t\t顽皮的迪弗拉尼偷走一吻，在你胯间点燃狂热烈火。她沿你的脖颈、[pc.hasBreasts|[pc.boobs]|胸膛]与[pc.belly]留下一串湿润吻痕，随后检查你的胯间。这个当地人固定住你的[pc.isTaur|后躯|[pc.hips]]，开始对你下手。她把受辉光污染的酊剂深深揉进你的血肉，几乎像揉面团般揉捏你的身体。她覆着鳞片的指节没入体内，探索药剂正在其中绽放的崭新花朵深处。天哪，感觉真棒！她粗壮的手指在敏感内壁成形时将其撑得大开，极乐令你的大脑短路。\n\t\t\n\t\t她第一次刺激你未经训练的神经，令人失神的快感波浪撼动全身肌肉。你在植物束缚中颤抖；她把更多掺有催情剂的黏液抹进你体内时，你强忍着低沉呻吟。每一次新的揉擦，都让绚烂快感在眼前炸开。她的双手简直有魔力。邪恶液滴怀着险恶意图渗入你的身体，把血液化作岩浆般滚烫、浸满情欲的河流。如果她继续这样下去，光靠按摩就能让你高潮！\n\t\t\n\t\t<i>“快好了。很快，你就有资格服侍辐射林中那些娇贵的居民。”</i>\n\t\t\n\t\t你绝望的呜咽在林间空地化作无助而淫荡的尖叫。腹部缓慢却坚定地改变，为体内一团巨大、搏动的热意腾出空间。她深沉的爱抚为心灵洒下欣快；那原始喜悦令四肢无力。四肢沉重得仿佛她抽走了你所有能量，只为在[pc.isNaga|胯边|双腿之间]创造某种新事物——某种紧致、湿润而柔软无比的东西。\n\t\t\n\t\t揉捏一分钟后，她终于从你体内抽出手，欣赏自己的杰作。她微笑着拿出一块抛光金属，调整角度让你看见成果。\n\t\t\n\t\t<i>“还不错，你不觉得吗？这可能是我迄今最伟大的作品！”</i>\n\t\t\n\t\t你震惊地盯着自己的新阴道。喷涌的阴唇像一朵盛开的鲜花，拥有鲜艳花瓣和可爱的高潮按钮。肉缝渗出带着淡淡苹果与梨香的果汁般液体。微风轻抚敏感血肉，令它们泛起波纹，也为你的大脑送去令人思绪空白的快感。<b>你需要一些时间，才能适应这个美丽崭新的树精小穴！</b>\n\t]\n\t\n\t她让你久久凝视花朵般的性器。她正大量渗出乳白精液与半透明雌液；她居然还没把粗大的舌头插进你体内，简直是奇迹。\n\t\n\t<i>“你看起来真不错，余烬之民。现在，该用神圣精华为你的圣洁容器祝圣了。”</i>\n\t\n\t园丁摘下一片大叶子，涂上新鲜花蜜，把它当作临时眼罩。黑暗帷幕遮住你的[pc.eyes]，让你比之前更加无助。你试图从正逐渐干硬、将你牢牢钉住的藤蔓中扭脱，她却灵巧地用有力揉弄阻止逃跑。她覆着鳞片的手指按上你的阴蒂、分开天鹅绒般的外阴时，你全身绷紧，[pc.lips]间传出响亮呻吟。她从你张开的双唇间偷走一个舌吻；泛着辐光的球茎用舌头深深亲吻你，甚至在漫长而愉快的数秒里，短暂地浅插你的喉咙。\n\t\n\t你无助地对抗她饥渴的嘴唇，丝缕唾液将双唇相连。为了更好地压住你，她将不断喷乳的乳房抵上你的[pc.hasBreasts|[pc.boobs]|胸膛]。温热乳汁沿[pc.hasBreasts|乳沟|胸口]与[pc.belly]流下，情欲河流最终汇入双腿之间和崭新的性器。邪恶乳汁流入你过度敏感、受药物影响的肉缝，你喘不过气般倒抽气。极乐洪流削弱抵抗，彻底把你变成她无助的傀儡。\n\t\n\t她的舌头又把你的喉管顶起几次，随后抽出，在脸颊上摩擦。她把唾液抹得你满脸都是，宣示你属于她。<i>“真美味。你的身体会成为献给辐射林居民的绝佳祭品。”</i>\n\t\n\t毫无预警，她用覆着甲壳的尾巴缠住你的下半身，将你举起。以你现在的状态，除了喘息外什么也做不了，只能任由她带你前往林间空地的偏僻角落。空气变得更浓[silly|稠|厚]、更温暖、更沉重。催情信息素侵入肺部，点燃内在欲火，让鼻孔因掺有催情剂的气息而翕张。[var1|气味如此浓烈，如此强劲...仿佛你被困在一座挤满发情植物种公的马厩里|这种气味让你想起辐光球茎，却要强烈得多...仿佛几十颗球茎全被种在同一个地方]！\n\t\n\t空气变得越来越稠密，仿佛由令人窒息的刺鼻烟雾组成。灼热胸膛艰难起伏，迪弗拉尼的钳制更是雪上加霜。她的指节抚过你充血的外唇，榨出淫荡呜咽。更令人担忧的是，你感觉罪恶的蛇形卷须沿着[pc.arms]与腰部游走。它们不发出嘶声，硕大的头部却把滑腻黏液喷满[pc.skinFurScales]。它们缠上你的[pc.hasBreasts|[pc.breasts]|躯干]、脖颈和胯间，越来越靠近你的嘴、[pc.hasFuckableNipples|[pc.hasLipples|唇乳|穴乳]、]阴道与[pc.asshole]。\n\t\n\t<i>“仁慈的嫩芽与丰饶的根须：聆听我！我把我们等待已久的身体献给你们。请用神圣种液沐浴我们，以天堂般的温暖将我们灌满！”</i>\n\t\n\t她刚来得及把你放到柔软泥地上，便被[pc.isTaur|举起后放到你的后躯，]与你背靠背绑在一起。布满静脉的藤蔓将你们纠缠在黏腻、令人窒息的拥抱中。它们缠绕肌肉，一路向你的胯间[pc.hasFuckableNipples|、[pc.hasLipples|唇乳|[pc.nipples]]、]与[pc.lips]延伸。邪恶暖意洗过[pc.skinFurScales]，用花朵般的体液把你弄得更加凌乱。它们紧紧挤压[pc.thighs][pc.hasBreasts|、[pc.boobs]]和[pc.ass]，让这些部位像多汁肉块一样膨胀、颤抖。\n\t\n\t你身后，陷入恍惚的异星人贪婪低吟。你听见她湿漉漉的吮吸与咕噜声——光滑油亮的皮肤正拍打某种同样油亮、却坚硬得多的东西。她的身体剧烈起伏，仿佛有什么正撼动其核心。她的状态令你惊慌，而你根本无法想象等待自己的会是什么。",
               [
                 function () {
                   return (
@@ -47081,11 +47081,11 @@
                                   WN ||
                                     (WN = (0, et.Z)([
                                       "",
-                                      " nerves are firing off by themselves and ",
-                                      " find",
-                                      " it hard to coordinate ",
-                                      " movements. <b>The electric shock has left ",
-                                      " stunned!</b>",
+                                      "的神经不受控制地自行放电，",
+                                      "发现",
+                                      "很难协调",
+                                      "的动作。<b>这次电击让",
+                                      "陷入了眩晕！</b>",
                                     ])),
                                   yt.m.possessive(
                                     yt.m.capitalize(e.getCombatName(), !1),
@@ -48935,7 +48935,7 @@
               "\n\n你能感觉到她每次呼吸都在你体内轻声呻吟，暴露出即使没人再逗弄，她离高潮仍有多近。也许她就是<i>如此</i>热爱口交" +
                 (pc.hasSnakeByte() || pc.isTreated()
                   ? "，而像你这样经过模组强化的舔穴高手当然能理解这一点！"
-                  : ".") +
+                  : "。") +
                 "。无论如何，她似乎仍努力遵守不高潮的要求，尽管显然十分艰难。她的利爪深深抠进地面，来回动作时掀起块块泥土，试图用任何办法分散自己对爆发的渴望！花瓶女的舌头终于刺穿你的帘幕，射入的距离远超先前小心翼翼时的表现！它也异常修长，贯穿整个通道，轻吻子宫入口后抽回，开始彻底探索你的内部。",
             ),
             output(
@@ -49581,10 +49581,10 @@
                   textify(
                     WL ||
                       (WL = (0, et.Z)([
-                        "[rival.name] appears over your shoulder",
-                        " and takes a big sniff of your [pc.hair]. <i>“I can’t wait to smell you later, slut.”</i>\n\n\t\t\tYou spin about to face [rival.himHer]. That little shit...\n\n\t\t\tAnd there’s Johana",
+                        "[rival.name]从你肩后探出身来",
+                        "，深深嗅了一口你的[pc.hair]。<i>“我已经等不及稍后闻闻你的味道了，骚货。”</i>\n\n\t\t\t你转过身面对[rival.himHer]。这个小混蛋...\n\n\t\t\t而乔汉娜就在",
                         "",
-                        ", smoothly flicking the switch on a portable hardlight projector the moment [rival.name] passes behind it.\n\n\t\t\t‘<i>Zzzzt!</i>‘ A security barrier snaps into place across the hallway, barricading you off from MaxCorp heir’s party.\n\n\t\t\t<i>Fuck!</i>\n\n\t\t\t<i>“It is still a race after all,”</i> [rival.name] quips. <i>“Don’t worry, the battery on that thing’s almost dead.”</i> Now to Johana, [rival.heShe] adds, <i>“Let’s move.”</i>\n\n\t\t\tThe gunslinger nods, <i>“You got it.”</i> She starts trotting away, but she slows to glance back over her shoulder. <i>“Sorry ‘bout that, [pc.name], but we play to win.”</i>\n\n\t\t\t<i>Bastards...</i>\n\n\t\t\tSure enough, the barrier collapses a moment after they disappear around the next corner, but you’ve still got these strangely decapitated androids to deal with.",
+                        "，在[rival.name]从便携式硬光投影仪后方经过的瞬间，流畅地拨动开关。\n\n\t\t\t‘<i>滋滋！</i>‘一道安全屏障在走廊中骤然成形，把你挡在了麦克斯公司继承人一行的另一侧。\n\n\t\t\t<i>操！</i>\n\n\t\t\t<i>“毕竟这仍然是一场竞赛，”</i>[rival.name]打趣道。<i>“别担心，那东西的电池快没电了。”</i>随后，[rival.heShe]又对乔汉娜说道：<i>“我们走。”</i>\n\n\t\t\t女枪手点点头。<i>“没问题。”</i>她开始小跑离开，却又放慢脚步，回头从肩上望来。<i>“抱歉啦，[pc.name]，但我们玩这场游戏就是为了赢。”</i>\n\n\t\t\t<i>混蛋...</i>\n\n\t\t\t果然，他们消失在下一个拐角后不久，屏障便崩解了；不过，你还是得处理这些莫名其妙被斩首的仿生人。",
                       ])),
                     rival.tallness + 36 < pc.tallness
                       ? "，借助豪温爬到足够高的位置，好施展[pc.hisHer]那套独门恶作剧，"
@@ -49599,10 +49599,10 @@
                   textify(
                     VL ||
                       (VL = (0, et.Z)([
-                        "[rival.name] clears [rival.hisHer] throat. <i>“Forgetting something?”</i>\n\n\t\t\tSure enough, the self-disassembling droids held the whole of your attention while ",
+                        "[rival.name]清了清[rival.hisHer]嗓子。<i>“是不是忘了什么？”</i>\n\n\t\t\t果不其然，那些自行拆解的机器人完全吸引了你的注意，而",
                         "",
                         "",
-                        " circled around to join [rival.name] and Howinn on the far side of the corridor.\n\n\t\t\tA portable, deployable security generator rests on the floor, and before you have a chance to react, Howinn’s tail flicks the activation stud, erecting a buzzing wall of hardlight between you and the MaxCorp heir’s party.\n\n\t\t\t<i>“Hey!”</i> you bark in annoyance, beating your fist against the transparent wall.\n\n\t\t\t[rival.name] chuckles. <i>“Don’t sweat it, the battery on that thing’s almost dead. It’ll last just long enough for me to be well on my way to the probe before you can come after us.”</i> [rival.HeShe] waves Johana and Howinn toward the complex’s sprawling deepness. <i>“Come on, I’d rather not have to fight [pc.himHer] if I can help it.”</i>\n\n\t\t\t<i>You aren’t sure if you should be flattered or enraged. Maybe a little of both.</i>\n\n\t\t\tJohana tips her hat to you. <i>“Hopefully you’ll do us the courtesy of pitchin’ in if you catch up, and if not... well...”</i> Her smile is genuine and warm. <i>“It was a pleasure.”</i>\n\n\t\t\t<i>“Come on!”</i> [rival.name] gestures hurriedly.\n\n\t\t\tJohana follows. <i>“Yeah yeah....”</i>\n\n\t\t\tYou’re left alone with the flickering, fading hardlight field and two disembodied heads to deal with. What now?",
+                        "则绕到另一边，在走廊远端与[rival.name]及豪因会合。\n\n\t\t\t一台便携式可部署安全发生器放在地板上；你还没来得及反应，豪因的尾巴便拨动启动钮，在你与麦克斯公司继承人一行之间竖起一道嗡嗡作响的硬光墙。\n\n\t\t\t<i>“喂！”</i>你恼火地吼道，拳头砸在透明墙壁上。\n\n\t\t\t[rival.name]轻笑一声。<i>“别担心，这东西的电池快没电了。它撑的时间刚好足够让我在你追上来之前，朝探针那边走出老远。”</i>[rival.HeShe]挥手示意乔汉娜和豪因朝设施盘根错节的深处前进。<i>“走吧，如果能避免，我可不想跟[pc.himHer]打。”</i>\n\n\t\t\t<i>你不知道自己该感到受宠若惊还是怒火中烧。也许两者都有一点。</i>\n\n\t\t\t乔汉娜朝你抬了抬帽檐。<i>“希望你追上来以后，能赏脸帮把手；要是追不上...那...”</i>她的笑容真挚而温暖。<i>“很高兴认识你。”</i>\n\n\t\t\t<i>“快走！”</i>[rival.name]急忙招手。\n\n\t\t\t乔汉娜跟了上去。<i>“好啦好啦....”</i>\n\n\t\t\t只留下你独自面对闪烁着、逐渐消散的硬光力场，以及两颗被斩下的头颅。现在怎么办？",
                       ])),
                     e.HP() <= 0 ? "受伤的约翰娜" : "",
                     e.lust() >= e.lustMax()
@@ -51396,4 +51396,4 @@
     },
   },
 ]);
-//# sourceMappingURL=content_phaedra.9ee56fa2.js.map
+//# sourceMappingURL=content_phaedra.90e3fef8.js.map

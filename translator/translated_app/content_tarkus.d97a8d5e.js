@@ -390,7 +390,7 @@
                                 output(
                                   "，而你马上就要给她这个",
                                 ),
-                              output("."),
+                              output("。"),
                               output(
                                 "\n\n确认你家小狗的阴部已经为你充分做好准备后，你重新站起，握住自己的[pc.cock " +
                                   e +
@@ -432,7 +432,7 @@
                                 output(
                                   "；你的巨根把她撑得近乎痛苦地大大张开，令腹部抵着坚硬木桌向外隆起",
                                 ),
-                              output("."),
+                              output("。"),
                               pc.cockChange(),
                               output("\n\n"),
                               pc.balls > 0 ? output("睾丸齐根") : output("整根齐根"),
@@ -531,7 +531,7 @@
                                   output(
                                     "，同时向后伸手捧住[pc.balls]，掂量它们的重量",
                                   ),
-                                output(". "))
+                                output("。 "))
                               : output("\n\n"),
                             output(
                               "你轻轻推了一下这位犬科朋友，力道刚好足以让她翻身，同时大声发出命令。她咯咯笑着照做，仰躺下来，脑袋悬在柜台边缘，角度正好让你轻松进入她的喉咙。",
@@ -615,7 +615,7 @@
                                 : output(
                                     "她的腹部被你的精液撑得仿佛怀孕数月",
                                   ),
-                            output("."),
+                            output("。"),
                             output(
                               "\n\n终于，你踉跄后退，扶住一座堆满破烂的货架。肉棒湿淋淋地弹出安诺的嘴，几缕精液随之甩过她的脸颊，落到地面。她咳嗽着重新趴回去，同时把一大团[pc.cumColor]精液吐到地上。她发出低沉沙哑的叹息，尾巴开心摇摆，朝你露出灿烂笑容，下巴仍滴着精液。",
                             ),
@@ -1630,7 +1630,7 @@
             : output(
                 "酒吧，往上几层来到空间站里枫的公寓",
               ),
-          output(". "),
+          output("。 "),
           anno.isHuskar()
             ? output(
                 "安诺的手臂环住枫纤细的腰肢，把如今<i>小了许多的</i>姑娘紧紧拉到自己身侧，行走时又用格外蓬松的尾巴裹住她，你忍不住咧嘴笑了。枫唯一能做的，就是一路紧抓住赫斯卡的大屁股，拼尽全力揉捏，直到她们抵达目的地。",
@@ -1713,7 +1713,7 @@
             output(
               "，接着一路向下，手指沿你的大腿向上，探向沉甸甸的阴囊。安诺的手指与双唇在那里相遇，你随之浑身一颤；她捧住并揉捏你的蛋蛋，长舌沿着柔嫩皮肉舔过",
             ),
-          output("."),
+          output("。"),
           output(
             "\n\n这番服侍持续了幸福的几分钟，安诺",
           ),
@@ -1731,7 +1731,7 @@
           pc.cockVolume(e) <= 200
             ? output("你的棒身周围")
             : output("她一把就能握住的双乳所能覆盖的那段棒身周围"),
-          output("."),
+          output("。"),
           anno.isHuskar()
             ? (output(
                 "\n\n<i>“让开点，宝贝。交给专业人士处理，”</i>安诺戏弄道，轻推恋人一把，同时扭着身子脱下衣服——还扯下枫的牛仔裤，让半奥萨尔那根十足的狗鸡巴弹了出来。枫咯咯笑着扭到一边，任安诺随意摆弄你的[pc.cock " +
@@ -2006,7 +2006,7 @@
             : output(
                 "酒吧，再往上几层来到空间站上的枫家。",
               ),
-          output(". "),
+          output("。 "),
           anno.isHuskar()
             ? output(
                 "安诺的手臂环住枫纤细的腰肢，把如今<i>小了许多的</i>姑娘紧紧拉到自己身侧，行走时又用格外蓬松的尾巴裹住她，你忍不住咧嘴笑了。枫唯一能做的，就是一路紧抓住赫斯卡的大屁股，拼尽全力揉捏，直到她们抵达目的地。",
@@ -2100,7 +2100,7 @@
           ),
           void 0 === flags.KAEDE_FUCKED
             ? output("，<i>“我甚至从来没...”</i>")
-            : output("."),
+            : output("。"),
           output(
             "\n\n<i>“来嘛，小红，”</i>奥萨尔咧嘴笑着，两人的嘴唇近得几乎贴在一起。<i>“我们给" +
               pc.mf("斯蒂尔先生", "斯蒂尔女士") +
@@ -2120,7 +2120,7 @@
             : output(
                 "酒吧，再往上几层来到空间站上的枫家。",
               ),
-          output(". "),
+          output("。 "),
           anno.isHuskar()
             ? output(
                 "安诺的手臂环住枫纤细的腰肢，把如今<i>小了许多的</i>姑娘紧紧拉到自己身侧，行走时又用格外蓬松的尾巴裹住她，你忍不住咧嘴笑了。枫唯一能做的，就是一路紧抓住赫斯卡的大屁股，拼尽全力揉捏，直到她们抵达目的地。",
@@ -2227,7 +2227,7 @@
               : output(
                   "消失在她性器中，深深卡进安诺的阴穴",
                 ),
-            output("."),
+            output("。"),
             output(
               "\n\n片刻后，红发混血儿的赤褐色尾巴骤然僵直；她胸口剧烈起伏，自己的高潮终于追了上来。你只能看见她的睾丸收紧，纤细髋部朝牢牢系住自己的诱人肉穴做出几下短促而受阻的挺动。最后，枫轻轻叹息，仿佛全身都瘫软下来，双膝几乎再也无法支撑身体。安诺越过肩头微笑，伸手捧住恋人的脸颊，尾巴则缠住红发姑娘布满雀斑的髋部。",
             ),
@@ -2425,7 +2425,7 @@
                           output(
                             "；枫认出你，尾巴明显摇了起来",
                           ),
-                        output("."),
+                        output("。"),
                         output(
                           "\n\n<i>“嘿，老板！”</i>安诺在柜台后说道。<i>“快看谁来了！”</i>",
                         ),
@@ -3481,7 +3481,7 @@
                       "\n\n你瞪大双眼，可涌进嘴里的黏液阻止了你说话；灰色触手残暴地猛插喉咙，你除了呻吟和作呕以外几乎什么也做不了。奇怪的是，那根一直捅到胃里的灰色触手并未给你的呼吸造成任何困难——就好像你能透过它呼吸。可你没有多少时间思考这意味着什么，下半身周围的触手便开始真正抽插，以越来越快的速度进入你被撑开的洞口",
                     ),
                     pc.hasVagina() && output("中"),
-                    output("."),
+                    output("。"),
                     output(
                       "\n\n触手慢慢把你和安诺举向空中，像操纵木偶般摆弄受制的四肢，同时拖着你们穿过一扇舱门，进入反应堆舱；这种动作只会让填满洞口的卷须插得更深。反应堆发出嘈杂嗡鸣，周围环绕着服务器、硬盘与电脑，看起来要么直接从飞船上拆下，要么从外面的垃圾场回收而来。然而你只来得及看上一眼，视线便被迫转向舱室边缘的一座巨型储罐。",
                     ),
@@ -4221,7 +4221,7 @@
                                   ? output(
                                       "，捏住那里的[pc.nipple]，用恰好足以令你忍不住叫出声的力道挤压柔嫩隆起。",
                                     )
-                                  : output("."),
+                                  : output("。"),
                                 output(
                                   "你如今极度渴求快感，髋部不断在安诺舌头上挺动。如果她不赶紧停下，你便再也无法阻止自己高潮... ",
                                 ),
@@ -4769,7 +4769,7 @@
                         output(
                           "，因为你知道这其实不是任务提示",
                         ));
-                    (output("."), processTime(4), _(3));
+                    (output("。"), processTime(4), _(3));
                   }),
               4 === e
                 ? addDisabledButton(4, "关于诺瓦之家")
@@ -6823,7 +6823,7 @@
                         output(
                           "高高抬起，让你能完全接近[bess.hisHer]臀部的模样",
                         )),
-                      output("."),
+                      output("。"),
                       output(
                         "\n\n那名" +
                           bess.mf("男性合成人", "合成女孩") +
@@ -6874,7 +6874,7 @@
                   ),
                   bess.earType !== GLOBAL.TYPE_HUMAN &&
                     output("，而且[bess.hisHer][bess.ears]竖了起来"),
-                  output("."),
+                  output("。"),
                   pc.isAss()
                     ? (output(
                         "\n\n你疲惫地长叹一声，明知如此却仍走进[bess.hisHer]陷阱。<i>“到底什么能让人幸福，[bess.name]? 让我猜猜——新袜子，长时间泡澡？”</i>",
@@ -6917,7 +6917,7 @@
                   ),
                   bess.hasTail() &&
                     output("，[bess.tail]左右摆动"),
-                  output("."),
+                  output("。"),
                   output(
                     "\n\n[bess.heShe]可能带来的所有答案里，这一个完全出乎你意料。[bess.HeShe]把你震惊的沉默当作同意，抽出一小叠卡片，仪式般咳嗽几声。",
                   ),
@@ -7018,7 +7018,7 @@
                         output(
                           "，[bess.HisHer]尾巴在[bess.himHer]身后摆动",
                         ),
-                      output("."),
+                      output("。"),
                       output(
                         "\n\n你问[bess.heShe]究竟为什么拿着全息板在走廊里突然扑向自己。那名",
                       ),
@@ -7107,7 +7107,7 @@
                       "\n\n其实你什么也想不了，因为视线逐渐消退，黑暗迅速笼罩感官。你昏倒在厨房地板上；记得的最后一道声音是[bess.name]发出" +
                         bess.mf("惊慌的叫喊", "恐惧的尖叫"),
                     ),
-                    output("."),
+                    output("。"),
                     clearMenu(),
                     addButton(0, "下一步", e));
                 }
@@ -7746,7 +7746,7 @@
                     output(
                       "，[bess.hisHer]可靠的武士刀佩在[bess.hisHer]身侧",
                     ),
-                  output("."),
+                  output("。"),
                   output(
                     "\n\n<i>“[bess.name]，我不是让你做能让自己开心的事吗？ 你却在打扫整艘飞船。”</i>你困惑地问道，怀疑[bess.heShe]是否又回到了[bess.hisHer]过去的状态。",
                   ),
@@ -7773,7 +7773,7 @@
                       bess.inventory.lowerUndergarment instanceof p.KI
                         ? output(" [bess.groin]")
                         : output("被[bess.lowerUndergarment]包裹的屁股"),
-                      output("."),
+                      output("。"),
                       (bess.hasTail() || bess.hasWings()) &&
                         (output(
                           "[bess.HeShe]特意抬起[bess.hisHer]的",
@@ -10499,7 +10499,7 @@
                         "。你是来看我的，对吗？”</i>[bess.HeShe]问道，凝视着你",
                     ),
                     re() && output("，目光透过[bess.hisHer]的眼镜"),
-                    output("."))
+                    output("。"))
                   : st() >= 50
                     ? (output(
                         "[bess.name]用[bess.hisHer]的双臂搂住你，给了你一个问候吻，<i>“...你好，" +
@@ -10508,7 +10508,7 @@
                       ),
                       re() &&
                         output("，越过[bess.hisHer]的眼镜看着你"),
-                      output("."))
+                      output("。"))
                     : st() >= 30
                       ? (output(
                           "[bess.name]用[bess.hisHer]的双臂搂住你，神情十分严肃，<i>“..." +
@@ -10517,7 +10517,7 @@
                             bess.mf("显得十分痛苦", "正微微颤动"),
                         ),
                         re() && output("，藏在[bess.hisHer]的眼镜后面"),
-                        output("."))
+                        output("。"))
                       : (output(
                           "[bess.name]" +
                             bess.mf("不安地", "怯生生地") +
@@ -10527,7 +10527,7 @@
                             bess.mf("显得极度痛苦", "泛起泪光"),
                         ),
                         re() && output("，藏在[bess.hisHer]的眼镜后面"),
-                        output("."));
+                        output("。"));
             else if (1 === flags.BESS_FRIEND)
               st() >= 50
                 ? (output(
@@ -10539,7 +10539,7 @@
                       bess.mf("兴高采烈地", "激动地"),
                   ),
                   re() && output("喊道，双眼在[bess.hisHer]的眼镜后闪闪发亮"),
-                  output("."))
+                  output("。"))
                 : st() >= 25
                   ? (output(
                       "[bess.name]跑" +
@@ -10550,7 +10550,7 @@
                     ),
                     re() &&
                       output("，双眼在[bess.hisHer]的眼镜后闪闪发亮"),
-                    output("."))
+                    output("。"))
                   : (output(
                       "[bess.name]走到你面前，神情有些沮丧。<i>“...嘿，" +
                         ne() +
@@ -10558,7 +10558,7 @@
                         bess.mf("显得有些紧绷", "明显在颤动"),
                     ),
                     re() && output("，藏在[bess.hisHer]的眼镜后面"),
-                    output("."));
+                    output("。"));
             else {
               var e = rand(4);
               0 === e
@@ -10638,13 +10638,13 @@
                 : output("匀称"),
               output("的身体"),
               bess.inventory.armor instanceof p.KI && output("展露在外"),
-              output("."),
+              output("。"),
               bess.biggestTitSize() > 0 &&
                 (output(" [bess.HisHer] [bess.chest]"),
                 bess.isChestGarbed()
                   ? output("明显地绷紧布料")
                   : output("，而且[bess.nipples]露在外面"),
-                output(".")),
+                output("。")),
               (bess.wingType !== GLOBAL.TYPE_HUMAN || bess.tailCount > 0) &&
                 (output(" [bess.HisHer] "),
                 bess.wingType !== GLOBAL.TYPE_HUMAN &&
@@ -10655,7 +10655,7 @@
                   (output("[bess.tails]"),
                   1 === bess.tailCount && output("轻轻摆动"),
                   output("，在[bess.himHer]身后格外醒目")),
-                output(".")),
+                output("。")),
               ue() &&
                 output(
                   "[bess.hisHer]右侧佩着一把武士刀，稳稳收在上釉的刀鞘里。",
@@ -10671,13 +10671,13 @@
                   bess.hasVagina() &&
                   !bess.hasCock() &&
                   "" !== bess.inventory.lowerUndergarment.shortName
-                    ? output("[bess.underGarment].")
+                    ? output("[bess.underGarment]。")
                     : bess.hasVagina()
                       ? (output("[bess.pussy]"),
                         bess.hasCock() && output("与[bess.cock]"),
-                        output("."))
+                        output("。"))
                       : bess.hasCock()
-                        ? output("[bess.cock].")
+                        ? output("[bess.cock]。")
                         : output("裸露的胯部。"),
                   bess.hasCock() &&
                     (bess.hasVagina()
@@ -10710,7 +10710,7 @@
                     ? (output("清晰可见"),
                       (bess.isCrotchGarbed() || bess.isChestGarbed()) &&
                         output("，透过[bess.hisHer]的内衣"),
-                      output("."))
+                      output("。"))
                     : (output("顶着"),
                       bess.bellyRating() >= 50 && output("明显地"),
                       output(
@@ -10952,11 +10952,11 @@
                               return l(e);
                             },
                             "名称选择：".concat(
-                              n === a ? n : "".concat(n, " to ").concat(a),
+                              n === a ? n : "".concat(n, "至").concat(a),
                             ),
                             t === o
                               ? t
-                              : "".concat(t, " through ").concat(o, "."),
+                              : "".concat(t, "到").concat(o, "。"),
                           );
                         },
                         h = 0;
@@ -11661,7 +11661,7 @@
                               : output(
                                   "[bess.hisHer]银色乳房继续膨胀",
                                 ),
-                            output("."),
+                            output("。"),
                             bess.breastRows[0].nippleType ===
                               GLOBAL.NIPPLE_TYPE_NORMAL ||
                             bess.breastRows[0].nippleType ===
@@ -12042,7 +12042,7 @@
                           ? output(
                               "，你的[pc.pussyNounComplex]变得湿透。",
                             )
-                          : output("."),
+                          : output("。"),
                     output(
                       "简单的乳房按摩已经变得相当激烈，现在你们都在寻求性释放。",
                     ),
@@ -12132,7 +12132,7 @@
                             ? output(
                                 "，[bess.hisHer][bess.pussyNoun]把[bess.hisHer][bess.girlCum]喷得到处都是。",
                               )
-                            : output("."),
+                            : output("。"),
                         output(
                           "[bess.HisHer][bess.nipples]痉挛般把[bess.milk]喷得到处都是，几乎像它们单独射精了一次。",
                         ),
@@ -12472,7 +12472,7 @@
                             : 30 === e
                               ? output("便变得比平均体型更纤细")
                               : output("便变得极其纤瘦"),
-                    output("."),
+                    output("。"),
                     o ? (bess.tone = e) : (bess.thickness = e),
                     output("\n\n<b>[bess.name]现在拥有了"),
                     o
@@ -12581,7 +12581,7 @@
                           output(
                             "[bess.hisHer]腹部和[bess.hisHer]自己的鸡巴周围到处都是。[bess.HeShe]围绕着[bess.hisHer]自己那惊人长度淫荡地收缩痉挛，同时它还把[bess.hisHer]体液喷入[bess.himHer]",
                           ),
-                        output("."),
+                        output("。"),
                         output("\n\n与此同时，[bess.name]的"),
                         o === l
                           ? output("大腿开始")
@@ -12605,7 +12605,7 @@
                           : o === h
                             ? output("臀瓣鼓胀得异常丰满")
                             : output("腹部"),
-                        output("."),
+                        output("。"),
                         output("\n\n<b>[bess.name]现在拥有"),
                         o === h
                           ? ((bess.buttRatingRaw = e),
@@ -13093,7 +13093,7 @@
                                     : e === GLOBAL.TYPE_HUMAN &&
                                       ((bess.balls = 0),
                                       (bess.ballSizeRaw = 0)),
-                                  output("."),
+                                  output("。"),
                                   output(
                                     "\n\n<i>“稍等一下，" +
                                       ne() +
@@ -14351,7 +14351,7 @@
                       pc.hairLength > 0
                         ? output("，揪住你的[pc.hair]")
                         : output("头皮上到处都是"),
-                      output("."),
+                      output("。"),
                       output(
                         "\n\n没过多久，[bess.name]就开始接连精准命中——毕竟[bess.heShe]是人工智能——你不得不采取非常手段。你尽可能多地捏出雪球，绕到[bess.hisHer]侧翼，接连一、二、三颗雪球正中[bess.hisHer]！",
                       ),
@@ -14885,7 +14885,7 @@
                           "\n\n过了很久，你们才彼此分开；[bess.heShe]咧嘴一笑。<i>“...这是我从厨房里得到过最美味的东西。继续保持。”</i>[bess.HeShe]在[bess.heShe]离开时拍了拍你的屁股，一阵战栗沿着你的脊柱向上蔓延",
                         ),
                         pc.hasTail() && output("，又沿着你的[pc.tail]向下传去"),
-                        output("."))
+                        output("。"))
                       : (output(
                           "你花了些时间陪伴你的" +
                             ie() +
@@ -15145,7 +15145,7 @@
                         "觉得糟糕到难以形容，直接扔进了垃圾压缩机",
                       ),
                     ),
-                    output("."),
+                    output("。"),
                     it(GLOBAL.BESS_AFFECTION_SPENDTIME),
                     processTime(10 + rand(5)),
                     clearMenu(),
@@ -15312,7 +15312,7 @@
                         "“TPTA”",
                       ),
                     ),
-                    output("."),
+                    output("。"),
                     it(GLOBAL.BESS_AFFECTION_SPENDTIME),
                     processTime(5 + rand(3)),
                     clearMenu(),
@@ -15439,7 +15439,7 @@
                         "[bess.hisHer]皮肤如何制成",
                       ),
                     ),
-                    output("."),
+                    output("。"),
                     it(GLOBAL.BESS_AFFECTION_SPENDTIME),
                     processTime(10 + rand(10)),
                     clearMenu(),
@@ -15655,7 +15655,7 @@
                       (output("，显然指的是"),
                       gianna.isCrew() && output("吉安娜和"),
                       output("基哈公司")),
-                    output("."),
+                    output("。"),
                     output(
                       "\n\n你询问[bess.himHer]，[bess.heShe]能制造的物质是否存在限制。毕竟，要是你需要星舰燃料，[bess.heShe]也能生产吗？",
                     ),
@@ -16645,7 +16645,7 @@
                       addDisabledButton(
                         a++,
                         e.shortName,
-                        "".concat(e.shortName, " Set"),
+                        "".concat(e.shortName, "套装"),
                         s,
                         i,
                       ))
@@ -16680,7 +16680,7 @@
                               var a;
                             })(e.const, e.basePrice, e.shortName);
                           },
-                          "".concat(e.shortName, " Set"),
+                          "".concat(e.shortName, "套装"),
                           s,
                           i,
                         ))
@@ -16693,7 +16693,7 @@
                         addDisabledButton(
                           a++,
                           e.shortName,
-                          "".concat(e.shortName, " Set"),
+                          "".concat(e.shortName, "套装"),
                           s,
                           i,
                         ));
@@ -16918,7 +16918,7 @@
                       addDisabledButton(
                         n++,
                         e.shortName,
-                        "".concat(e.shortName, " Cock"),
+                        "".concat(e.shortName, "鸡巴"),
                         a,
                         i,
                       ))
@@ -16949,7 +16949,7 @@
                                 addButton(0, "下一步", s));
                             })(e.const, e.basePrice, e.set);
                           },
-                          "".concat(e.shortName, " Cock"),
+                          "".concat(e.shortName, "鸡巴"),
                           a,
                           i,
                         ))
@@ -16962,7 +16962,7 @@
                         addDisabledButton(
                           n++,
                           e.shortName,
-                          "".concat(e.shortName, " Cock"),
+                          "".concat(e.shortName, "鸡巴"),
                           a,
                           i,
                         ));
@@ -17041,7 +17041,7 @@
                       addDisabledButton(
                         n++,
                         e.shortName,
-                        "".concat(e.shortName, " Pussy"),
+                        "".concat(e.shortName, "阴道"),
                         a,
                         s,
                       ))
@@ -17072,7 +17072,7 @@
                                 addButton(0, "下一步", i));
                             })(e.const, e.basePrice, e.set);
                           },
-                          "".concat(e.shortName, " Pussy"),
+                          "".concat(e.shortName, "阴道"),
                           a,
                           s,
                         ))
@@ -17085,7 +17085,7 @@
                         addDisabledButton(
                           n++,
                           e.shortName,
-                          "".concat(e.shortName, " Pussy"),
+                          "".concat(e.shortName, "阴道"),
                           a,
                           s,
                         ));
@@ -17523,7 +17523,7 @@
                             : (output("明显的隆起"),
                               pc.inventory.armor instanceof p.KI &&
                                 output("，位于[pc.lowerUndergarment]里"),
-                              output(".")),
+                              output("。")),
                           output(
                             "\n\n[bess.name]转向你，挑起眉毛。然而，[bess.heShe]并没有立刻回答，而是缓慢走近你",
                           ),
@@ -17634,7 +17634,7 @@
                       pc.isBiped()
                         ? output("你的双腿之间")
                         : output("抬头看你"),
-                      output("."),
+                      output("。"),
                       1 === flags.BESS_FRIEND || 1 === flags.BESS_LOVER
                         ? (output("\n\n<i>“我的。你的胯下属于我"),
                           1 === flags.BESS_FRIEND &&
@@ -17697,7 +17697,7 @@
                           : pc.inventory.armor instanceof p.KI
                             ? output(" [pc.lowerUndergarment]")
                             : output("[pc.armor]中尖锐的隆起"),
-                        output("."),
+                        output("。"),
                         output(
                           "\n\n你难为情地脸红，但与此同时，一阵美妙颤栗窜上脊背。[bess.HeShe]正在关注你！可这个时机实在很不方便。",
                         ),
@@ -17893,7 +17893,7 @@
                             : output(
                                 "穿着[bess.hisHer]的[bess.armor]，性感得令人窒息",
                               ),
-                        output("."),
+                        output("。"),
                         bess.hairLength > 0
                           ? output(
                               "[bess.name]羞涩地用手梳理[bess.hisHer]的[bess.hairColor]头发，",
@@ -18001,7 +18001,7 @@
                           1 === pc.cocks.length
                             ? output("它")
                             : output("它们")),
-                        output(".")),
+                        output("。")),
                     output(
                       "\n\n[bess.name]的[bess.hisHer]眼中满含欲火，沿着",
                     ),
@@ -18363,7 +18363,7 @@
                           ),
                           pc.isNude() ||
                             output("，于是你迅速脱掉身上的东西"),
-                          output("."))
+                          output("。"))
                         : le()
                           ? (output(
                               "[bess.name]突然大步走到你面前，把项圈扣上你的脖子。喉部D形环连着一条狗绳，[bess.heShe]立刻扯动绳索，吸引你全部注意。",
@@ -18384,7 +18384,7 @@
                             ),
                             bess.isNude() ||
                               output("，而你的‘主人’也同样脱掉衣物"),
-                            output("."))
+                            output("。"))
                           : (output(
                               "你突然大步走到[bess.name]面前，把[bess.hisHer]项圈扣上[bess.hisHer]脖子。喉部D形环连着一条狗绳，你立刻扯动绳索，吸引[bess.hisHer]全部注意。",
                             ),
@@ -18424,7 +18424,7 @@
                             bess.inventory.lowerUndergarment instanceof p.KI
                               ? output(" [bess.groin]")
                               : output(" [bess.lowerUndergarment]"),
-                            output("."),
+                            output("。"),
                             bess.hasVagina() &&
                               output(
                                 "[bess.HeShe]显然已经湿透；[bess.hisHer]内裤潮湿的布料紧贴[bess.hisHer][bess.vaginaColor]阴唇，勾勒出完美的骆驼趾。",
@@ -18444,7 +18444,7 @@
                               output(
                                 "，几乎无法被[bess.hisHer]的[bess.lowerUndergarment]包住",
                               ),
-                            output(".")),
+                            output("。")),
                         bess.inventory.lowerUndergarment instanceof p.KI ||
                           output(
                             "\n\n现在[bess.hisHer][bess.armor]已经脱掉，[bess.heShe]把[bess.hisHer]拇指勾进[bess.hisHer][bess.lowerUndergarment]两侧。[bess.name]刻意放慢速度，让它沿[bess.hisHer][bess.thighs]滑落，一寸又一寸地展露[bess.hisHer][bess.groin]。随后，[bess.heShe]轻轻一踢，把[bess.hisHer][bess.lowerUndergarment]甩到一旁。",
@@ -18962,7 +18962,7 @@
                                     output(
                                       "你的[pc.cunts]诱人地发痒",
                                     )),
-                                output(".")),
+                                output("。")),
                             output("\n\n"),
                             pc.isNude()
                               ? output(
@@ -19115,7 +19115,7 @@
                                 "。如果你无法取悦我，就会受到惩罚 - 明白了吗？”</i>你用不容置疑的声音告知[bess.himHer]",
                             ),
                             pc.isNude()
-                              ? output(".")
+                              ? output("。")
                               : output(
                                   "，同时脱掉你的装备。",
                                 ),
@@ -19466,7 +19466,7 @@
                                 "。最后，[bess.hisHer]的肉结终于消肿，[bess.heShe]双腿颤抖着抽身。当[bess.heShe]这样做时，大量[bess.hisHer]的黏稠精液便喷涌而出，不过更多依然塞在你的",
                               ),
                               e ? output("性交") : output("臀部"),
-                              output("."))
+                              output("。"))
                             : (output(
                                 "\n\n[bess.hisHer]的肉结牢牢卡在你体内，[bess.name]把[bess.hisHer]的腿勾过[bess.hisHer]的肉棒，转过身来。突然间，[bess.heShe]把[bess.hisHer]的[bess.ass]压向你的屁股，把你当成一只",
                               ),
@@ -19526,7 +19526,7 @@
                                 "\n\n终于，[bess.name]的肉结消肿，[bess.heShe]在[bess.hisHer]脸上挂着灿烂笑容，从你被蹂躏的肉洞中抽身。当[bess.heShe]拔出时，大量[bess.hisHer]的黏稠精液顿时从你体内喷涌而出。更多精液依然塞在你的",
                               ),
                               e ? output("性交") : output("臀部"),
-                              output(".")))
+                              output("。")))
                         : bess.cocks[0].cType === GLOBAL.TYPE_GOOEY
                           ? (output(
                               "\n\n没过多久，你和[bess.name]的动作都变得火热而狂乱。你们双双沦为摄人心魄的快感奴隶。热浪在双腿间翻涌爆发，那座炽热熔炉由[bess.hisHer]无耻猛干你的动作点燃",
@@ -19582,7 +19582,7 @@
                             e
                               ? output(" [pc.pussySimple]")
                               : output("后庭通道"),
-                            output("."),
+                            output("。"),
                             output(
                               "\n\n你的下体仿佛进入超负荷状态，你摩擦着自己的[pc.thighs]",
                             ),
@@ -19800,7 +19800,7 @@
                                     "，流入[bess.hisHer]急切等待的子宫",
                                   )
                                 : output("深入你体内"),
-                              output("."),
+                              output("。"),
                               bess.hasVagina() &&
                                 pc.hasCock() &&
                                 bess.hasTailCunt() &&
@@ -20298,7 +20298,7 @@
                 "你的肉棒已被彻底润滑，包裹在[bess.hisHer]紧致温暖的体内",
               )
             : output("喘息着，颤抖的身体仍裹着你的家伙"),
-          output("."),
+          output("。"),
           output(
             "\n\n<i>“...真不敢相信我这么快就高潮了。”</i>[bess.HeShe]羞得满脸通红，把脸埋在你的肩头；显然，[bess.hisHer]为自己的过度兴奋感到难为情。你们再次接吻，很快，[bess.heShe]便扭动[bess.hisHer]臀部索求更多。没过多久，[bess.heShe]就在你腿上疯狂起伏；你抓着[bess.hisHer]腰部，在[bess.heShe]热烈榨弄你的[pc.cock]时放声呻吟。",
           ),
@@ -20322,7 +20322,7 @@
           e && bess.hasVagina() && output("以及少许鲜血"),
           output("正从[bess.hisHer]"),
           bess.hasVagina() ? output("双腿之间") : output("臀瓣之间"),
-          output("."),
+          output("。"),
           bess.hasVagina() ? bess.loadInCunt(pc, 0) : bess.loadInAss(pc),
           void 0 === flags.BESS_FUCKED && (flags.BESS_FUCKED = 0),
           flags.BESS_FUCKED++,
@@ -20404,7 +20404,7 @@
           pc.hasVagina()
             ? output("[pc.pussy " + o + "]")
             : output(" [pc.asshole]"),
-          output("."),
+          output("。"),
           bess.cockChange(),
           pc.hasVagina()
             ? pc.cuntChange(o, t, !0, !0, !1)
@@ -20496,7 +20496,7 @@
             "；当你发出气喘吁吁的呻吟时，[bess.hisHer]舌头探入你的体内。你能感觉它在体内四处游走；[bess.name]饥渴地探索你的深处，渴望品尝你的",
           ),
           pc.hasVagina() ? output("蜜液") : output("禁地"),
-          output("."),
+          output("。"),
           output(
             "\n\n没过多久，你便在[bess.hisHer]嘴上研磨，而[bess.heShe]则贪婪舔舐你，简直是在骑[bess.hisHer]的脸。[bess.HeShe]从下方伸手，用[bess.hisHer]双臂环住你的[pc.legs]，稳住你的身体，同时[bess.heShe]以舌头操弄你的",
           ),
@@ -20529,7 +20529,7 @@
             output(
               "，又给了[bess.himHer]一份你的[pc.girlCum]",
             ),
-          output("."),
+          output("。"),
           output(
             "\n\n最终，你再也无法高潮，便倒在[bess.himHer]身旁；双腿彻底失去力气，你在高潮后的恍惚中望着[bess.name]。你们热切地亲吻彼此，从[bess.hisHer]舌头上尝到自己的味道。最后，你们相拥入眠。",
           ),
@@ -21014,7 +21014,7 @@
                 ? output("让[bess.himHer]只剩平坦而男孩气的胸膛")
                 : output("，直到" + bess.breastCup(0, t)))
             : output("喝够了[bess.hisHer][bess.milk]"),
-          output("."),
+          output("。"),
           pc.milkInMouth(bess),
           (bess.hasCock() || bess.hasVagina()) &&
             (output("[bess.HisHer]大腿被"),
@@ -21085,7 +21085,7 @@
             output(
               "，身上只穿着[bess.hisHer][bess.lowerUndergarment]",
             ),
-          output("."),
+          output("。"),
           output(
             "\n\n<i>“很期待像奶牛一样被挤奶吗，" +
               oe() +
@@ -21144,7 +21144,7 @@
               ),
               bess.inventory.lowerUndergarment instanceof p.KI ||
                 output("如今黏糊糊的腰胯"),
-              output("."))
+              output("。"))
             : output("经历了一次微小高潮"),
           output(
             "\n\n[bess.name]听到你的戏弄话语，像猫一样弓起[bess.hisHer]后背，把[bess.hisHer]湿滑作响的",
@@ -21171,7 +21171,7 @@
             bess.inventory.lowerUndergarment instanceof p.KI
               ? output("到你手上")
               : output("塞在[bess.hisHer][bess.lowerUndergarment]里"),
-            output(".")),
+            output("。")),
           pc.hasCock() &&
             (output(
               "\n\n你再也忍耐不住，走到[bess.himHer]身后，",
@@ -21186,7 +21186,7 @@
               "用肉棒插入[bess.himHer]，深深埋进[bess.hisHer][bess.vagOrAss]。已经无法言语的[bess.name]呜咽着把[bess.hisHer]臀部向后撞向你，鼓励你播种[bess.hisHer]淫荡的",
             ),
             bess.hasVagina() ? output(" [bess.pussySimple]") : output("屁股"),
-            output("."),
+            output("。"),
             output(
               "\n\n[bess.name]的[bess.nipples]遭到挤奶时，[bess.hisHer]似乎高潮个不停，尤其是你的[pc.cock]还埋在[bess.himHer]体内。感受[bess.himHer]在你周围起伏收紧，让你快得离谱地抵达高潮。没过多久，你便呻吟着把[pc.cum]射进[bess.hisHer][bess.vagOrAss]深处。",
             ),
@@ -23350,7 +23350,7 @@
                   );
               }
               switch (
-                (output("."),
+                (output("。"),
                 output(
                   "\n\n若不是刚刚挨了那一连串撞击，你现在大概已经能够逃脱。雌性被排出后，那条沙虫或许只剩下一具充满黏胶的空壳。不知为何，她此刻只是像糖果店里的孩子般盯着你的屁股。这寄生虫究竟在做什么？答案很快揭晓；她向先前被舌头润滑过的肛门环喷出半透明翠绿色黏液，令你从齿间抽气。它触感冰凉，却像把强效药膏涂在晒伤处般灼烧；当她用卷须将其摊开时，又留下色情而幸福的快感。这一切到底有什么意义？如果她打算用愉悦按摩来讨好你，那可不会...操！她那些涂抹黏液的小触手每划过一次，都会把你的敏感度提升到从未想象过的层次！",
                 ),
@@ -23488,7 +23488,7 @@
                                   "猛烈喷射" +
                                     (1 === pc.vaginas.length ? "⁠" : ""),
                                 ),
-                      output(" [pc.girlCum].")))
+                      output("[pc.girlCum]。")))
                   : s >= 0
                     ? (output(
                         "你的[pc.cunts]收缩" +
@@ -23515,7 +23515,7 @@
                       output(
                         " " +
                           (1 === pc.vaginas.length ? "它的" : "他们的") +
-                          " [pc.girlCum].",
+                          "[pc.girlCum]。",
                       ))
                     : output(
                         "你的神经被从[pc.asshole]与裸露胯间向外辐射的淫欲热流彻底点燃。当这些感觉逐渐消退，留下的只有极乐与偶尔的肌肉抽搐。",
@@ -23800,7 +23800,7 @@
                                     (1 === pc.vaginas.length ? "⁠" : ""),
                                 ),
                       output(" [pc.girlCum]")),
-                    output("."))
+                    output("。"))
                   : s >= 0
                     ? (output(
                         "你的[pc.cunts]收紧" +
@@ -23830,7 +23830,7 @@
                                   "猛烈喷射" +
                                     (1 === pc.vaginas.length ? "⁠" : ""),
                                 ),
-                      output(" [pc.girlCum]."))
+                      output("[pc.girlCum]。"))
                     : output(
                         "你的神经迸发出淫欲热流，从[pc.asshole]和赤裸下体向外辐射。当这些感觉从体内消退时，只留下幸福与偶尔的肌肉抽动。",
                       ),
@@ -24101,7 +24101,7 @@
                         "揉弄你本就被撑开的孔洞，随后也滑入预先润滑的肉环，<b>撑开你的肛门通道</b>",
                       ),
                       (pc.ass.loosenessRaw = 3)),
-                  output("."),
+                  output("。"),
                   pc.buttChange(n.cockVolume(0)),
                   output(
                     "\n\n还没深入多少，新进入屁股的两根舌头便像藤蔓缠树般绕住第一根，以全新的三螺旋结构狠狠摧残你的屁股。后两根越钻越深，你感觉它们就像直肠中的搅拌器。与第一根不同，缠绕的双舌并未一路钻进肠道。相反，沙虫似乎更享受听你因快感呻吟，不断让最后两根触手状舌头进出你饱受蹂躏的肛门通道。你的神经因插入刺激而悸动，他持续滥用你的[pc.asshole]",
@@ -24326,7 +24326,7 @@
                                     "猛烈喷射" +
                                       (1 === pc.vaginas.length ? "⁠" : ""),
                                   ),
-                        output(" [pc.girlCum].")))
+                        output("[pc.girlCum]。")))
                     : s >= 0
                       ? (output(
                           "你的[pc.cunts]收缩" +
@@ -25732,7 +25732,7 @@
                               "，双手几乎消失在摇晃的软枕之间",
                             )),
                   pc.tailCount > 0 && output("，同时摇动[pc.tails]"),
-                  output("."))
+                  output("。"))
                 : pc.isBro()
                   ? output(
                       "你也把双臂交叠在自己的[pc.chest]前。<i>“好了，兄弟，不如这样：我负责放松，你负责温柔对我。听起来不错吧？帮我一个忙，也许我也会让</i>你<i>硬起来，”</i>你坏笑着说道。",
@@ -25804,7 +25804,7 @@
                         output(
                           "；巨汉轻轻擦过[pc.ears]时，一声呻吟从[pc.lips]间逸出",
                         ),
-                      output("."),
+                      output("。"),
                       output(
                         "\n\n你沉浸在热意与持续爱抚中，抬手触碰乔尔曼野兽般的面容，温柔摩擦他装甲般的下颌",
                       ),
@@ -25814,7 +25814,7 @@
                         output(
                           "，[pc.eachVagina]也在双腿之间因兴奋而充血",
                         ),
-                      output("."))
+                      output("。"))
                     : (output(
                         "乔尔曼兴奋地把你拉入怀里；能有一个体型更接近<i>他</i>的伴侣，令他激动不已。",
                       ),
@@ -25838,7 +25838,7 @@
                         output(
                           "，[pc.eachVagina]也在双腿之间因兴奋而充血",
                         ),
-                      output("."),
+                      output("。"),
                       output(
                         "\n\n你抬手紧紧抓住乔尔曼一根较大的角，本想说明这样你们就算<i>扯平</i>了；可你还没能与他四目相对，他便带着占有欲收紧手臂，发出深沉低吼，打断了你的尝试。看来只能以后再澄清了...",
                       )));
@@ -25870,7 +25870,7 @@
                 output(
                   "，你的[pc.balls]也在猛男带棱纹的长根上轻轻碰撞弹跳",
                 );
-              (output("."),
+              (output("。"),
                 output(
                   "\n\n仿佛经历了一段幸福永恒后，乔尔曼沿着你的下颌最后舔上一口，宣布你已经干净。你因他的热情而轻快发笑，却在爪子刮过[pc.chest]时尖叫出声。他开始玩弄你的[pc.nipples]；身体想在刺激中扭动，可他灼热的鳞片抚平了紧绷肌肉，你反而只在怀中轻轻颤抖，并会突然抽动",
                 ),
@@ -25879,7 +25879,7 @@
                       "；每当蜥蜴设法把粗大手指插进你的[pc.nipples]",
                     )
                   : output("；每当他拉扯你的[pc.nipples]"));
-              (output("."),
+              (output("。"),
                 pc.isLactating() &&
                   output(
                     "你的[pc.fullChest]把乳汁货物泄在乔尔曼装甲般的双手与身体上。他把沾满[pc.milk]的手举到唇边，黑色舌头射出，把手指舔得干干净净。你听见他抱怨什么“黏糊糊的鳞片”；巨汉把手放回[pc.chest]，用力抓捏。",
@@ -25917,7 +25917,7 @@
                   output(
                     "。你集中精神咬紧下巴，既渴望从背后环来的滑溜手掌给予更多，又不愿这一切结束；巨汉每次套弄到底时，你都会发出闷哼。就在你呼吸凌乱、身体紧绷，即将抵达辉煌巅峰时，他松开了你搏动的鸡巴",
                   )));
-              (output("."),
+              (output("。"),
                 pc.hasVagina() &&
                   (output(
                     "\n\n他迅速锁定你的[pc.clits]，用手指沿阴阜移动，挑逗[pc.eachClit]。他的触碰让你发出声声呻吟，下方双唇夹在沾满[pc.girlCum]的手指之间。两枚尖锐鳞爪弯曲着探入[pc.oneVagina]时，你突然一颤，半是惊恐，半是快感；他抓住外部褶皱的动作却无比顺滑。你在他怀里扭动呜咽，庆幸爪子显然被[pc.girlCumNoun]汁液浸得太湿太滑，无法造成伤害或不适；爪子与鳞片反而<i>恰好</i>带着足够锋利的边缘，以最淫荡的摩擦刺激内壁。脚趾即将因高潮蜷曲时，他却滑出[pc.vagina]；那令人神魂颠倒的摩擦消失，他把",
@@ -25928,7 +25928,7 @@
                   output(
                     "送到贪婪长舌旁，开心地隆隆作响，把自己舔净",
                   ),
-                  output(".")));
+                  output("。")));
               (output(
                 "\n\n<i>“操...该做爱了，”</i>他喘息道，因探索你的身体而过分兴奋。他调整姿势，让两只装甲手掌抓紧[pc.hips]，把",
               ),
@@ -25978,7 +25978,7 @@
                   output(
                     "\n\n<i>“这样才对，”</i>他对着[pc.ear]热切低语。你感觉沾满精液的手指落在[pc.ass]上，随后滑入；手指每一次扭动弯曲都在润滑肛门褶皱，令你呻吟，而他则咧嘴微笑。等他满意后，手指伴随诱人的“噗叽”声撤出括约肌，用剩余精液涂满带棱纹的巨型肉棒",
                   ),
-                  output(".")));
+                  output("。")));
               output(
                 "\n\n你感觉他绷紧身体，利用紧握把你更用力地拉向钝圆龟头，不断抵着你研磨。<i>“放松，[pc.name]，我保证你会享受的，”</i>他淫荡地低语，话语灼热得仿佛火焰正在舔舐脖颈。灼热呼吸、蒸腾氛围、温暖怀抱；这一切已经令你相当放松，但你仍叹了口气，扭动后臀回应。这似乎令金属蜥蜴满意；他突然挺入，伴随湿润的<i>啵</i>声进入时，你的呼吸顿时卡住。",
               );
@@ -26035,7 +26035,7 @@
                         e +
                         "]，挤压起皱",
                     ));
-              (output("."),
+              (output("。"),
                 output("\n\n你把一只手移到[pc.belly]上，"),
                 pc.bellyRating() >= 30
                   ? output(
@@ -26152,7 +26152,7 @@
                           : output(
                               "你的[pc.cum]撞上乔敏掌心，令他惊讶地闷哼，几乎迫使那只坚硬手掌离开[pc.cockHeadBiggest]。浓稠精流从巨人指间喷出，在你、床铺、乔敏甚至部分家具上覆盖一层层滚烫而充满麝香的精液",
                             ),
-                      output("."),
+                      output("。"),
                       pc.cockTotal() > 1 &&
                         output(
                           "由于你的[pc.multiCocks]，这片甜美狼藉变得更加严重。",
@@ -26266,7 +26266,7 @@
                       output(
                         "；[pc.tails]的动作也短暂吸引了他的注意",
                       ));
-                  (output(". "),
+                  (output("。 "),
                     pc.exhibitionism() < 33 ||
                       (pc.exhibitionism() < 50
                         ? output(
@@ -26300,7 +26300,7 @@
                         output(
                           "\n\n[pc.tailCunts]在[pc.tailCocks]的戳弄间摩擦他的脸，争夺蜥蜴注意，同时让鳞片沾满雌液；他为此哼了一声。[pc.OneTailCunt]随后沿躯干向下爬，你欣喜地让它缠住巨人的肉棒",
                         ),
-                        output("."))
+                        output("。"))
                       : pc.hasTailCock()
                         ? output(
                             "兴奋的[pc.tailCocks]撞上鼻吻时，他惊讶低吼；你每次用它们轻戳鳞片，越来越多前液都会让他的吻部闪闪发亮。你叫喊大笑，蜥蜴顽皮地轻咬[pc.tailCocks]各处，同时因你的反应露出淘气笑容。",
@@ -26327,7 +26327,7 @@
                   pc.isLactating() &&
                     output("，[pc.milk]从指缝渗出");
                   if (
-                    (output("."),
+                    (output("。"),
                     !pc.hasCock() || (pc.hasVagina() && !pc.isBlocked(0)))
                   ) {
                     if (pc.hasVagina()) {
@@ -26449,7 +26449,7 @@
                           output(
                             "，而你的[pc.cum]则涂满牛形腹部和乔敏的床",
                           ),
-                        output("."),
+                        output("。"),
                         pc.hasTailCunt()
                           ? (output(
                               "\n\n你的高潮也触发了[pc.tailCunt]，它吮吸拉扯巨人的肉棒，围着那根怪物般带凸纹的阴茎疯狂扭动缠绕，同时用雌液浇湿他的胯部。乔敏被推过临界点，只能闷哼喘息；覆甲大腿颤抖，随后缓慢而<i>猛烈</i>地挺入你尾部裂缝。他粗大沉重的睾丸随每次突刺摆动，即使逐渐收紧，仍伴着每次雄健泵动抽搐。",
@@ -26571,7 +26571,7 @@
                         output(
                           "，夹杂[pc.balls]有力的搏动与悸动",
                         ),
-                      output("."),
+                      output("。"),
                       output(
                         "\n\n[pc.Feet]刨抓着坚固床架，你再也无法抵抗那股紧绷热意，尤其是乔敏的黑舌正坚持索取你的释放。你无法克制，发出低沉呻吟；即将射出的种液令[pc.eachCock]胀大，熔融激情从[pc.eachCockHead]强行涌出的难言极乐吞没你整个存在，而你",
                       ),
@@ -27823,7 +27823,7 @@
               "\n\n你浑身汗水、意志坚定，准备让卵撑开肛门的第二部分。大型肛门寄生虫的存在已经替你为此刻做好准备，可这颗卵甚至比她还大！为了加快过程，每当感觉她开始拉扯，你便用肛门肌肉向外推。缓慢却坚定地，椭圆物光滑尖端逐渐被臀虫的内部孔口吞没，直到它出乎意料地滑过中点",
             ),
             n >= 0 && output("，还从[pc.oneCock]中挤出一些前液"),
-            output("."),
+            output("。"),
             output(
               "\n\n这次小插曲让你嘶嘶地深吸一口气，随后大声呻吟；寄生虫通过神经连接传来的感觉与你自身快感混杂在一起。适应卵突然抵达的新位置时，你细细品味屁股和她的产卵通道同时被撑开的触感。卵的形状从臀瓣之间明显鼓出‘你的’肛门环，最后一次扩张正在等待。",
             ),
@@ -30192,7 +30192,7 @@
             GLOBAL.TYPE_CANINE,
             "Ausar",
             "Ausar",
-            "Get a knotted, ausar penis.",
+            "获得一根带肉结的奥萨阴茎。",
           ]),
           t.push([
             GLOBAL.TYPE_FELINE,
@@ -30259,7 +30259,7 @@
               GLOBAL.TYPE_SAURIAN,
               "Saurian",
               "Dinosaur",
-              "Get a giant dinosaur dick.",
+              "获得一根巨大的恐龙阴茎。",
             ])),
           t.length > 14)
         ) {
@@ -30282,9 +30282,9 @@
                   return i(e);
                 },
                 "肉棒选择：".concat(
-                  s === r ? s : "".concat(s, " to ").concat(r),
+                  s === r ? s : "".concat(s, "至").concat(r),
                 ),
-                t === a ? t : "".concat(t, " through ").concat(a, "."),
+                t === a ? t : "".concat(t, "到").concat(a, "。"),
               );
             };
             for (a.s(); !(o = a.n()).done; ) s();
@@ -30348,7 +30348,7 @@
                     t === o
                       ? g.m.toDisplayCase(t)
                       : ""
-                          .concat(g.m.toDisplayCase(t), " to ")
+                          .concat(g.m.toDisplayCase(t), "至")
                           .concat(g.m.toDisplayCase(o)),
                   ),
                   t === o
@@ -30499,7 +30499,7 @@
                   (void 0 === flags.DONG_DESIGNER_MALFUNCTIONED
                     ? "糟糕"
                     : "操，别再来一次") +
-                  ".",
+                  "。",
               ),
               output(
                 "\n\n肉棒设计师内部已经像上次那样震动发热，但这次几乎热得过头，令人不适。汗水从你的额头冒出",
@@ -30679,7 +30679,7 @@
                 : pc.wettestVaginalWetness() >= 2
                   ? output("沿大腿涓涓流下")
                   : output("眼看就要滴落大腿"),
-              output(".")),
+              output("。")),
             output(
               "。即使有密封，箱子仍发出湿黏挤压声。每一声淫荡水响都伴随[pc.cock " +
                 e +
@@ -30851,7 +30851,7 @@
                       output(
                         "——松口气是因为飞船通风时不会整天散发[pc.cum]气味，失望则是因为自己的生育力显然减弱了",
                       ),
-                    output(".")),
+                    output("。")),
                   pc.applyCumSoaked(),
                   n && pc.shower(),
                   IncrementFlag("DONG_DESIGNER_BACKWASHED"))
@@ -31914,7 +31914,7 @@
                   output(
                     "，挤满墙壁的控制台和计算机没有发出一丝低语，也没有闪烁一下。烧焦塑料气味弥漫空气",
                   ),
-                output("."),
+                output("。"),
                 !1)
           );
         }),
@@ -36032,7 +36032,7 @@
                                           "桌子，并滴落到地板上",
                                         )
                                       : output("你的[pc.lowerGarment]"),
-                                    output("."))));
+                                    output("。"))));
                             pc.hasCock() &&
                               (output("血液涌向[pc.eachCock]，"),
                               1 === pc.cockTotal()
@@ -38530,7 +38530,7 @@
                   (pc.faceType = GLOBAL.TYPE_BADGER),
                   pc.clearFaceFlags(),
                   pc.addFaceFlag(GLOBAL.FLAG_MUZZLED))
-                : output("."),
+                : output("。"),
               pc.earType !== GLOBAL.TYPE_BADGER
                 ? (output(
                     "你的[pc.ears]开始刺痒，随即变形重塑、长出皮毛，最终化作更适合天然鼬科兽化人的模样。<b>你现在拥有獾耳！</b>",
@@ -38539,7 +38539,7 @@
                   pc.clearEarFlags(),
                   pc.addEarFlag(GLOBAL.FLAG_FURRED),
                   (pc.earLength = 1))
-                : output("."),
+                : output("。"),
               pc.femininity < 75 && (pc.femininity = 75),
               pc.lipMod < 1 && (pc.lipMod = 1),
               output(
@@ -38717,7 +38717,7 @@
                     output(
                       "——尽管他们大概不会这么做，因为人工增强算是相当小众的性癖，不过谁知道呢...",
                     ),
-                  output("."),
+                  output("。"),
                   output(
                     "\n\n<i>“嘿，獾，你考虑过卖掉一座硅胶罐吗？”</i>你问。",
                   ),
@@ -40930,7 +40930,7 @@
                                       "纯净清除",
                                       "".concat(
                                         $n["pure purge"].toLocaleString(),
-                                        " credits. Removes all evidence of troublesome mating organs.",
+                                        "信用点。清除所有麻烦的交配器官。",
                                       ),
                                     )
                                   : addDisabledButton(
@@ -40976,7 +40976,7 @@
                           "阴茎异常勃起净除",
                           "".concat(
                             $n["priaprism purge"].toLocaleString(),
-                            " credits. Removes all masculinity endowments, big and small.",
+                            "信用点。清除所有大大小小的男性禀赋。",
                           ),
                         )
                       : addDisabledButton(
@@ -41016,7 +41016,7 @@
                           "阴茎修剪",
                           "".concat(
                             $n["phallus pruning"].toLocaleString(),
-                            " credits. Removes a single phallus of the doctor’s choice.",
+                            "信用点。移除一根由医生选择的阴茎。",
                           ),
                         )
                       : addDisabledButton(
@@ -41069,7 +41069,7 @@
                             "绝育",
                             "".concat(
                               $n.neutering.toLocaleString(),
-                              " credits. Removes external gonads and testicular tissue.",
+                              "信用点。移除外生殖腺及睾丸组织。",
                             ),
                           )
                         : addDisabledButton(
@@ -41128,7 +41128,7 @@
                               "避孕处理",
                               "".concat(
                                 $n["birth-proofing"].toLocaleString(),
-                                " credits. Converts all vaginas and associated wombs to less libidinous tissues.",
+                                "信用点。将所有阴道及相关子宫转化为性欲更低的组织。",
                               ),
                             )
                           : addDisabledButton(
@@ -41147,7 +41147,7 @@
                               "阴道替换",
                               "".concat(
                                 $n["vagina replacement"].toLocaleString(),
-                                " credits. Replaces a single vagina with safe, non-sexualized tissue.",
+                                "信用点。用安全、无性化的组织替换一个阴道。",
                               ),
                             )
                           : addDisabledButton(
@@ -41196,7 +41196,7 @@
                           "“奶架”切除",
                           "".concat(
                             $n["rack removal"].toLocaleString(),
-                            " credits. Reduces mammary tissue to acceptable biological minimums.",
+                            "信用点。将乳腺组织缩减至可接受的生物学最低限度。",
                           ),
                         )
                       : addDisabledButton(
@@ -44064,7 +44064,7 @@
             pc.inventory.hasLowerUndergarment &&
               output(" [pc.lowerUndergarment]"),
             output("拍打")),
-          output("."),
+          output("。"),
           output(
             "\n\n<i>“嘿，斯蒂尔。不知道你刚才是否清醒到能记住，不过我今天要出门。桌上有些剩饭，想吃就热一下，不过我觉得你大概不会饿。想一起消磨时间的话，再来找我。”</i>",
           ),
@@ -44610,7 +44610,7 @@
             pc.inventory.hasLowerUndergarment &&
               output(" [pc.lowerUndergarment]"),
             output("拍打")),
-          output("."),
+          output("。"),
           output(
             "\n\n<i>“嘿，斯蒂尔，不知道你当时醒没醒，能不能记住，不过我今天要出门。桌上有些剩饭，想吃的话可以热一下，不过我感觉你不会饿。想一起消磨时间就再来找我。",
           ),
@@ -44669,7 +44669,7 @@
                 output(
                   "同时顽皮地把奶子挤在一起，随后松开，让它们一阵晃荡",
                 ),
-              output("."),
+              output("。"),
               output(
                 "他咧嘴示意你继续，显然很满意你的投入。他在座位上挪了挪，如果让你猜，你会说是因为他硬了。你顽皮地笑着继续挑逗他，双手慢慢上下抚摸躯干，随后拿起放在座位上的背心。你把它贴在胸前，看看是否合身，并征求伊丹意见。",
               ),
@@ -44764,7 +44764,7 @@
                 ? output(
                     "，肉棒随即在身下皮革上喷出一道精液。",
                   )
-                : output("."),
+                : output("。"),
               output(
                 "\n\n<i>“你真的很喜欢这样，对吧，斯蒂尔？”</i>伊丹一边说，一边向后抽出，为又一次稳定插入做准备。<i>“我现在开始更了解你了——你总是回来找我，而且我觉得你其实比我还喜欢这种事。”</i>",
               ),
@@ -44851,7 +44851,7 @@
                 output(
                   "同时顽皮地把奶子挤在一起，随后松开，让它们一阵晃荡",
                 ),
-              output("."),
+              output("。"),
               output(
                 "\n\n他咧嘴一笑，示意你继续，显然很满意你如此投入。他在座位上挪动了一下，要你猜的话，那是因为他正在勃起。你顽皮地笑着继续挑逗他，双手缓慢上下抚摸躯干，随后拿起座位上的马甲。你把它贴在胸前看看是否合身，并询问伊丹的意见。",
               ),
@@ -46037,7 +46037,7 @@
                                     output(
                                       "\n\n<i>“为什——么外星人都这么恶心？”</i>女性呻吟着，把[pc.cum]从眼睛旁拨开",
                                     )));
-                                (output("."),
+                                (output("。"),
                                   output(
                                     "\n\n两人怒瞪着你，擦拭嘴巴，等你离开。你却不慌不忙，先品尝酒吧里的东西，迅速灌下一杯灼热的加比拉尼威士忌，再把仍在滴液的巨型肉棒伸进热水浴缸搅动一圈，最后才从舱门荡出去。等你的[pc.footOrFeet]" +
                                       (1 === pc.legCount ? "是" : "是") +
@@ -46586,7 +46586,7 @@
                         (e >= 0 ? "[pc.girlCum]" : "天然润滑液") +
                         "自由渗出",
                     ),
-                  output("."),
+                  output("。"),
                   output(
                     "\n\n<i>“喜欢吗，小混蛋？”</i>你柔声问道，一边在深处搅动他，一边欣赏这个被压住的加比拉尼玩物脸上涣散的神情。<i>“比朝我开枪还有趣，对吧？”</i>",
                   ),
@@ -46728,7 +46728,7 @@
                                 "]在润滑充分的猛撞下再次紧缩，肆意喷出[pc.girlCum]"
                               : "；前列腺得到它应得的、润滑充分的猛击，你的[pc.cock]渗出最后一点[pc.cum]"),
                         ),
-                      output("."),
+                      output("。"),
                       output(
                         "\n\n然而仍然、仍然如此：当你停止翻腾、因最纯粹的满足而容光焕发，撑起[pc.knees]俯视他时，发现男性加比拉尼的鸡巴依旧火热坚硬，而他几乎因挫败而啜泣。",
                       ),
@@ -48162,7 +48162,7 @@
             0,
             "口交",
             function () {
-              return li("口交");
+              return li("oral");
             },
             "口交",
             "用嘴好好伺候这个加比拉尼女人。",
@@ -48185,7 +48185,7 @@
                   1,
                   "一个男孩",
                   function () {
-                    return li("一个");
+                    return li("one");
                   },
                   "一个男孩",
                   "好好骑在猫男孩身上当攻。",
@@ -48194,7 +48194,7 @@
                   2,
                   "两个男孩",
                   function () {
-                    return li("两个");
+                    return li("two");
                   },
                   "两个男孩",
                   "来一场精力充沛的前后夹击。",
@@ -48236,7 +48236,7 @@
                     3,
                     "憎恨性爱",
                     function () {
-                      return li("憎恨");
+                      return li("hate");
                     },
                     "憎恨性爱",
                     "同样恶毒而猛烈地对待乌娜。",
@@ -48450,7 +48450,7 @@
               0,
               "顺从",
               function () {
-                return li("顺从");
+                return li("acquiesce");
               },
               "顺从",
               "更多练习意味着舔更多小穴。人人都赢，对吧？",
@@ -48459,7 +48459,7 @@
               1,
               "掌握主动",
               function () {
-                return li("主动");
+                return li("charge");
               },
               "掌握主动",
               "去他的。该让这个小混蛋领教毕生难忘的一舔了。",
@@ -48667,16 +48667,16 @@
             pc.hasCock()
               ? pc.hasCock() && !pc.hasVagina()
                 ? addButton(0, "继续", function () {
-                    return li("一男");
+                    return li("one M");
                   })
                 : (addButton(0, "骑乘他", function () {
-                    return li("一女");
+                    return li("one F");
                   }),
                   addButton(1, "肛交他", function () {
-                    return li("一男");
+                    return li("one M");
                   }))
               : addButton(0, "继续", function () {
-                  return li("一女");
+                  return li("one F");
                 }));
         else if ("one F" === e)
           (showBust(Vs(!0)),
@@ -48738,7 +48738,7 @@
               output(
                 "上；[pc.nipples]随着贯穿全身的兴奋而肿胀喷涌",
               )),
-            output("."),
+            output("。"),
             output(
               "\n\n尽管戈迪的身躯和脸庞都被强烈的兴奋攫住，即便你在自己高潮的支配下疯狂骑乘，他却仍未射精；他大口深呼吸，硬是将高潮压住，深情地仰望你，等待指示。多乖的男孩！无论他们长得多么健壮，凯斯里特人显然都把男性训练得<i>非常</i>好。",
             ),
@@ -48926,7 +48926,7 @@
             (t.cocks[1].cLengthRaw = 8),
             (t.elasticity = 2),
             addButton(0, "继续", function () {
-              return li("前后夹击");
+              return li("spitroasted");
             }));
         else if ("spitroasted" === e) {
           (showBust(Vs(!0), petr.bustString(!0)),
@@ -49054,7 +49054,7 @@
               "。片刻后，凯斯里特人带着喘息的呼气加入了你含混湿润的呻吟；他更加用力地将阴茎顶入你颤抖的甬道，温暖的精液填满你的",
             ),
             s ? output("结肠") : output("子宫"),
-            output("."),
+            output("。"),
             output(
               "\n\n彼得没有加入，只带着平静而超然的愉悦，看着你们两人熬过高潮，同时轻柔地让自己粗壮、血管分明的肉棒在你的唇间来回进出。直到你变成柔软、不断渗液的一团，感觉另一个男孩向后退去，满足后的阴茎从你漏液的",
             ),
@@ -49321,7 +49321,7 @@
                 ),
             output("，开始脱下[pc.gear]"),
             t > 1 && output("，一件接一件"),
-            output("."),
+            output("。"),
             pc.inventory.hasLowerUndergarment &&
               !pc.isCrotchExposed() &&
               !Ws(pc.inventory.lowerUndergarment))
@@ -49378,7 +49378,7 @@
                   output(
                     "，还漂亮地脱下[pc.upperGarment]，现在身上只剩[pc.lowerGarment]",
                   ),
-              output("."),
+              output("。"),
               pc.exhibitionism() < 66
                 ? output(
                     "你希望自己双颊发烫的样子不会太明显。",
@@ -49416,7 +49416,7 @@
                   output(
                     "，还漂亮地脱下[pc.upperGarment]，现在身上只剩[pc.lowerGarment]",
                   ),
-              output("."),
+              output("。"),
               pc.exhibitionism() < 66
                 ? output(
                     "你希望自己双颊发烫的样子不会太明显。",
@@ -50193,11 +50193,11 @@
               textify(
                 Cs ||
                   (Cs = (0, jo.Z)([
-                    "The next couple of months are a whirl. Una has you hand the registration of <i>[pc_ship.theName]</i> over to her, then fires the crew. This is only reasonable - the mission you brought them on board for is over and it’s not fair to expect them to hang on while you evade Tarkus High Command and the various bounty hunters they put on your trail.\n\n\tUna schemes and schemes while you ferry her around the sketchier corners of the frontier. She’s going to become a pirate - but no, piracy is a mug’s game, and dirty besides. She’s going to become a smuggler - but no, too dangerous. She’s going to forge a new identity - but no, that cow Oreol will only sniff her out again. It might get tiresome being stuck with a mind like this for too long, but the thing is, it moves so fast it never entirely gets boring. The squat turquoise hellion will construct an entire working world of amorality in the morning and bat it aside like it was a child’s lumibloks in the afternoon.\n\n\tYours is not to think anyway. You’re a tool, and sometimes a toy. Someone to worship her pussy while she thinks and something to work her aggressions out on at the end of the day with one squishy shove of her thighs after another. She never loses her taste for those things.\n\n\tEventually you arrive on Dhaal, and it is here that her mercurial ambitions take shape and form. Una uses her ill-gotten gains (and most of yours) to form a new zaibatsu, centered around offworld trade and industry. In the oligarchical environment of Dhaal this would ordinarily be suicidal, but Una has the expat community of gabilani here to work with, all too eager to be given opportunities - as well as your contact book. Condinted Corp quickly rises towards the balmy clouds, challenging the calcified old order, winning market share and contracts with cheap, reliable minerals and exotic, cutting edge genemods.\n\n\tThe other zaibatsus of course do their best to sabotage you. But here, again, Una has you. An experienced and unswervingly loyal [pc.characterClass] to catch their assassins and infiltrators. To break into their own corpo fortresses and lighten them of their industrial secrets. The sex you have after particularly successful missions, when you can scatter glowing sheets of priority five information over the sheets and then screw her over them, bounce her chubby feet towards the ceiling in your penthouse suite, the way she growls and squeals and pulls your hair and tells you to do it more, more, more - better than anything in the entire galaxy. You can float through whole days afterwards.\n\n\t[pc.isFemboy|With rigorous, targeted exercise and a well controlled diet Una ensures you remain sleek and gorgeous, with a soft rump but lissom limbs.",
+                    "接下来几个月如旋风般掠过。乌娜让你把<i>[pc_ship.theName]</i>的登记转交给她，随后解雇船员。这很合理：你招募他们执行的任务已经结束，不能指望他们陪你逃避塔库斯最高指挥部和派出的赏金猎人。\n\n\t你载着乌娜穿梭边疆较阴暗的角落，她不断策划。要当海盗，不，海盗是傻瓜的肮脏游戏；要当走私者，不，太危险；要伪造身份，不，奥雷奥尔那个母牛仍会嗅出她。长久被这种头脑困住或许很累，但它转得太快，从不真正无聊。这个矮壮青绿的小恶魔，早晨能建成一整套不道德世界，下午又像拍开孩子的荧光积木般将其推翻。\n\n\t反正你不负责思考。你是工具，有时也是玩具，是她思考时膜拜阴部的人，也是每天结束时承受她一记又一记柔软大腿挤压、供她发泄怒气的东西。她从未厌倦这些。\n\n\t最终你们抵达达尔，她变化无常的野心在此成形。乌娜用不义之财（以及你的大部分钱）建立新财阀，专注外星贸易与工业。在达尔的寡头环境中，这通常等同自杀，但她有当地加比拉尼侨民和你的人脉可用。孔丁特公司迅速崛起，挑战僵化旧秩序，以廉价可靠矿物和尖端异域基因改造赢得市场与合同。\n\n\t其他财阀当然竭力破坏你们，但乌娜还有你：经验丰富、忠贞不渝的[pc.characterClass]，负责抓住刺客与渗透者，闯入企业堡垒窃取工业秘密。成功任务后的性爱胜过银河一切：五级优先情报散在床单上，你在顶层套房把她压在上面猛操，让胖脚朝天弹动；她咆哮尖叫、扯你头发，要你继续、继续、继续。事后你能飘飘然好几天。\n\n\t[pc.isFemboy|乌娜以严格针对性锻炼和受控饮食，确保你保持纤细美丽，屁股柔软、四肢修长。",
                     "",
-                    "\n\t|Una ensures you remain trim and sleek with rigorous exercise and a well controlled diet. Not hugely muscular - you know what she likes. Elegant. Pert. A touch twinkish.",
+                    "\n\t|乌娜以严格锻炼和受控饮食，确保你保持苗条纤细。她不喜欢肌肉太多：要优雅、挺翘，略带纤弱少年感。",
                     "",
-                    "]\n\n\tIf she ever fancies something bigger that can be arranged anyway. Condinted Corp is successful enough that she can quickly afford to maintain a harem of boys the puppyishness of which puts Petr and Godi to shame. After the morning’s business is taken care of the gabilani will often retire with her laptop for a long lunch of getting hand-fed zaikan delicacies and being vigorously double teamed by two or three of them. Her appetites only seem to grow as she gets more powerful, in tandem with her ass, paunch and thighs from all that good living. You don’t mind. You only need soft, teal flesh to smother your face to be reminded what it’s all for. She only does it for you, sits on your face while she’s at her desk or in the evening while she works, lets you lap at her split, oily cunt. Cool hums of approval and the click of a keyboard as you slip your [pc.tongue] into the Lady’s sex deep. Heaven.",
+                    "]\n\n\t若她想要更大的东西，也很容易安排。孔丁特公司大获成功，她很快养起一群温顺程度令佩特和戈迪相形见绌的男宠。上午事务结束后，她常带笔记本去享用漫长午餐，由人喂食扎伊卡美食，再让两三个男宠猛烈夹击。权力越大，她的胃口也越大；优渥生活令屁股、肚腩与大腿一同增长。你并不介意，只要柔软青绿色肉体盖住脸，就会想起一切为了什么。她只会为你这样做：办公或晚间工作时坐在脸上，让你舔开油润阴部。你把[pc.tongue]深深探进女士性器，耳边只有冷静满意的轻哼与键盘敲击。天堂。",
                   ])),
                 pc.cocks.length > 1
                   ? "她几乎切除了你所有肉棒，只留一根。用她的话说，它们太粗野、太难控制。"
@@ -50828,7 +50828,7 @@
                           1 === pc.balls
                             ? output("[pc.ball]")
                             : output("[pc.balls]"),
-                          output(".")));
+                          output("。")));
                       (output(
                         "\n\n还不错。不过口交在哪儿都能得到，现在该利用这团黏胶的独特性质了。你让她把自己弄得又硬又挺，任由她用唾液把[pc.cock]擦得锃亮，随着脑袋每次起伏都泛起光泽，然后才进入正餐。你轻轻推她一下，恰好让那真空般的嘴从湿滑肉棒上弹开。黏胶女孩咯咯笑着仰躺下来，分开双腿，露出淫液滴淌的三角秘处，成熟饱满，等待插入。她眼神可爱而饥渴，央求你操她。这并非你原本的想法，但你暂时配合，滑入她双腿之间，把腿架上肩膀，以便毫无阻碍地接触胯部；为容纳你的身体，她的圆臀离地抬起一英寸。",
                       ),
@@ -51535,7 +51535,7 @@
                         : output(
                             "胯间，却发现那里没有生殖器，因不满而轻轻咂舌",
                           ));
-                  (output("."),
+                  (output("。"),
                     pc.hasCock()
                       ? pc.biggestCockLength() < 18 && pc.hasCock()
                         ? (output(
@@ -52219,7 +52219,7 @@
                 (n +=
                   "\n\n片刻后，你叫她：<i>“" +
                   (pc.isBimbo()
-                    ? "Umm... [gooarmor.name]?"
+                    ? "嗯...[gooarmor.name]？"
                     : "出什么事了吗，[gooarmor.name]？") +
                   "”</i>她没有回答，只是稍稍扭动...你的耳朵似乎还捕捉到一丝咯咯笑声？无论如何，她似乎想让你主动靠近...于是你照做了。"),
                 processTime(1),
@@ -52488,7 +52488,7 @@
                     ? "嗯，听起来确实超级美味！然后再去海滩星球！"
                     : "你笑了。她一定非常喜欢冰淇淋！")),
                 pc.hasStatusEffect("Bitterly Cold") || i.push(r),
-                (r = " the freezing weather."),
+                (r = "严寒天气。"),
                 (r +=
                   "\n\n<i>“...可是它实在太——" +
                   (pc.hasHeatBelt() ? "cold here!" : "c-c-c-cooooooold...") +
@@ -52581,7 +52581,7 @@
                   "New Texas" === getPlanetName() &&
                   !InShipInterior() &&
                   i.push(r),
-                (r = " Anno’s grooming habits."),
+                (r = "安诺的梳洗习惯。"),
                 (r +=
                   "\n\n<i>“...所以我觉得，要是她多研究一下，这个方法应该会有帮助。哦，不知道她的尾巴能变得多蓬松...”</i>她思索道。"),
                 (r +=
@@ -52623,7 +52623,7 @@
                   window.hasVarmintBuddy() &&
                   InRoomWithFlag(nn.tb.OUTDOOR) &&
                   i.push(r),
-                (r = " some weird crime statistics."),
+                (r = "一些奇怪的犯罪统计数据。"),
                 (r +=
                   "\n\n<i>“...真的吗？我都不知道那样会坐牢！”</i>她评论道。<i>“那如果——”</i>[gooarmor.name]迅速意识到自己身在何处。<i>“呃，当我没说！”</i>"),
                 (r +=
@@ -52665,7 +52665,7 @@
                   "\n\n[gooarmor.name]在你周身扭动，回应道：<i>“想改变我穿在你身上的样子吗？”</i>"),
                 pc.isBimbo()
                   ? (n += "\n\n<i>“呀！真的！”</i>你迫不及待地点头。")
-                  : (n += "\n\nYou confirm that you do."),
+                  : (n += "\n\n你确认确实如此。"),
                 void 0 === flags.GOO_ARMOR_CUSTOMIZE ||
                 flags.GOO_ARMOR_CUSTOMIZE < 2
                   ? (n += "\n\n<i>“当然，尽管说！”</i>")
@@ -52715,7 +52715,7 @@
                   (InShipInterior()
                     ? "附近一台会投射出镜子的控制台，原本是为了"
                     : "你的百科终端；它启动一面全息投影镜，而你调整好") +
-                  " to show your full frame."),
+                  "，以显示你的全身。"),
                 (n += "\n\n" + qi(!0)),
                 processTime(2),
                 Wi(t),
@@ -52729,7 +52729,7 @@
                   : pc.isNice()
                     ? (n += " goo friend")
                     : (n += " silver companion"),
-                (n += " up and down, thinking."),
+                (n += "上下打量，陷入思索。"),
                 (n +=
                   "\n\n[gooarmor.name]回头回应：<i>“想换个样子吗？”</i>"),
                 (n += "\n\n你点点头，又思考了一会儿。"),
@@ -53255,7 +53255,7 @@
                 (n +=
                   "\n\n<i>“U" +
                   (pc.isBimbo() ? "mmmmmmmmm" : "h") +
-                  "... you?”</i> you respond."),
+                  "...你？”</i>你回答。"),
                 (n +=
                   "\n\n看见你的反应，[gooarmor.name]用一只手掩住轻笑，以维持端庄。<i>“很抱歉，恐怕你认错人了。这位‘[gooarmor.name]’是谁？也许是个偷渡客？”</i>她的眼睛审视着你。<i>“我可以试着帮你找她——我们在</i>新星号<i>上非常认真地处理失踪人口案件。”</i>"),
                 (n +=
@@ -53455,7 +53455,7 @@
                           (1 === pc.vaginas.length ? "y" : "ies") +
                           " out for a breather"),
                       (n += l ? ", too!" : "?"))
-                    : (n += "Hm, a blank canvas here?"),
+                    : (n += "嗯，这里还是一张白纸？"),
                   (n += "”</i>")),
                 (n +=
                   "当她的身体继续爬上你时，触须绕过你的胸腔，从腋下扭动穿过，包裹住躯干其余部分，"),
@@ -53527,7 +53527,7 @@
                   : pc.isNice()
                     ? (n += "Of course, why not?")
                     : pc.isMischievous()
-                      ? (n += "Sure, you’d like that.")
+                      ? (n += "当然，你会喜欢的。")
                       : pc.isAss()
                         ? (n += "也许吧。你得考虑一下。")
                         : (n += "Sure, why not?"),
@@ -53760,7 +53760,7 @@
                 : pc.isNice()
                   ? (o += " silvery goo friend")
                   : (o += " silver companion"),
-              (o += " as “[gooarmor.name]”."),
+              (o += "，称作“[gooarmor.name]”。"),
               void 0 !== flags.GOO_ARMOR_NAME_CHANGE
                 ? flags.GOO_ARMOR_NAME_CHANGE >= 3 &&
                   flags.GOO_ARMOR_NAME_CHANGE % 3 == 0
@@ -55236,7 +55236,7 @@
                     pc.hasVagina() || pc.balls > 0
                       ? (o += "First, she")
                       : (o += "She"),
-                    (o += " starts with your [pc.cocks]."),
+                    (o += "从你的[pc.cocks]开始。"),
                     1 === pc.cocks.length)
                   )
                     ((o += "她试探性地撸动你的"),
@@ -55248,7 +55248,7 @@
                       (o += "你的男性象征，随后花片刻"),
                       pc.cocks[0].hasFlag(GLOBAL.FLAG_FORESKINNED) &&
                         (o += " pinch your foreskin and"),
-                      (o += " tease your [pc.cockhead 0]."),
+                      (o += "挑逗你的[pc.cockhead 0]。"),
                       (o +=
                         "<i>“嗯，好美味的肉棒，[pc.name]，”</i>她一边评价，一边在你的龟头制造一大团银色凝胶，再让它朝根部起伏而下；它模仿一个头部鼓起的安全套，为你献上一场充满情欲的深喉。"),
                       pc.lust() >= 33
@@ -55332,7 +55332,7 @@
                       p &&
                         pc.cocks[0].hasFlag(GLOBAL.FLAG_FORESKINNED) &&
                         (o += " pinch your foreskins and"),
-                      (o += " tease your [pc.cockheads]."),
+                      (o += "挑逗你的[pc.cockheads]。"),
                       (o +=
                         "<i>“嗯，好美味的肉棒们，[pc.name]，”</i>她一边评价，一边制造数团银色凝胶，每根龟头各一团，再让它们朝根部起伏而下；每团都模仿一个头部鼓起的安全套，为你献上一场充满情欲的深喉。"),
                       pc.lust() >= 33
@@ -55927,9 +55927,9 @@
                   return i(e);
                 },
                 "徽章选择：".concat(
-                  s === r ? s : "".concat(s, " to ").concat(r),
+                  s === r ? s : "".concat(s, "至").concat(r),
                 ),
-                t === a ? t : "".concat(t, " through ").concat(a, "."),
+                t === a ? t : "".concat(t, "至").concat(a, "。"),
               );
             };
             for (a.s(); !(o = a.n()).done; ) s();
@@ -57148,7 +57148,7 @@
                     : pc.isBro() || pc.isMischievous()
                       ? output("坏笑")
                       : output("愁眉苦脸"));
-                (output("."),
+                (output("。"),
                   output(
                     "\n\n<i>“所以，那个，我可以跟你回去吗...拜托拜托拜托拜托...拜托？”</i>她睁大双眼，双手合在一起乞求。",
                   ),
@@ -57990,7 +57990,7 @@
                           "你叹了口气。那就是[lane.heShe]，坐在[lane.hisHers]那间小屋里，位于",
                         ),
                         output("一片森林中央"),
-                        output("."),
+                        output("。"),
                         output(
                           "\n\n你没有告诉" +
                             Er().short +
@@ -58699,7 +58699,7 @@
                           ? output(
                               "。你的目光牢牢黏在[lane.himHer]身上，从[lane.hisHer]肩部的隆起一路追随到[lane.hisHer]尾巴与[lane.hisHer]后腰相接之处....",
                             )
-                          : output(".")),
+                          : output("。")),
                     output("\n\n"),
                     pc.isTaur()
                       ? output(
@@ -59244,7 +59244,7 @@
                     output(
                       "，它顶弄着你空无一物的胯间，莱恩失望地咕哝了一声。他仍继续动作，但显然没有得到自己想要的那么多快感",
                     );
-                  (output("."),
+                  (output("。"),
                     output(
                       "\n\n<i>“我喜欢[pc.raceCute]的屁股，”</i>他说。他俯身向前，将胸膛和腹部贴在你的上下背部。他探出舌头，沿你的耳后舔过，让你一阵陶醉。<i>“比戴纳尔人的屁股好多了。我们的又硬又硌人，可像你这样的屁股...”</i>他又一次将肉棒贴着你划过",
                     ),
@@ -59558,7 +59558,7 @@
                       output(
                         "，从你的喉间挤出越来越长的一截，塞进她体内",
                       ));
-                  (output("."),
+                  (output("。"),
                     output(
                       "\n\n一股股汁液从你饱受蹂躏的唇间淌下；出于对女主人的崇拜，你竭力咽下所有能吞下的液体，但你本以为紧贴她嫩穴的嘴唇密不透风，实则不然，",
                     ),
@@ -60091,7 +60091,7 @@
                         output(
                           "：[pc.balls]因持续挑逗与缺乏刺激的挫败而开始胀痛。她想要你的精液，你也乐意奉上，可她给你的刺激实在太少",
                         ),
-                      output("."),
+                      output("。"),
                       pc.hasVagina() &&
                         (output(
                           "更别提你那孤单的[pc.vagina]，空虚地收缩着，渴望得到与女主人阴穴相同的关照。你已经湿透",
@@ -60133,7 +60133,7 @@
                         "\n\n一直躲着你的释放，突然沿着肉棒猛烈冲出",
                       ),
                       pc.hasVagina() && output("，并从阴穴中喷涌而出"),
-                      output("."));
+                      output("。"));
                     var n = pc.cumQ();
                     (n <= 349
                       ? output(
@@ -60588,7 +60588,7 @@
                   ),
                   pc.balls > 0 &&
                     output("，同时揉弄着你的[pc.sack]"),
-                  output("."))
+                  output("。"))
                 : pc.cocks.length > 1
                   ? (output(
                       "[pc.eachCock]，随着莱恩饥渴的挺动交替套弄着它们。",
@@ -60657,7 +60657,7 @@
                       output(
                         "，而[pc.eachCock]则甩动着拍打你正在套弄的指节和起伏的腹部",
                       ),
-                  output("."))
+                  output("。"))
                 : output(
                     "你把一只手伸到身后，揉捏拉扯自己的一瓣臀肉，拼命用臀肌替莱恩套弄，想让他迎来高潮。",
                   ),
@@ -60695,7 +60695,7 @@
                         output(
                           ". 新鲜浓稠蜂蜜的美妙香气飘入鼻腔，盖过了你们激烈交合的浓重气味",
                         )),
-                output(".")),
+                output("。")),
               2 === pc.cocks.length
                 ? output(
                     "你的[pc.cock 1]与手中那根同步挺动弹跳，将更多[pc.cum]喷得莱恩的床上和你的身体下方到处都是，为主人逼你制造的这片壮观狼藉再添一笔。",
@@ -60750,7 +60750,7 @@
                   "又穿回了身上，随后你离开他的卧室。莱恩坐在书桌前，仿佛什么都没发生过；你向他露出一个妩媚的笑容，他却没有回应。接着，你离开他的小屋，回到",
               ),
               output("塔库斯的荒原"),
-              output("."),
+              output("。"),
               processTime(60),
               pc.loadInAss(lane),
               pc.loadInMouth(lane),
@@ -60894,7 +60894,7 @@
                   output(
                     "捏弄着你的[pc.nipples]，试图让自己更接近高潮",
                   ),
-              output("."),
+              output("。"),
               output(
                 "\n\n尽管你深爱莱恩，也爱极了他贯穿你的方式，但他绝非最温柔的情人。一次格外猛烈的挺入令你皱眉吃痛，可那又是一种性感的痛楚，因为这是莱恩让你露出的表情。他没有忽略这一点，目光牢牢锁住了你的双眼。<i>“我大概还没提过，”</i>莱恩说道，声音因喘息而变得粗粝。你努力从自己的心跳声和他胯部撞击你的声响中听清他的话。<i>“戴纳尔人的阴茎和你常见的家伙不一样。我们大部分的神经末梢都集中在根部。”</i>他的挺动节奏没有改变，力道却越来越强，也开始喘起粗气。<i>“光用前端满足不了我们。这是另一项进化优势：它会驱使我们尽可能深入，好把种子播进去。”</i>",
               ),
@@ -60968,7 +60968,7 @@
                   "已经重新穿好，你离开他的卧室。莱恩坐在书桌前，仿佛什么都没发生过；你朝他露出妩媚的笑容，他却毫无回应。随后你离开他的小屋，返回",
               ),
               output("塔克斯荒野"),
-              output("."),
+              output("。"),
               processTime(60),
               pc.loadInCunt(lane, 0),
               pc.orgasm(),
@@ -61202,7 +61202,7 @@
                   output(
                     "，令你希望自己拥有更多男性本钱，好充分感受这一切",
                   ),
-                output("."),
+                output("。"),
                 output(
                   "\n\n莱恩开始更认真地操弄你，抬起胯部，再将其压回你身上。",
                 ),
@@ -61608,7 +61608,7 @@
                 pc.hasVagina() || output("你本该长着"),
                 output("你自己的阴部"),
                 pc.hasVagina() || output("的位置"),
-                output("."),
+                output("。"),
                 output("\n\n"),
                 pc.isNaga()
                   ? output("她跨坐在你敞开的腰间")
@@ -63489,7 +63489,7 @@
                                     output(
                                       "，借助[pc.hips]把[pc.legsNoun]大大张开，让[pc.feet]的脚跟抵在沙地上",
                                     ),
-                                  output("."),
+                                  output("。"),
                                   output(
                                     "\n\n如今你的全部重量都落在拉皮纳拉坐垫上。你伸手抓住[pc.butt]的臀瓣，将它们分开。身体短暂悬在刺穿[pc.vagOrAss " +
                                       e +
@@ -63711,7 +63711,7 @@
                                       output(
                                         "，浸透兔女的毛皮，直到一缕缕[pc.girlCumColor]液体从她身上淌落，打湿沙地",
                                       ),
-                                    output("."))
+                                    output("。"))
                                   : pc.hasCock()
                                     ? (output("你的[pc.cocks]喷发"),
                                       1 === pc.cockTotal() && output("出"),
@@ -63726,7 +63726,7 @@
                                           output(
                                             "，浸透兔女的毛皮，直到一缕缕[pc.girlCumColor]液体从她身上淌落，打湿沙地",
                                           ),
-                                        output("."))
+                                        output("。"))
                                       : output(
                                           "你的身体因被贯穿的极乐而颤抖。",
                                         ),
@@ -63835,7 +63835,7 @@
                     pc.mfn("男孩", "女孩", "外乡人") +
                     "？再说一遍：",
                 ),
-                pc.legCount > 1 && output("[pc.Legs]. "));
+                pc.legCount > 1 && output("[pc.Legs]。"));
               (output("张开"), pc.legCount < 2 && output("腿"));
               (output(
                 "，”</i>她挥着一支注射器，再次命令道。",
@@ -63931,7 +63931,7 @@
                       pc.mf("男孩", "女孩") +
                       "？再说一遍：",
                   ),
-                  pc.legCount > 1 && output("[pc.Legs]. "));
+                  pc.legCount > 1 && output("[pc.Legs]。"));
                 (output("张开"), pc.legCount < 2 && output("腿"));
                 (output(
                   "，”</i>她挥着一支注射器，再次命令道。",
@@ -64293,7 +64293,7 @@
               output(
                 "\n\n趁你分心时，技师不知从哪里掏出一支医疗注射笔，迅速刺向你的",
               ),
-              pc.hasCock() ? output("胯下根部。") : output(" [pc.tailNoun]."),
+              pc.hasCock() ? output("胯下根部。") : output("[pc.tailNoun]。"),
               output(
                 "\n\n效果几乎立竿见影：你本已坚硬的" +
                   (pc.cockTotal() > 1 ? "勃起肉棒开始" : "勃起肉棒开始") +
@@ -65171,7 +65171,7 @@
                         "\n\n她无休止的高潮带来的额外刺激很快也将你推过临界点。你自己的[pc.biggestVagina]开始幸福地颤抖时，你的声音也高扬起来，加入露米的呻吟" +
                           (pc.vaginaTotal() > 1
                             ? "，其余的小穴也紧随其后。"
-                            : ".") +
+                            : "。") +
                           "[pc.GirlCum]",
                       ),
                       pc.wettestVaginalWetness() >= 4 ||
@@ -65452,7 +65452,7 @@
                                   "\n\n接着是她第二颗更宽的龟头。坦白说，如果你的洞穴不是如此饥渴地渴望她的肉棒，它或许会给你带来一点麻烦。以现在的情况，你的身体贪婪地欢迎着这份扩张感" +
                                     (pc.hasCock() || pc.hasTailCock()
                                       ? "，尤其是粗细不一的棒身把你的前列腺按摩得如此舒服..."
-                                      : ".") +
+                                      : "。") +
                                     "你渴望更多，便用[pc.hips]迎向露米慢得过分的插入，令她那" +
                                     (12 === n ? "一英尺长的" : "") +
                                     "器官一下子齐根没入你的体内。",
@@ -65462,7 +65462,7 @@
                                   "\n\n接着是她第二颗更宽的龟头。坦白说，如果你的洞穴不是如此饥渴地渴望她的肉棒，它或许会给你带来一点麻烦。以现在的情况，你的身体贪婪地欢迎着这份扩张感" +
                                     (pc.hasCock() || pc.hasTailCock()
                                       ? "，尤其是粗细不一的棒身把你娇嫩的肉壁满足得如此彻底..."
-                                      : ".") +
+                                      : "。") +
                                     "你渴望更多，便用[pc.hips]迎向露米慢得过分的插入，令她那" +
                                     (12 === n ? "一英尺长的" : "") +
                                     "器官一下子齐根没入你的体内。",
@@ -65565,7 +65565,7 @@
                                 "]紧紧收缩，裹住她凸节分明的肉棒，而那东西也开始抽动，将一股又一股哥布林精液射进你的" +
                                 (t >= 0
                                   ? "饥渴阴户深处。"
-                                  : "[pc.butthole]."),
+                                  : "[pc.butthole]。"),
                             ),
                             output(
                               "\n\n共鸣高潮的交响乐就此奏响：你能感觉到露米的阴道猛烈喷出的爱液涂满你的[pc.skinFurScalesNoun]，不过值得称赞的是，在你们一同攀上巅峰的整个过程中，她依然以紊乱的节奏挺动着干你。",
@@ -65985,7 +65985,7 @@
             pc.hasVagina() && output(" [pc.clitsNoun]"),
             output("，同时他湿润的舌头围绕你的"),
             pc.hasCock()
-              ? output(" [pc.biggestCockHead].")
+              ? output("[pc.biggestCockHead]。")
               : output("阴唇起舞。"),
             output(
               "\n\n在这样的攻势下，你连三分钟都没撑住，呻吟着射出" +
@@ -67870,7 +67870,7 @@
                         ? output(
                             "，而且看起来，你的喷射甚至浸透了面前的面板！",
                           )
-                        : output("."),
+                        : output("。"),
                       output(
                         "尽量清理完以后，你终于重新穿戴好装备，暂时不再理会面罩，转身离开。",
                       ),
@@ -72053,7 +72053,7 @@
                 : output(
                     "她的小穴泛着水光，只微微肿起：再试一次目镜这个念头已经让她有了几分准备",
                   ),
-              output("."),
+              output("。"),
               output(
                 "\n\n<i>“所以，[pc.name]，你自己用过这东西吗？”</i>她一边问，一边坐进椅子里，扭动屁股蹭进软垫，让自己舒舒服服地安顿好，<i>“还是说，你光看别人用它就能爽到？”</i>",
               ),
@@ -72178,7 +72178,7 @@
               : output(
                   "托住她的下体，接着浅浅顶弄，手指隔着湿透的衣料压进她体内",
                 ),
-            output(". ")),
+            output("。 ")),
           output(
             "她的臀部突然向上挺起，因纯粹的性欢愉倒吸一口气。谢卡一边隔着裤子猛操空气，一边咕哝嘶叫，身体挣扎着在椅子上保持平衡。她过于用力地抓着椅子，以至于指节发白，而",
           ),
@@ -72237,7 +72237,7 @@
             output(
               "。这次你选择不再参与。事实上，你确信表演已经接近尾声，便从谢卡身上抽离，重新站起身",
             ),
-          output("."),
+          output("。"),
           output(
             "\n\n<i>“哦，伊莱贾，”</i>她呜咽道。她的左手在面前某样东西上揉搓按摩，接着稍微向下一沉，握住了虚空。然后，她仿佛摸索着伊莱贾的腰线，将手绕过他的腰身。<i>“刚才太棒了。这就是我期待的一切。你对我真好....”</i>",
           ),
@@ -72471,7 +72471,7 @@
                 : output(
                     "伺候她滴水的穴口，将你的[pc.tongue]探入她体内，舔食她在性奋中滴落的所有美味汁液",
                   ),
-              output("."))
+              output("。"))
             : (output(
                 "\n\n眼看谢卡粗暴摆布某个人，即使你看不见对方，也是一幅火辣的光景，她正让对方",
               ),
@@ -72630,7 +72630,7 @@
             output(
               "，直到她的大腿开始在你周围合拢。你不情愿地退开",
             )),
-          output("."),
+          output("。"),
           output(
             "\n\n谢卡清了清嗓子，做出整理衣服的动作——如果要你猜，记忆中的她大概穿着制服。<i>“暂时就到这里，”</i>她以严厉而端正的权威口吻说道，仿佛刚才的一切根本没有发生。<i>“明天别迟到，新兵。我要你十三点准时到我的办公室。”</i>",
           ),
@@ -72846,7 +72846,7 @@
               addButton(n, e ? "返回" : "离开", t);
             }
           } else addButton(0, "使用", eu);
-          (output("?"), addButton(14, e ? "返回" : "离开", t));
+          (output("？"), addButton(14, e ? "返回" : "离开", t));
         }),
         (window.useShipMindwashMeee = eu),
         (0, Nt.V)(Nt._.BrokenMindwashVisorEvent, function () {
@@ -74496,7 +74496,7 @@
               output(
                 "你紧缩的[pc.vagina]在征服者们充满活力的抽插下几乎泛起泡沫",
               );
-            (output("."),
+            (output("。"),
               output(
                 "\n\n你突然意识到，个子最小的拉斯克维尔一直躺在地上，懒洋洋地看着眼前这场一边倒的三人性爱自慰，显然正在等待时机；得知前方还有数不清的性交在等着你，加上被前后同时贯穿的强烈感觉，将你推入一场身不由己的高潮迷乱，你突然射了出来。你被堵住的呻吟与拉斯克维紧实肌肉拍打你脸庞和[pc.butt]的声音融为一体，",
               ),
@@ -74512,7 +74512,7 @@
                   output(
                     "[pc.cum]射在地上，回应着前列腺上持续不断的摩擦",
                   )));
-            (output("."),
+            (output("。"),
               e
                 ? pc.hasVagina()
                   ? output(
@@ -74605,7 +74605,7 @@
                   ),
                   pc.wettestVaginalWetness() >= 3 &&
                     output("，将发酵液滴落在尘土上"),
-                  output("."))
+                  output("。"))
                 : pc.hasCock()
                   ? (output("你的鸡巴"),
                     pc.cockTotal() > 1 && output(""),
@@ -75099,7 +75099,7 @@
           ),
           pc.hasFuckableNipples(),
           output("湿润"),
-          output("."),
+          output("。"),
           output(
             "\n\n拉斯克维尔饥渴的嘴同时侍弄你身体上最需要关爱的两处尖端，让你感到全身仿佛因快感闪烁。你将这种感觉化为[pc.butt]在所坐之人身上的挺动，把他的鸡巴夹在臀缝里，以愈发激烈的动作摩擦，而下方的拉斯克维尔",
           ),
@@ -75111,7 +75111,7 @@
                 output(
                   "，同时用大量润液糊满他的脸",
                 ),
-              output("."))
+              output("。"))
             : pc.hasCock() &&
               output(
                 "沿着你的肉棒尽情舔弄，挤压着继续吮吸顶端。你只能勉强撑住，咬紧牙关停留在边缘，才没有当场高潮。",
@@ -75211,7 +75211,7 @@
                 ? output("指奸")
                 : output("捏弄"),
               output("你的[pc.nipples]")),
-          output("."),
+          output("。"),
           output(
             "\n\n最后，个头最大的那个把你按弯下去，另外两个则聚到你身前。他抓紧你的腰胯，以粗壮的臀部拼尽全力猛操你的[pc.vagOrAss]，每隔半秒就用阴茎狠狠冲击你娇嫩而渴求的",
           ),
@@ -75831,7 +75831,7 @@
             output(
               "，同时用女性润滑液涂满第二名拉斯克维尔的脸",
             ),
-          output("."),
+          output("。"),
           o === Gd && pc.cuntChange(e, enemy.cockVolume(0)),
           pc.vaginaTotal() > 1 &&
             (output(
@@ -75996,7 +75996,7 @@
             "，一边轻柔地抚摸着它，一边更深地俯身贴近你，甜蜜地闭上双眼，将全部注意力都集中在你的",
           ),
           pc.biggestTitSize() >= 1 ? output("胸部") : output("胸部"),
-          output("."),
+          output("。"),
           pc.isLactating() &&
             output(
               "\n\n在这样的揉捏下，没过多久，你[pc.chest]里的浓稠液体便涌了上来，先是滴淌，继而喷进他滚烫而饥渴的嘴里；另一只奶子则任由你的[pc.milk]流淌到你身下起伏的鳞片上。",
@@ -76349,7 +76349,7 @@
                             "，其中最大的一根如同追猎的猎犬般僵硬地指向她",
                           )
                         : output("，同时一路抚弄[pc.cocks]")),
-                    output("."),
+                    output("。"),
                     pc.isCrotchGarbed() ||
                       (output(
                         "吓到这个可怜家伙可不好，所以你向她展示自己能想到的最能安抚人心的景象——你的",
@@ -76402,7 +76402,7 @@
                         pc.cumQuality() > 0
                           ? output("雄性精华")
                           : output("生产力")),
-                      output(".")),
+                      output("。")),
                     pc.hasKnot(pc.biggestCockIndex())
                       ? output(
                           "\n\n你必须费力才能把仍肿胀的肉结从她嘴里拔出。终于拔出来时，伴随一声响亮的“啵”。拉斯克维尔浑身一颤，把最后一颗蛋排进沙地；她几乎没注意到你仍在射精的鸡巴正把精液涂上她鼻梁。",
@@ -76465,7 +76465,7 @@
                       output(
                         "[pc.cocks]甩在她羽毛般的头发上。羽毛搔得你硬挺之处发痒；你不得不承认，她披挂着一身鸡巴的模样真他妈诱人",
                       )),
-                    output("."),
+                    output("。"),
                     output("\n\n<i>“"),
                     pc.vaginaTotal() > 1
                       ? output(
@@ -77029,7 +77029,7 @@
               : pc.balls > 1
                 ? output("你的睾丸感觉彻底排空")
                 : output("她的腹部明显鼓胀"),
-            output("."),
+            output("。"),
             pc.cockChange(!0, !1),
             output(
               "\n\n你瘫倒下来，剧烈喘息；这个拉斯克维尔妓女榨取鸡巴里的精液，尽情吸收你高潮的奉献来填满异星子宫。等她结束，你只剩下",
@@ -77350,7 +77350,7 @@
               ),
               pc.cockTotal() > 2 && output(""),
               output(""),
-              output(".")),
+              output("。")),
             output(
               "\n\n巨大的精液气泡在刚越过阴茎顶端的位置被扭紧，整个东西随即被拔走。性液蒸发带来的凉意让[pc.eachCock]在恢复期间更快萎缩。不幸的是，拉斯克维尔离开前还有时间翻找你的装备，并把她的战利品扎紧。她甚至挥手告别，说道：<i>“谢谢你让我玩得这么开心，亲爱的。要是想看看你的汁液有没有起效，之后记得乖乖回来。",
             ),
@@ -77544,7 +77544,7 @@
                 output(
                   "，但与困在体内、让腹部膨胀的分量相比，那些都微不足道",
                 ),
-              output("."),
+              output("。"),
               n >= 1e4 &&
                 output(
                   "。拉斯克维尔很快便因精液而怀孕般鼓胀、失去意识；额外重量让她无力颤动身体，而过度的愉悦更令她无法形成连贯思绪。",
@@ -77614,7 +77614,7 @@
                       : output(
                           "双腿落到身下，而你将她与胯间对齐。你们两个都这么矮小，简直完美匹配",
                         ),
-                    output("."),
+                    output("。"),
                     output(
                       "\n\n这个鳞片荡妇轻得让你单手便能托住她",
                     ),
@@ -77785,7 +77785,7 @@
                       o <= 500
                         ? output("被鸡巴撑变形的腹部")
                         : output("逐渐变圆的腹部"),
-                      output("."),
+                      output("。"),
                       o >= 1e4 &&
                         output(
                           "。压力过大时，一股[pc.cumColor]从她大腿之间涌出，在下方地面汇成水洼；她颤抖着发出非人的快感尖叫。",
@@ -77797,7 +77797,7 @@
                         output(
                           "，看着[pc.cum]从她压力过高的子宫中喷涌而出，露出笑容",
                         ),
-                      output(".")),
+                      output("。")),
                     output(
                       "\n\n她仍在颤抖，侧身瘫倒，微笑着用双手在腹部来回抚摸；而你则做好准备，继续旅程。\n\n",
                     ),
@@ -77829,7 +77829,7 @@
                           "从[pc.lowerGarments]里释放出巨大的鸡巴肉柱",
                         )
                       : output("抚摸着逐渐胀大的鸡巴肉柱"),
-                    output("."),
+                    output("。"),
                     output(
                       "。\n\n看到她的表情，你问道：<i>“你喜欢这个，对吧？”</i>",
                     ),
@@ -77945,7 +77945,7 @@
                     ),
                     pc.hasClit() &&
                       output("，她的鼻子撞上[pc.oneClit]时，你不禁浑身一颤"),
-                    output("."),
+                    output("。"),
                     output(
                       "\n\n拉斯克维尔试图说些什么，却只让美妙的震动传遍你女性的火绒盒，将激情之火煽得越来越旺。一次格外舒爽、几乎要让你喷她满脸的兴奋抽搐过后，你稍稍退开，好让这个满脸淫液的姑娘说话。",
                     ),
@@ -79074,7 +79074,7 @@
                       "[pc.eachVagina]产生反应，欣然张开并湿润起来",
                     )
                   : output("你的脑袋一阵发颤"));
-              (output("."),
+              (output("。"),
                 0 === rand(3)
                   ? (output(
                       "\n\n最矮的那个带着一生挫折积累出的凶狠战斗，而在种种不利之下——加上开场那一下把他最强的对手打得半昏迷——最终获胜的竟然是他。",
@@ -79987,7 +79987,7 @@
                             output(
                               "，让[pc.skinFurScales]感觉如同极其敏感的胶质",
                             ));
-                    (output("."),
+                    (output("。"),
                       pc.hasCuntNipples() &&
                         output(
                           "\n\n它没花多久便校准出能找到你颗粒状乳头穴的脉冲。它把振动灌满敏感乳房，执着的电流手指抚摸爱抚甬道，直到你的呻吟变为尖叫；乳头被迫一次又一次颤抖高潮，[pc.milk]喷洒在身体前方。",
@@ -80196,7 +80196,7 @@
                             output(
                               "，让你的[pc.skinFurScales]感觉像无比敏感的胶质",
                             ));
-                    (output("."),
+                    (output("。"),
                       pc.hasVagina() &&
                         (output(
                           "\n\n它没花多久便校准出寻找你[pc.vagina]中数千条神经末梢所需的脉冲。它让震动充满你的甬道",
@@ -80235,7 +80235,7 @@
                         "被无休无止地震至高潮；当你从",
                       ),
                       3 === pc.cockTotal() ? output("另一只") : output("其他鸡巴"),
-                      output("."));
+                      output("。"));
                     (output(
                       "\n\n<i>“正在扫描，”</i>在无尽变化、折磨人的欢愉之中，你似乎听见它平静地说道；但它说什么都有可能——见鬼，甚至可能是你自己说的，因为此刻你在自己的身体里都只是个无能为力的乘客。不过，你仍隐约意识到它正在酝酿什么，而终于",
                     ),
@@ -80460,7 +80460,7 @@
                       "，你一边尖叫，一边紧紧夹住坚硬的肉棒",
                     ),
                       n >= 0 && output(""));
-                    (output("."),
+                    (output("。"),
                       output("\n\n"),
                       pc.hasCock() &&
                         output(
@@ -80509,7 +80509,7 @@
                         output(
                           "，要淡然地亲自向你展示究竟该怎么做",
                         ));
-                    (output("."),
+                    (output("。"),
                       output(
                         "\n\n它爬到你身上时，你缓缓吐气，结实的硅胶胸膛压上你的[pc.chest]。冰冷而毫无特征的外壳掩盖了性爱机器人内部如过载电脑般散发的热度。你永远不可能把它的触碰错认成血肉，但它柔韧的大腿与手臂压在你身上的感觉十分愉悦。它的手指掠过你的[pc.nipples]时，你仰望着那双不眨动的绿色眼睛；随后闭上双眼，发出低哼，因为一股干涩黏附的紧握包住你的[pc.cock " +
                           t +
@@ -80578,7 +80578,7 @@
                             output(
                               "，让你的[pc.skinFurScales]感觉像无比敏感的胶质",
                             ));
-                    (output("."),
+                    (output("。"),
                       pc.cockTotal() > 2 &&
                         (output(
                           "\n\n你刚才真的还在希望它能照顾飞机杯触手之外的鸡巴吗？它竟能设法让快感战栗着贯穿它们，使其收紧鼓胀，却丝毫不影响被包住的那根。你的脑袋不由自主地一甩，而你的",
@@ -80590,7 +80590,7 @@
                           "被无休无止地震至高潮；当你从另一根喷出精液时，它的触手如封条般紧紧箍住你受尽冷落的第一根鸡巴。",
                         ),
                         pc.cockTotal() > 3 && output(""),
-                        output(".")));
+                        output("。")));
                     (output(
                       "\n\n<i>“正在扫描，”</i>在无尽变化、折磨人的欢愉之中，你似乎听见它平静地说道；但它说什么都有可能——见鬼，甚至可能是你自己说的，因为此刻你在自己的身体里都只是个乘客。不过，你仍隐约意识到它正在酝酿什么，而终于，",
                     ),
@@ -80668,7 +80668,7 @@
               output(
                 "，在微风中慢慢翻着跟头。",
               )),
-            output("."),
+            output("。"),
             output(
               "\n\n令人晕眩的动作停下，你的笑声也化为轻吟，一阵温暖嗡鸣落在你的",
             ),
@@ -80712,7 +80712,7 @@
                 ),
                 pc.isLactating() &&
                   output("，将[pc.milk]喷洒在它抽送的粗大棒身周围"),
-                output("."))
+                output("。"))
               : pc.isLactating() &&
                 output(
                   "\n\n乳房里的液态暖流很快便上涨到顶点，随后喷入吸附在乳头上的橡胶嘴中。你紧抓螺旋软管，感受自己的温热[pc.milk]在内部被贪婪抽走；同时被吸食与操弄的强烈感觉令你闭上双眼。",
@@ -80738,7 +80738,7 @@
               pc.hasFuckableNipples()
                 ? output("溅得到处都是")
                 : output("吮吸着它们的橡胶真空腔"),
-              output("."),
+              output("。"),
               pc.milked()),
             pc.isSquirter() &&
               output(
@@ -81086,7 +81086,7 @@
             e
               ? output("耳齐刺发")
               : output("及肩长发"),
-            output("."),
+            output("。"),
             e
               ? output(
                   "\n\n它纤细的腰部和胸部变得坚实，合成皮肤下的震动搏动使表面出现线条和波纹，随后逐渐定型，最终塑造出不算夸张却完美成形的六块腹肌。",
@@ -83486,7 +83486,7 @@
                 : output(
                     "，用海量[pc.cum]淹没它，多余的精液像瀑布一样沿她睾丸后方流下",
                   )),
-          output("."),
+          output("。"),
           pc.hasKnot(e) &&
             output(
               "你把她牢牢按在原地，凭借那根非人巨物在根部膨胀的方式，将每一滴都封在她体内，同时猜想这场小小的偷欢会不会让你的海盗母狗怀上孩子。",
@@ -83939,7 +83939,7 @@
                       "[pc.girlCum]从她下巴滴落到乳沟与鸡巴上",
                     )
                   : output("从下巴到胯间都被你的[pc.girlCum]浸透"),
-              output(".")),
+              output("。")),
           pc.vaginaTotal() > 1 &&
             (output("察觉到"),
             2 === pc.vaginaTotal()
@@ -84296,7 +84296,7 @@
                       output(
                         "，违背了猫科脑袋里的每一条本能",
                       ),
-                  output("."),
+                  output("。"),
                   output(
                     "\n\n<i>“好狗狗！”</i>塔姆夸奖道，一只手向你伸来。你向后缩去，本能的恐惧占据全身...直到她的手指从",
                   ),
@@ -84873,7 +84873,7 @@
                       : output(
                           "安详地打着盹，躺在地板上享受一场猫咪小憩，回味着你那场...亲密干预的余韵",
                         ),
-                output("."),
+                output("。"),
                 !1)
           );
           function e() {
@@ -85257,7 +85257,7 @@
                           pc.vaginaTotal() > 1 && output(""),
                           output("的性器部位"))
                         : output("赤裸胯下"),
-                      output("."),
+                      output("。"),
                       output(
                         "翻搅。\n\n你的胯部猛然爆发，裆部皮肤重塑并鼓起，从下体向外生长成一根粗长的人形肉棒。你无法抑制地因快感尖叫，身体不断痉挛颤抖，新生的搏动鸡巴逐渐成形。",
                       ),
@@ -86336,7 +86336,7 @@
                                 : pc.biggestCockLength() < 18
                                   ? output("[pc.chest]")
                                   : output("[pc.face]"),
-                              output(".")),
+                              output("。")),
                             output(
                               "如此多的精液，再加上射出它们的粗壮鸡巴，让你脸颊发热、头昏脑涨，或许还有点醉精。你咯咯笑着叹息，软绵绵地躺在卡斯卡身下。没错...加入她的后宫大概也不是不能接受。",
                             ));
@@ -86376,7 +86376,7 @@
                               ),
                               pc.hasFuckableNipples() &&
                                 output("并没入其中"),
-                              output("."),
+                              output("。"),
                               pc.hasFuckableNipples()
                                 ? (output(
                                     "\n\n在乳交的同时被插入，几乎让你当场越过高潮边缘。她的拇指如同锚点固定在[pc.breasts]里，每一次摇晃和震颤都让你的乳肉围绕稳定的手指振动。",
@@ -86713,7 +86713,7 @@
                         pc.lust() < pc.lustMax()
                           ? output("，在药物造成的恍惚中")
                           : output("，兴奋得根本不在乎"),
-                        output("."),
+                        output("。"),
                         processTime(5),
                         pc.changeLust(pc.lustMax()),
                         clearMenu(),
@@ -88040,7 +88040,7 @@
                       (pc.hasPregnancyOfType("SydianPregnancy") ||
                         Lt.s.getStat("pregnancy/sydian births") > 0) &&
                         output("，也包括我"),
-                      output("."),
+                      output("。"),
                       void 0 !== flags.SYDIAN_CBOY_TALK &&
                         output(
                           "如果你袭击我是为了报复失去肉棒...",
@@ -88096,7 +88096,7 @@
                         output(
                           "（然后立刻努力压住自己的呜咽；拍打几乎覆盖甲壳的东西，可不是你至今最聪明的主意）",
                         ),
-                      output("."),
+                      output("。"),
                       output(
                         "\n\n<i>“趴好。既然想被播种，就像真正的生育母狗一样承受。”</i>你的命令不容置疑，而他没有争辩，" +
                           (void 0 !== flags.FUCKED_SYDIAN_CBOY_PUSSY
@@ -88677,7 +88677,7 @@
                               "子宫",
                           )
                         : output("彻底灌满"),
-                      output("."),
+                      output("。"),
                       (o < 0 || pc.isPregnant(o) || pc.fertility() <= 0) &&
                         output(
                           "。当然，它们没有自己的思想，不可能知道这种努力注定徒劳。",
@@ -88828,7 +88828,7 @@
                         : pc.hasCock()
                           ? output("前列腺")
                           : output("内里"),
-                      output("."),
+                      output("。"),
                       output("\n\n你高潮了。"),
                       output("\n\n"),
                       pc.isSexless() &&
@@ -89317,7 +89317,7 @@
                         ),
                         pc.cumQuality() > 0 &&
                           output("，并在她子宫里尽可能留下更多孩子"),
-                        output("."),
+                        output("。"),
                         output(
                           "\n\n性爱很美妙，但侧躺并不方便。你让[pc.hands]与她十指相扣，转成传教士姿势，同时享受与一个几乎无法理解这个动作、只知道它令自己感觉无比美好的女人牵手。这样才对：你能轻松操弄她，以真正的动能把[pc.cockBiggest]泵入体内。每次顺滑柔韧的挺动都产生最罪恶的摩擦。<i>“我...！我...”</i>她无声开合嘴唇，紧握[pc.fingers]。<i>“我爱死了！给我播种，勇士！”</i>",
                         ),
@@ -89820,7 +89820,7 @@
                                   output(
                                     "，你似乎从她眼中看到了感激",
                                   ));
-                              (output("."),
+                              (output("。"),
                                 output(
                                   "\n\n<i>“我强大的雄性，”</i>她又呢喃了一遍，沉醉于你的气息。",
                                 ),
@@ -89871,7 +89871,7 @@
                                   output(
                                     "向上挺到几乎碰上肚脐的位置，炫耀你的[pc.vagOrAss]时，又猛地夹紧",
                                   )),
-                            output("."),
+                            output("。"),
                             output(
                               "\n\n<i>“等等，你选错地方了，”</i>她",
                             ),
@@ -90042,7 +90042,7 @@
                         pc.isTaur()
                           ? output("在她腹部")
                           : output("进她的头发"));
-                      (output("."),
+                      (output("。"),
                         output("\n\n<i>“为我高潮吧"),
                         pc.isAss() && output("，我的上位者"));
                       (output(
@@ -90147,7 +90147,7 @@
                                     pc.isBimbo()
                                       ? output("咯咯笑着")
                                       : output("大笑"),
-                                    output("."))
+                                    output("。"))
                                   : pc.isNice()
                                     ? output(
                                         "<i>“完成这幅画，”</i>你柔声安抚，吻了吻她覆着甲片的锁骨。",
@@ -90530,7 +90530,7 @@
                                     output(
                                       "，胸脏随笑声颤动，银色精液也闪着光",
                                     ),
-                                  output("."),
+                                  output("。"),
                                   pc.isNice() ||
                                     pc.isTaur() ||
                                     (output(
@@ -90555,7 +90555,7 @@
                                   output(
                                     "，完全不在乎她说完“嗯”之后还想说什么",
                                   ));
-                              (output("."),
+                              (output("。"),
                                 pc.isAss() || output(" <i>“怎么？”</i>"));
                               (output(
                                 "\n\n西迪安想了一会儿。<i>“没事...”</i>她终于说。你看进她的眼睛；她有些不安。<i>“没关系。我会想出办法的。”</i>她倾身向前，最后吻了你一次，然后向你告别。",
@@ -90684,7 +90684,7 @@
                                     pc.hasTailCock() || pc.hasNippleCocks()
                                       ? output("皱起眉头")
                                       : output("露出微笑"),
-                                    output("."),
+                                    output("。"),
                                     pc.hasTailCock()
                                       ? output(
                                           "当你的[pc.tailCock]从鞘中蜿蜒而出时，她的皱眉化作了笑容。",
@@ -90698,7 +90698,7 @@
                                           : output(
                                               "疑惑的表情，因为你的[pc.upperGarment]被[pc.nippleCocks]撑起隆包",
                                             )),
-                                    output("."))
+                                    output("。"))
                                   : (output(
                                       "\n\n<i>“可以这么说。”</i>你断言道，同时从掩体后走出。所有人的目光都转向你",
                                     ),
@@ -90720,7 +90720,7 @@
                                                 ) +
                                                 "你的[pc.upperGarment]下形成隆起",
                                             )),
-                                    output(".")),
+                                    output("。")),
                               output(
                                 "\n\n<i>“哦，非常好。”</i>新来的女人双手合十说道。<i>“你还在这里。”</i>",
                               ),
@@ -90755,7 +90755,7 @@
                                     : output("待在"),
                                   output("你的肉棒"),
                                   s && output(""),
-                                  output("."))
+                                  output("。"))
                                 : (output("你"),
                                   pc.isAss() &&
                                     pc.inventory.hasWeapon &&
@@ -90798,7 +90798,7 @@
                                     "让红发女孩陷入疯狂的交媾欲",
                                   )
                                 : output("让她因兴奋而叹息"),
-                              output("."),
+                              output("。"),
                               (((pc.hasCock() || pc.hasTailCock()) &&
                                 ![GLOBAL.FLUID_TYPE_CUM].includes(
                                   pc.cumType,
@@ -90856,7 +90856,7 @@
                                       : pc.hasTailCock() && pc.tailCount > 1
                                         ? output(" [pc.tailCocks]")
                                         : output("阳具陈列之上"),
-                                  output("."),
+                                  output("。"),
                                   !pc.hasNippleCocks() &&
                                     pc.hasCock() &&
                                     pc.cockChange(),
@@ -91544,7 +91544,7 @@
                       pc.hasVagina()
                         ? output(" [pc.oneVagina]")
                         : output("你裸露的胯间"),
-                      output("."),
+                      output("。"),
                       output(
                         "\n\n你的身体因她的触碰升温，不禁扭动。外星女人毫不在意地看着",
                       ),
@@ -91761,7 +91761,7 @@
                           pc.skinType === GLOBAL.SKIN_TYPE_FUR
                             ? output("你的[pc.skinFurScales]")
                             : output("你的[pc.belly]"),
-                          output("."),
+                          output("。"),
                           pc.isPregnant() && pc.bellyRating() >= 15
                             ? output(
                                 "她手上的酶让你被孕肚撑展的腹部放松并发热，你不禁叹息。",
@@ -91782,7 +91782,7 @@
                               pc.isBimbo()
                                 ? output("小精虫")
                                 : output("精液"),
-                              output("."))
+                              output("。"))
                             : pc.isAss()
                               ? output(
                                   "你也迎着她研磨回去，只希望<i>让</i>她感觉疼。",
@@ -91863,7 +91863,7 @@
                                       e +
                                       "]膨胀堵住洞口，无情的压力伴随一声骇人巨响撑裂了她的身体护甲。尘屑碎片从裂缝中洒落",
                                   ),
-                                output(".")),
+                                output("。")),
                           output(
                             "她的骚穴在自己的高潮中吸入精液，紧紧收缩着榨取你的肉棒，同时发出甜美释放的呻吟。",
                           ),
@@ -91968,7 +91968,7 @@
               "这倒引出了一个有趣的问题：你究竟和哪个人类上过床，才生出这么漂亮的",
             ),
             n ? output("男孩") : output("女性"),
-            output("?"),
+            output("？"),
             t > 1 &&
               (output(
                 "\n\n分娩并未就此停止。短暂歇息后，又一阵胎动给子宫施加压力，你喘了几口气，视野再次模糊。你的[pc.vagina " +
@@ -92227,7 +92227,7 @@
                                           output(
                                             "，而你的肉结则把它牢牢封在他体内",
                                           ),
-                                        output("."))
+                                        output("。"))
                                       : (output(
                                           "你[pc.cumColor]的种液化作巨型喷泉爆发，沉重而持久，淹没他的屁股；他的肚子先是响亮咕噜，随后被大量射精撑得浑圆鼓胀。",
                                         ),
@@ -92241,7 +92241,7 @@
                                                 e +
                                                 "]未能完全封闭的缝隙周围喷涌而出",
                                             ),
-                                          output("."),
+                                          output("。"),
                                           pc.cumQ() >= 1e4 &&
                                             output(
                                               "随后，你又把他怀孕般隆起的腹部撑成淫秽的软枕，即使他不是四肢着地也足以托住身体。",
@@ -92354,7 +92354,7 @@
                           ),
                             pc.biggestTitSize() >= 1 &&
                               output("，就在[pc.chest]之间"));
-                          (output("."),
+                          (output("。"),
                             output(
                               "\n\n希迪安欣赏地睁大双眼，不情愿地放慢了对那根沾满前液的黄铜色肉棒的狂热套弄。<i>“我、我不知道该怎么——...怎么向一个女人臣服...”</i>他垂下目光望向一旁，缟玛瑙般的眼睛不愿与你对视。",
                             ),
@@ -92594,7 +92594,7 @@
                                   : output(
                                       "用你的[pc.leg]顶住他那根硬挺的橙色肉棒",
                                     ));
-                          (output("."),
+                          (output("。"),
                             output(
                               "\n\n他犹豫了片刻，但最终，那副高大强壮、阳刚的做派彻底崩塌。他锈橙色的脸颊烫得通红，终于承认：<i>“对...很舒服...”</i>",
                             ),
@@ -92705,7 +92705,7 @@
                                   1 === pc.tailCount
                                     ? output("寄生物")
                                     : output("寄生虫")),
-                                output(". "),
+                                output("。 "),
                                 enemy.HP() < 1
                                   ? output(
                                       "看到如此湿滑而诱人的幽深处，他渐软的勃起在连续两次搏动中重新挺硬，脸上同时浮现出急切得近乎过头的笑容。",
@@ -92833,7 +92833,7 @@
                               output(
                                 "，在无人触碰的狂乱高潮中，从[pc.cocks]喷出[pc.cum]",
                               ));
-                          (output("."),
+                          (output("。"),
                             pc.tailCount > 1 &&
                               (output("你的其他尾巴"),
                               pc.tailCount > 2
@@ -92845,7 +92845,7 @@
                               2 === pc.tailCount
                                 ? output("那被冷落的入口")
                                 : output("那些被冷落的穴口"),
-                              output(".")));
+                              output("。")));
                           pc.hasVagina() &&
                             (output(" [pc.GirlCum] "),
                             pc.wetness() <= 1
@@ -93032,7 +93032,7 @@
                           output(
                             "，一路留下银色前液勾勒出的轨迹",
                           ),
-                        output(".\n\n"),
+                        output("。\n\n"),
                         l.V.genericVictory());
                     }),
                     addButton(14, "离开", function () {
@@ -93233,7 +93233,7 @@
                                 output(
                                   "，让[pc.crotch]摆脱体内奔涌的灼热",
                                 ),
-                              output("."),
+                              output("。"),
                               output(
                                 "\n\n男性西迪安只是摇头，把你推倒在地。他熟练地开始剥掉[pc.gear]；还没反应过来，你便已一丝不挂，任他摆布。你本该担心，可欲火太盛，根本无暇在意。只要他做点什么——<b>任何事</b>——来消除这股热意，你都无所谓。",
                               )));
@@ -94777,7 +94777,7 @@
                         "如果你不知道她全身都是液体，恐怕会以为她怀了孕",
                       ),
                       ug() >= 40 && output("，肚子里塞满一群外星宝宝"),
-                      output("."))
+                      output("。"))
                     : (output("当你走到"),
                       void 0 === flags.MET_NESSA
                         ? output("猫女")
@@ -94878,7 +94878,7 @@
                     ),
                     ug() >= 20 &&
                       output("，一边揉着仍旧隆起的肚子"));
-                  (output("."),
+                  (output("。"),
                     void 0 !== flags.MET_NESSA
                       ? output("\n\n又来？<i>“好啊，当然。”</i>")
                       : output(
@@ -94893,7 +94893,7 @@
                     void 0 !== flags.MET_NESSA
                       ? output("内莎")
                       : output("出租车猫女"));
-                  output(".");
+                  output("。");
                   var e = !1,
                     t = window.attachedMimbranes();
                   t > 0
@@ -94980,7 +94980,7 @@
                           output(
                             "，哪怕塞满精液的肚子让动作十分别扭",
                           ),
-                        output("."),
+                        output("。"),
                         processTime(5),
                         clearMenu(),
                         addButton(0, "继续", o))
@@ -95192,7 +95192,7 @@
                             output(
                               "，也完美展示了它滑过装着她那份[pc.cumVisc]奖赏的[pc.sack]时会是什么感觉",
                             ),
-                          output("."),
+                          output("。"),
                           pc.isBimbo() || pc.isBro()
                             ? output(
                                 "\n\n<i>“不，”</i>你脱口而出，<i>“只是想引起你的注意。”</i>你笑容灿烂地说：<i>“不如跪下来给我口交？不需要塞子！”</i>",
@@ -95480,7 +95480,7 @@
                                   output(
                                     "，沉重的阴囊在她下巴上方欢快跳动",
                                   ),
-                                output("."))
+                                output("。"))
                               : output(
                                   "\n\n妮萨上下摆动脑袋，大口吞食你拳头般粗的[pc.cockNoun " +
                                     e +
@@ -95526,7 +95526,7 @@
                               output(
                                 "，沉甸甸的阴囊甩起，拍在她下巴上",
                               ));
-                          (output("."),
+                          (output("。"),
                             output(
                               "\n\n...随后她又失去了意识。回过神来，你已经用[pc.hands]抓住她失神的脑袋，把[pc.hips]猛撞进去。凯瑟瑞特柔韧的喉咙完美塑成你的形状，使每次直抵腹部的抽插都比上一次更快、更狠。你们谁都无需费力。你正游入她体内，愈发强烈的饱胀感在她高级吮吸洞的包围中挤压着你。",
                             ));
@@ -95571,7 +95571,7 @@
                                   e +
                                   "]肉结堵住缝隙",
                               ));
-                          (output("."),
+                          (output("。"),
                             pc.cLength(e) >= 18 &&
                               (output(
                                 "可惜你无法把因发情而增粗的肉棒每一寸都塞进去",
@@ -99041,7 +99041,7 @@
                   100 === t
                     ? output("启动你的义体鸡巴")
                     : output("拍醒你的鸡巴"),
-                  output(". "),
+                  output("。 "),
                   pc.isTaur()
                     ? (output(
                         "不过在推进去之前，你先骑上了少女般的德尔。你把一只[pc.foot]踩上柜台，抬起身体，再踏上另一只脚，让自己[pc.raceShort]的庞大身躯悬在娇小的情人上方。当你的[pc.feet]踩上吧台、你的",
@@ -99079,7 +99079,7 @@
                         "的味道；她从眼角望向你，微笑着",
                       ),
                       e < 5 && output("，神情不安"),
-                      output(".")),
+                      output("。")),
                   output("。你伸手扶住她，推进体内。"),
                   0 === e
                     ? (output(
@@ -99185,7 +99185,7 @@
                   void 0 === flags.DEL_TAIL_TRAINED
                     ? output("多年未曾体验——甚至从未体验过")
                     : output("自从上次你偷偷给她尝过之后便再没体验过"),
-                  output("."),
+                  output("。"),
                   output(
                     "\n\n德尔试图加快动作，把你的尾尖夹在胯部与吧台之间。她怕被发现又十分难为情，贴得太近，反倒无法以任何舒服的方式插你——鸡巴基本朝下。你压住奴隶的上背，迫使她把屁股翘起，迎向你的",
                   ),
@@ -99359,7 +99359,7 @@
                       "，尤其下次你那寄生尾巴吵着要一肚子精种时",
                     ),
                   pc.loadInTailCunt(delilah),
-                  output("."),
+                  output("。"),
                   processTime(35),
                   pc.orgasm(),
                   IncrementFlag("DEL_TAIL_TRAINED"),
@@ -99470,7 +99470,7 @@
                               : output(
                                   "她竭力吞下能吞的每一寸，在终于认输前足足咽进一英尺多的肉棒；你巨大的粗度把她如阴道般的喉管撑得鼓胀欲裂",
                                 ));
-                          (output("."),
+                          (output("。"),
                             output(
                               "\n\n<i>“真是个乖巧的小荡妇，”</i>你一边哄她，一边抚摸漂白成金色的头发，<i>“很会做这个嘛。你这张嘴挺有本事，对吧？”</i>",
                             ),
@@ -99788,7 +99788,7 @@
                           ),
                           pc.legCount > 1 &&
                             output("，被夹在[pc.legs]之间"));
-                        (output("."),
+                        (output("。"),
                           output(
                             "\n\n你回头瞥向临时聚集的观众，欣喜地发现坐在卡座中的人类、奥萨尔以及其他核心星域种族里，已经有好几人的裤裆支起帐篷；他们都坐在前排欣赏你的表演。现在该让观众参与一下了....",
                           ),
@@ -99872,7 +99872,7 @@
                             : output(
                                 "淫荡的脸上清楚写满极度饥渴的欲望",
                               ));
-                        (output("."),
+                        (output("。"),
                           output(
                             "\n\n<i>“过来，”</i>你说着，拍了拍身旁的吧台，几乎没注意一大团精液从嘴里落下，溅在木头上。伪娘荡妇紧张地看了看排队等候享用你屁股或嘴巴的男人，但她",
                           ),
@@ -100348,7 +100348,7 @@
           pc.isBro()
             ? output("咧嘴一笑，知道她同样欣赏你的身体")
             : output("羞红了脸"),
-          output("."),
+          output("。"),
           output("\n\n"),
           void 0 !== flags.SEXED_VERUSHA &&
             output(
@@ -101242,8 +101242,8 @@
             "。你再也忍不住，又一声呻吟从[pc.lips]中逸出。<i>“就是这样，斯蒂尔。叫给我听。”</i>她一边在你耳边低语，一边用半膨胀的肉结猛撞你的穴环。听见你的呻吟似乎让她格外兴奋，她开始粗暴地——几乎让人发痛地——揉捏你的",
           ),
           pc.biggestTitSize() > 1
-            ? output("[pc.breasts].")
-            : output("[pc.butt]."),
+            ? output("[pc.breasts]。")
+            : output("[pc.butt]。"),
           output(
             "\n\n她把你翻成四肢着地的姿势，紧紧抓住你的[pc.hips]，每次冲刺都把你向后拉去迎合。屁股受到的猛烈抽插与不时袭来的揉弄，让你徘徊在高潮边缘。察觉你的呼吸变得急促，她狠狠扇了一下你的屁股。<i>“给我射，斯蒂尔！”</i>她像疯子一样吼道。",
           ),
@@ -101292,7 +101292,7 @@
             : output(
                 "，可你的屁股不肯立刻吞下那颗粗大的肉球。她不容许你的肛门把肉结挡在外面，于是抓住你的手腕，将你向后拉向肉结。那颗巨大的生殖肉球把你撑到极限，痛楚与快感交织，让你眼前一片雪白",
               ),
-          output("."),
+          output("。"),
           pc.buttChange(1.5 * verusha.cockVolume(0)),
           output(
             "\n\n她的肉结在你肛门内膨胀，把两人牢牢锁在一起。你紧缩的通道和最后几下短促冲刺足以将她推向高潮。她的精脉被精液撑得鼓起，同时狠狠咬住你的后颈，力道足以留下淤青。一股又一股精液从她巨大的鸡巴中喷出，积聚在你腹中，用浓稠而充沛的种浆将其撑大。",
@@ -101652,7 +101652,7 @@
             "\n\n吞下最后一口精液后，你已经相当饱，肚子因她的白浆而鼓起。她把仍沾着精液与口红的鸡巴从嘴里拔出，在你脸上拍打，让精液抹遍面颊",
           ),
           pc.hasHair() && output("和[pc.hair]"),
-          output("."),
+          output("。"),
           output(
             "\n\n你想起她先前拿起了平板，也隐约猜到用途。她把平板举过你头顶时，证实了猜想。数码相机发出声响，却没有闪光。她将平板转给你看，果然如此：画面永久记录了你的脸，以及搭在脸上、沾满精液与口红的犬科鸡巴。",
           ),
@@ -101780,7 +101780,7 @@
               "，用脚趾摩擦你的[pc.balls]，揉捏并挤压",
             ),
             1 === pc.balls ? output("它") : output("他们")),
-          output("."),
+          output("。"),
           output(
             "\n\n眼见她加大攻势，你开始在插入的间隙舔舐她的褶口。若不是还要支撑她的重量，你本可以用双手做得更投入，但现在只能揉捏她的臀瓣。",
           ),
@@ -101943,13 +101943,13 @@
           ),
           pc.balls > 1 &&
             output("，每次挺入时，你的[pc.balls]都会撞上她的睾丸"),
-          output("."),
+          output("。"),
           output(
             "\n\n<i>“啊，就是这样，婊子，射给我。”</i>她呻吟着。你放开她的头发，双手抓紧她的胯部，把她紧紧拉向自己胯间，最终屈从于快感和她的命令。你的鸡巴猛然抽动",
           ),
           pc.cocks[e].cLength() > 6 &&
             output("，把她又撑开了一点"),
-          output("."));
+          output("。"));
         var t = pc.cumQ();
         (output("\n\n"),
           t < 250
@@ -101969,7 +101969,7 @@
           t < 3e3
             ? output("你的一些[pc.cum]漏到了床上")
             : output("大量[pc.cum]从她的骚穴里涌出"),
-          output("."),
+          output("。"),
           output(
             "\n\n她转过身仰躺下来，你还未来得及动作，她便把你的[pc.lipsChaste]拉向自己的吻部，用舌头侵入你的嘴。她握住你正在变软的[pc.cock " +
               e +
@@ -102090,7 +102090,7 @@
             : output(
                 "你因屁股再次被填满而愉悦呻吟。当她抽出手指时，你知道她会换上更棒的东西",
               ),
-          output("."),
+          output("。"),
           output(
             "\n\n她抓住你的腰，将龟头对准皱褶。你强迫自己放松，随后她猛然劈开你的屁股。眨眼间，你的屁股就被鸡巴填满，她的睾丸拍打在你的大腿上。",
           ),
@@ -102552,7 +102552,7 @@
                     output(
                       "——那里有一只可爱的阴户，此刻阴唇紧紧闭合；但你知道，当她充分兴奋时，两端各会露出一颗阴蒂，内部也与她的眼睛和鳞片一样呈金色",
                     ),
-                  output(".")),
+                  output("。")),
                 e(0));
             }
             function n() {
@@ -102684,7 +102684,7 @@
                       output(
                         "，深得足以抚弄通道尽头那道类似子宫颈的屏障",
                       ));
-                  (output("."),
+                  (output("。"),
                     output(
                       "\n\n你注意到，她很快就会高潮——而你疯狂自慰的速度也翻了一倍，决心与她一同达到顶点。",
                     ),
@@ -102705,7 +102705,7 @@
                               : "下身衣物") +
                           "涂得一片狼藉",
                       ));
-                  (output("."),
+                  (output("。"),
                     output(
                       "\n\n泽娅瘫在座位上，而你用颤抖双腿爬起，擦净身体后重新坐回椅子。",
                     ),
@@ -103659,7 +103659,7 @@
                   ),
                   pc.thickness >= 80 &&
                     output("，不过会挤得很紧"),
-                  output("."),
+                  output("。"),
                   addButton(e, "进入洞穴", function () {
                     ((flags.KIMBER_QUEST_INCAVES = 1),
                       moveToRoom("INGNAM.KIMBER QUEST.KIMBER10"),
@@ -108215,4 +108215,4 @@
     },
   },
 ]);
-//# sourceMappingURL=content_tarkus.94f001c8.js.map
+//# sourceMappingURL=content_tarkus.d97a8d5e.js.map

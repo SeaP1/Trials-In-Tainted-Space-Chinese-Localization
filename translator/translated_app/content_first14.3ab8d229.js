@@ -1953,7 +1953,7 @@
                         ),
                         pc.hasPerk("Infertile") ||
                           output("，并为孩子们的大学基金存钱"),
-                        output("."),
+                        output("。"),
                         output(
                           "\n\n每周伊始返回巢穴时，你的女王都会与你见面，核对记录并授予荣誉。你以获得提拔的忠臣姿态，昂首挺胸地走进那间按凯瑟利人宏伟体型建造的奢华会议室；每次你都会走神，回想公司何时开始腾飞、自己何时获得晋升....毕竟，严谨而守规矩的生活最适合你。",
                         ),
@@ -2006,7 +2006,7 @@
                           "\n\n当然，还有梅尔·伊索尔特每晚来到你的房间、摊开身体躺上床铺、邀请你进入她的蛇躯盘绕中并热切奖赏你时，你对她喉咙深处的凝视。作为如此忠诚、乐于支持的仆人，你从那份炽热欢愉中获得慰藉，一切烦恼都被抚平",
                         ),
                         pc.hasPerk("Infertile") || output("——而且还是一位父亲"),
-                        output("."),
+                        output("。"),
                         badEnd());
                     }
                     function o() {
@@ -2110,7 +2110,7 @@
                         pc.hasVagina() &&
                           pc.findEmptyPregnancySlot(GLOBAL.PREGSLOT_VAG) >= 0 &&
                           output("，而你最终也确实<b>怀孕</b>了"),
-                        output("."),
+                        output("。"),
                         output(
                           "\n\n无论她去哪里，你总与她相伴。她的团队效率显著提升，她的能力也以前所未有的速度成长。如今舰长身边有了一位充满爱意、体贴入微的" +
                             pc.mf("男孩", "") +
@@ -2725,7 +2725,7 @@
                   "有人懒得关上气闸，转而设置了一道安保力场。你仍能看出他们接入空间站系统、配置这面炽亮硬光墙的位置；它半透明，却比任何已知钢材都更加坚固" +
                     (isSillyModeEnabled()
                       ? "——这只是因为它还没遇见<b>这位</b>斯蒂尔！"
-                      : ".") +
+                      : "。") +
                     "这种力场能够抵挡子弹、锤子，甚至激光。如果想尽快通过，你得输入一个九位数密码；而你深切怀疑空间站里的其他访客会把密码贴在墙上等你发现。",
                 ),
                 output(
@@ -2861,7 +2861,7 @@
                         "过载",
                         "用走私客的老把戏让护盾过载。只要没有东西爆炸，应该就不会有问题。(<b>跳过黑客小游戏</b>)",
                       )),
-                output("."),
+                output("。"),
                 pc.characterClass !== GLOBAL.CLASS_MERCENARY ||
                   (pc.hasKeyItem("a coil housing") &&
                     pc.hasKeyItem("Williams-Miles condensate")) ||
@@ -2930,7 +2930,7 @@
                   : "。<b>不过现在重力已经恢复，有了额外摩擦力，你可以安全地向西前进".concat(
                       void 0 === flags.PLASMA_CONDUIT
                         ? "，取得一根等离子导管！"
-                        : ".",
+                        : "。",
                       "</b>",
                     )),
             ),
@@ -4912,7 +4912,7 @@
           pc.hasPerk("STD Immune")
             ? (e = "你已经对性病免疫！")
             : 1 !== flags.TIKA_MENTION_DISEASE &&
-              (e = "Maybe get diagnosed first?"),
+              (e = "或许该先去诊断一下？"),
           ui.addGatedButtonObj({
             idx: t++,
             text: "性病免疫",
@@ -5640,4 +5640,4 @@
     },
   },
 ]);
-//# sourceMappingURL=content_first14.bf693692.js.map
+//# sourceMappingURL=content_first14.3ab8d229.js.map

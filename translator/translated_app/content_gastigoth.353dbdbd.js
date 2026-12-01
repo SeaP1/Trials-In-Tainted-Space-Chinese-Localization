@@ -255,7 +255,7 @@
                 return m("Badger");
               },
               "Dr. Badger",
-              "Pay a visit to Dr. Badger.",
+              "去拜访獾博士。",
             ])),
           zaalt.isImprisoned() &&
             (output("\n\\[走私者\\] 扎尔特"),
@@ -265,7 +265,7 @@
                 return m("Zaalt");
               },
               "Captain Zaalt",
-              "Pay a visit to Zaalt.",
+              "去拜访扎尔特。",
             ])),
           output("\n\n"));
         for (
@@ -308,7 +308,7 @@
               ),
               isSillyModeEnabled() &&
                 output("、网络霸凌罪及牵手罪"),
-              output("."),
+              output("。"),
               sam.hasKids() &&
                 output(
                   "\n\n<b>注意：囚犯萨穆伦斯·蒂拉索已被认定符合条件，可在获批个人的监管下获释。你在获批人员名单中。</b>",
@@ -914,7 +914,7 @@
                         output(
                           "，[pc.eachCock]也感同身受般硬起，在[pc.belly]上拍动",
                         ),
-                      output("."),
+                      output("。"),
                       pc.isBiped()
                         ? output(
                             "你用[pc.thighs]环住他坚硬纤细的腰，[pc.feet]撞在他背上，以猛烈的动作催促他的鸡巴插得更深。",
@@ -1386,7 +1386,7 @@
           pc.hasCock()
             ? output("[pc.cock]上方，几乎就要被插入")
             : output("[pc.face]"),
-          output("."),
+          output("。"),
           processTime(20),
           pc.changeLust(100),
           clearMenu(),
@@ -1767,7 +1767,7 @@
                 "萨姆充满生育力的信息素已令你的头脑迷乱到如同发情野兽，只想着尽可能将鸡巴插进湿洞深处，让身下具有生育力的雌性怀孕。你本能地死死抓住她的腰，确保自己的母狗在你播种子宫前无法逃离，完全忽视了早已将她俘获的高科技束缚",
               ),
               sam.isPregnant() && output("，也忘了她已经怀孕"),
-              output(". ")),
+              output("。 ")),
             output(
               "[pc.balls]中的紧绷感让你意识到自己即将射精，于是决心充分利用这一刻。你用尽力气闷哼，以最快速度抽插萨姆，将",
             ),
@@ -1809,7 +1809,7 @@
                     "你非人的射量很快填满萨姆的骚穴，让每一毫米肉褶都沐浴在滚烫、[pc.cumFlavor]的[pc.cumNoun]中；剩余部分则化作高压液柱，大股倒灌而出，浪费掉的[pc.cum]四处喷溅",
                   ),
                   pc.hasKnot(o) && output("，即使有你的肉结也一样"),
-                  output("."))
+                  output("。"))
                 : output(
                     "你的[pc.cock " +
                       o +
@@ -3209,7 +3209,7 @@
                           "，又迅速解除武装，免得背景里某个出乎意料支持你的无面手下为此用盾牌猛击你",
                         ),
                         q()),
-                      output("."),
+                      output("。"),
                       output("\n\n<i>“就在北边...”</i>"),
                       void 0 === flags.BRANDT_FLIRTED &&
                         (flags.BRANDT_FLIRTED = 1),
@@ -3647,7 +3647,7 @@
                             output(
                               "，而你的[pc.cock]因迫切欲望而搏动，磨蹭着布兰特的大腿",
                             ),
-                          output("."),
+                          output("。"),
                           output(
                             "\n\n直到这时，她才撑起身体，跪坐着后仰，引导你的双手放在自己腰间。诸神群星在上，如今她几乎赤裸地展现在眼前，身体每一处都和你想象中一样美丽：紧致、修长，在红色指示灯下闪闪发亮。挺翘乳房随胸口起伏，宽阔有力得几乎不像人类的腰胯则在你手中挺动。她的尾巴盘绕着",
                           ),
@@ -3686,7 +3686,7 @@
                             output(
                               "，而你的[pc.cock]因迫切欲望而搏动，磨蹭着布兰特的大腿",
                             ),
-                          output("."),
+                          output("。"),
                           output(
                             "\n\n直到这时，她才撑起身体，跪坐着后仰，引导你的双手放在自己腰间。诸神群星在上，如今她几乎赤裸地展现在眼前，身体每一处都和你想象中一样美丽：紧致、修长，在红色指示灯下闪闪发亮。挺翘乳房随胸口起伏，宽阔有力得几乎不像人类的腰胯则在你手中挺动。她的尾巴盘绕着",
                           ),
@@ -4003,7 +4003,7 @@
                               output(
                                 "，腹部也因你装备的惊人尺寸而鼓起",
                               ),
-                            output("."),
+                            output("。"),
                             e >= 0 && pc.cockChange(),
                             void 0 === flags.BRANDT_ANAL
                               ? (output(
@@ -4043,7 +4043,7 @@
                               output(
                                 "；直到她终于注意到你的第二根肉棒。她回头冲你露出色气十足的浅笑，也用手指握住那根肉棒，引入自己的阴穴。若她为你献上的一连串呻吟和轻声尖叫足以说明什么，那么双重插入非常适合她",
                               ),
-                            output("."),
+                            output("。"),
                             output(
                               "\n\n片刻后，她的声音突然破调。<i>“我要...我要...”</i>",
                             ),
@@ -4171,7 +4171,7 @@
                                   output(
                                     "将手指插入你的[pc.vagOrAss]",
                                   ),
-                                output("."),
+                                output("。"),
                                 output("\n\n她高潮后不久，你也射了出来，"),
                                 pc.hasCock() &&
                                   output(

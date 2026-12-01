@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "file": "content_poea.67465771.js",
-  "sourceFile": "D:\\Codex\\TITS 0.9.168\\resources\\app\\content_poea.67465771.js",
+  "sourceFile": "D:\\Codex\\TITS 0.9.169\\resources\\app\\content_poea.67465771.js",
   "sourceSha1": "e5a3d0bee80959a08b903ba267e23daef861ade4",
   "total": 58,
   "shouldTranslate": 41,
@@ -12,7 +12,7 @@
     "speaker": 4,
     "dialogue": 15,
     "button_or_tooltip": 21,
-    "property_text": 1
+    "internal_display": 1
   },
   "rows": [
     {
