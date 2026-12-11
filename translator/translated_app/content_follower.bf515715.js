@@ -58107,7 +58107,7 @@
         (pc.hasVagina()
           ? (e += "<i>只</i>填满你的阴户")
           : (e += "<i>只</i>挑逗你的肉棒"),
-          (e += " if you tried."),
+          (e += "，即使你想阻止她也做不到。"),
           addButton(3, "陷进去", ep, "陷进去", e),
           pc.hasCock() || pc.hasVagina() || pc.hasTailCock()
             ? addButton(

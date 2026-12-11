@@ -2036,498 +2036,174 @@
       "pattern": "扭腰摆臀(?:he|she|it|they)",
       "flags": "gi",
       "replacement": "扭腰摆臀"
+    },
+    {
+      "id": "appearance_indefinite_article_before_chinese",
+      "pattern": "\\b(?:a|an)\\s+(?=[\\u3400-\\u9fff])",
+      "flags": "gi",
+      "replacement": "一个"
+    },
+    {
+      "id": "exposure_cockwear_list_value",
+      "pattern": "由cockwear遮挡",
+      "flags": "g",
+      "replacement": "由阴茎饰物遮挡"
+    },
+    {
+      "id": "exposure_sheath_list_value",
+      "pattern": "由sheath遮挡",
+      "flags": "g",
+      "replacement": "由包皮鞘遮挡"
+    },
+    {
+      "id": "appearance_himher_pullout_neutral",
+      "pattern": "使(?:him|her)从伴侣体内抽出变得更困难\\。",
+      "flags": "gi",
+      "replacement": "使从伴侣体内抽出变得更困难。"
+    },
+    {
+      "id": "appearance_himher_lodge_neutral",
+      "pattern": "以便(?:him|her)将它卡在雌性体内\\。",
+      "flags": "gi",
+      "replacement": "以便将它卡在雌性体内。"
+    },
+    {
+      "id": "bianca_checkup_indefinite_article_connector",
+      "pattern": "(正尽职地检查)(?:a|an) (?=(?:人类|奥萨|凯斯瑞特|拉奎因|鼠族|格里文)(?:男孩|女孩|男人|女人)坐在)",
+      "flags": "gi",
+      "replacement": "$1一名"
+    },
+    {
+      "id": "appearance_big_cup_noun_connector",
+      "pattern": "\\b(?:a|an)\\s+big\\s+(?<cup>[A-Z]+)-cup(?=胸罩)",
+      "flags": "gi",
+      "replacement": "一件大号$<cup>罩杯"
+    },
+    {
+      "id": "appearance_clit_count_one_connector",
+      "pattern": "\\bone\\s*(?=[0-9]+(?:\\.[0-9]+)?英寸长的)",
+      "flags": "gi",
+      "replacement": "一枚"
+    },
+    {
+      "id": "appearance_clit_count_two_connector",
+      "pattern": "\\btwo\\s*(?=[0-9]+(?:\\.[0-9]+)?英寸长的)",
+      "flags": "gi",
+      "replacement": "两枚"
+    },
+    {
+      "id": "appearance_clit_count_three_connector",
+      "pattern": "\\bthree\\s*(?=[0-9]+(?:\\.[0-9]+)?英寸长的)",
+      "flags": "gi",
+      "replacement": "三枚"
+    },
+    {
+      "id": "appearance_clit_count_four_connector",
+      "pattern": "\\bfour\\s*(?=[0-9]+(?:\\.[0-9]+)?英寸长的)",
+      "flags": "gi",
+      "replacement": "四枚"
+    },
+    {
+      "id": "appearance_clit_count_five_connector",
+      "pattern": "\\bfive\\s*(?=[0-9]+(?:\\.[0-9]+)?英寸长的)",
+      "flags": "gi",
+      "replacement": "五枚"
+    },
+    {
+      "id": "appearance_clit_count_six_connector",
+      "pattern": "\\bsix\\s*(?=[0-9]+(?:\\.[0-9]+)?英寸长的)",
+      "flags": "gi",
+      "replacement": "六枚"
+    },
+    {
+      "id": "appearance_clit_count_seven_connector",
+      "pattern": "\\bseven\\s*(?=[0-9]+(?:\\.[0-9]+)?英寸长的)",
+      "flags": "gi",
+      "replacement": "七枚"
+    },
+    {
+      "id": "appearance_clit_count_eight_connector",
+      "pattern": "\\beight\\s*(?=[0-9]+(?:\\.[0-9]+)?英寸长的)",
+      "flags": "gi",
+      "replacement": "八枚"
+    },
+    {
+      "id": "appearance_clit_count_nine_connector",
+      "pattern": "\\bnine\\s*(?=[0-9]+(?:\\.[0-9]+)?英寸长的)",
+      "flags": "gi",
+      "replacement": "九枚"
+    },
+    {
+      "id": "appearance_clit_count_ten_connector",
+      "pattern": "\\bten\\s*(?=[0-9]+(?:\\.[0-9]+)?英寸长的)",
+      "flags": "gi",
+      "replacement": "十枚"
+    },
+    {
+      "id": "appearance_chest_count_one_connector",
+      "pattern": "\\bone(?=[\\u3400-\\u9fff、，的-]{0,32}乳房)",
+      "flags": "gi",
+      "replacement": "一只"
+    },
+    {
+      "id": "appearance_chest_count_two_connector",
+      "pattern": "\\btwo(?=[\\u3400-\\u9fff、，的-]{0,32}乳房)",
+      "flags": "gi",
+      "replacement": "两只"
+    },
+    {
+      "id": "appearance_chest_count_three_connector",
+      "pattern": "\\bthree(?=[\\u3400-\\u9fff、，的-]{0,32}乳房)",
+      "flags": "gi",
+      "replacement": "三只"
+    },
+    {
+      "id": "appearance_chest_count_four_connector",
+      "pattern": "\\bfour(?=[\\u3400-\\u9fff、，的-]{0,32}乳房)",
+      "flags": "gi",
+      "replacement": "四只"
+    },
+    {
+      "id": "appearance_chest_count_five_connector",
+      "pattern": "\\bfive(?=[\\u3400-\\u9fff、，的-]{0,32}乳房)",
+      "flags": "gi",
+      "replacement": "五只"
+    },
+    {
+      "id": "appearance_chest_count_six_connector",
+      "pattern": "\\bsix(?=[\\u3400-\\u9fff、，的-]{0,32}乳房)",
+      "flags": "gi",
+      "replacement": "六只"
+    },
+    {
+      "id": "appearance_chest_count_seven_connector",
+      "pattern": "\\bseven(?=[\\u3400-\\u9fff、，的-]{0,32}乳房)",
+      "flags": "gi",
+      "replacement": "七只"
+    },
+    {
+      "id": "appearance_chest_count_eight_connector",
+      "pattern": "\\beight(?=[\\u3400-\\u9fff、，的-]{0,32}乳房)",
+      "flags": "gi",
+      "replacement": "八只"
+    },
+    {
+      "id": "appearance_chest_count_nine_connector",
+      "pattern": "\\bnine(?=[\\u3400-\\u9fff、，的-]{0,32}乳房)",
+      "flags": "gi",
+      "replacement": "九只"
+    },
+    {
+      "id": "appearance_chest_count_ten_connector",
+      "pattern": "\\bten(?=[\\u3400-\\u9fff、，的-]{0,32}乳房)",
+      "flags": "gi",
+      "replacement": "十只"
+    },
+    {
+      "id": "navigation_move_to_location",
+      "pattern": "^Move to (?<destination>.+)\\.$",
+      "flags": "i",
+      "replacement": "前往$<destination>。"
     }
-  ],
-  "functionMappings": {
-    "fluidNoun": [
-      {
-        "original": "milk",
-        "translation": "乳汁"
-      },
-      {
-        "original": "moo juice",
-        "translation": "奶牛汁"
-      },
-      {
-        "original": "cum",
-        "translation": "精液"
-      },
-      {
-        "original": "spunk",
-        "translation": "精液"
-      },
-      {
-        "original": "jism",
-        "translation": "精液"
-      },
-      {
-        "original": "jizz",
-        "translation": "精液"
-      },
-      {
-        "original": "spooge",
-        "translation": "精液"
-      },
-      {
-        "original": "girl-cum",
-        "translation": "淫液"
-      },
-      {
-        "original": "fem-cum",
-        "translation": "淫液"
-      },
-      {
-        "original": "girl-lube",
-        "translation": "女性润滑液"
-      },
-      {
-        "original": "girl-juice",
-        "translation": "女性汁液"
-      },
-      {
-        "original": "cunny-honey",
-        "translation": "蜜穴汁"
-      },
-      {
-        "original": "girl-spunk",
-        "translation": "女性精液"
-      },
-      {
-        "original": "fem-spunk",
-        "translation": "女性精液"
-      },
-      {
-        "original": "honey",
-        "translation": "蜂蜜"
-      },
-      {
-        "original": "oil",
-        "translation": "油液"
-      },
-      {
-        "original": "milk-sap",
-        "translation": "乳汁树液"
-      },
-      {
-        "original": "cum-sap",
-        "translation": "精液树液"
-      },
-      {
-        "original": "botanical spunk",
-        "translation": "植物精液"
-      },
-      {
-        "original": "floral jism",
-        "translation": "花卉精液"
-      },
-      {
-        "original": "nectar",
-        "translation": "花蜜"
-      },
-      {
-        "original": "yogurt",
-        "translation": "酸奶"
-      },
-      {
-        "original": "syrup",
-        "translation": "糖浆"
-      },
-      {
-        "original": "slime",
-        "translation": "黏液"
-      },
-      {
-        "original": "goo",
-        "translation": "胶液"
-      },
-      {
-        "original": "slime-spunk",
-        "translation": "黏液精液"
-      },
-      {
-        "original": "goo-cum",
-        "translation": "胶质精液"
-      },
-      {
-        "original": "slime-semen",
-        "translation": "黏液精液"
-      },
-      {
-        "original": "goo-spooge",
-        "translation": "胶质精液"
-      },
-      {
-        "original": "slime-spooge",
-        "translation": "黏液精液"
-      },
-      {
-        "original": "goo-spunk",
-        "translation": "胶质精液"
-      },
-      {
-        "original": "slime-cum",
-        "translation": "黏液精液"
-      },
-      {
-        "original": "seed",
-        "translation": "种液"
-      },
-      {
-        "original": "juice",
-        "translation": "果汁"
-      },
-      {
-        "original": "eggnog",
-        "translation": "蛋奶酒"
-      },
-      {
-        "original": "glaze",
-        "translation": "糖浆衣"
-      },
-      {
-        "original": "frosting",
-        "translation": "糖霜"
-      },
-      {
-        "original": "icing",
-        "translation": "糖衣"
-      }
-    ],
-    "fluidColor": [
-      {
-        "original": "pinkish white",
-        "translation": "淡粉白色"
-      },
-      {
-        "original": "white",
-        "translation": "白色"
-      },
-      {
-        "original": "alabaster",
-        "translation": "雪花石色"
-      },
-      {
-        "original": "ivory",
-        "translation": "象牙白"
-      },
-      {
-        "original": "amber",
-        "translation": "琥珀色"
-      },
-      {
-        "original": "yellow",
-        "translation": "黄色"
-      },
-      {
-        "original": "gold",
-        "translation": "金色"
-      },
-      {
-        "original": "tawny",
-        "translation": "黄褐色"
-      },
-      {
-        "original": "semi-transparent",
-        "translation": "半透明"
-      },
-      {
-        "original": "translucent brown",
-        "translation": "半透明棕色"
-      },
-      {
-        "original": "lucent",
-        "translation": "透亮"
-      },
-      {
-        "original": "whitish-yellow",
-        "translation": "黄白色"
-      },
-      {
-        "original": "ivory gold",
-        "translation": "象牙金色"
-      },
-      {
-        "original": "off-white",
-        "translation": "灰白色"
-      },
-      {
-        "original": "translucent",
-        "translation": "半透明"
-      },
-      {
-        "original": "clear",
-        "translation": "透明"
-      },
-      {
-        "original": "pearl-marbled amber",
-        "translation": "珠纹琥珀色"
-      },
-      {
-        "original": "ivory-amber",
-        "translation": "象牙琥珀色"
-      },
-      {
-        "original": "chocolate",
-        "translation": "巧克力色"
-      },
-      {
-        "original": "creamy brown",
-        "translation": "奶油棕色"
-      },
-      {
-        "original": "dark chocolate",
-        "translation": "黑巧克力色"
-      },
-      {
-        "original": "pink",
-        "translation": "粉色"
-      },
-      {
-        "original": "creamy pink",
-        "translation": "奶油粉色"
-      },
-      {
-        "original": "light pink",
-        "translation": "浅粉色"
-      },
-      {
-        "original": "orange",
-        "translation": "橙色"
-      },
-      {
-        "original": "creamy orange",
-        "translation": "奶油橙色"
-      },
-      {
-        "original": "light orange",
-        "translation": "浅橙色"
-      },
-      {
-        "original": "creamy yellow",
-        "translation": "奶油黄色"
-      },
-      {
-        "original": "light yellow",
-        "translation": "浅黄色"
-      },
-      {
-        "original": "green",
-        "translation": "绿色"
-      },
-      {
-        "original": "creamy green",
-        "translation": "奶油绿色"
-      },
-      {
-        "original": "light green",
-        "translation": "浅绿色"
-      },
-      {
-        "original": "blue",
-        "translation": "蓝色"
-      },
-      {
-        "original": "creamy blue",
-        "translation": "奶油蓝色"
-      },
-      {
-        "original": "light blue",
-        "translation": "浅蓝色"
-      },
-      {
-        "original": "lavender",
-        "translation": "薰衣草色"
-      },
-      {
-        "original": "creamy lavender",
-        "translation": "奶油薰衣草色"
-      },
-      {
-        "original": "light lavender",
-        "translation": "浅薰衣草色"
-      },
-      {
-        "original": "silvery",
-        "translation": "银亮色"
-      },
-      {
-        "original": "metallic silver",
-        "translation": "金属银色"
-      },
-      {
-        "original": "silver",
-        "translation": "银色"
-      },
-      {
-        "original": "milky-pink",
-        "translation": "乳粉色"
-      },
-      {
-        "original": "pink-marbled cream",
-        "translation": "粉纹奶油色"
-      },
-      {
-        "original": "violet",
-        "translation": "紫罗兰色"
-      },
-      {
-        "original": "milky-violet",
-        "translation": "乳紫色"
-      },
-      {
-        "original": "violet-marbled cream",
-        "translation": "紫纹奶油色"
-      },
-      {
-        "original": "glowing blue",
-        "translation": "发光蓝色"
-      },
-      {
-        "original": "glow-in-the-dark",
-        "translation": "夜光色"
-      },
-      {
-        "original": "purple",
-        "translation": "紫色"
-      },
-      {
-        "original": "semi-clear",
-        "translation": "半透明"
-      },
-      {
-        "original": "translucent white",
-        "translation": "半透明白色"
-      },
-      {
-        "original": "creamy white",
-        "translation": "乳白色"
-      },
-      {
-        "original": "nearly transparent",
-        "translation": "近乎透明"
-      },
-      {
-        "original": "ghostly white",
-        "translation": "幽白色"
-      },
-      {
-        "original": "emerald",
-        "translation": "翠绿色"
-      },
-      {
-        "original": "pale yellow",
-        "translation": "淡黄色"
-      },
-      {
-        "original": "blanched yellow",
-        "translation": "漂白黄色"
-      },
-      {
-        "original": "creamy lemon",
-        "translation": "奶油柠檬色"
-      },
-      {
-        "original": "muddy golden",
-        "translation": "浑浊金色"
-      },
-      {
-        "original": "cream colored",
-        "translation": "奶油色"
-      },
-      {
-        "original": "opaque white",
-        "translation": "不透明白色"
-      },
-      {
-        "original": "pure white",
-        "translation": "纯白色"
-      }
-    ],
-    "fluidViscosity": [
-      {
-        "original": "fluid",
-        "translation": "液态的"
-      },
-      {
-        "original": "creamy",
-        "translation": "乳脂般浓滑的"
-      },
-      {
-        "original": "thick",
-        "translation": "浓稠的"
-      },
-      {
-        "original": "slick",
-        "translation": "滑腻的"
-      },
-      {
-        "original": "slippery",
-        "translation": "滑溜的"
-      },
-      {
-        "original": "sticky",
-        "translation": "黏稠的"
-      },
-      {
-        "original": "syrupy",
-        "translation": "糖浆般黏稠的"
-      },
-      {
-        "original": "egg-filled",
-        "translation": "混有卵的"
-      },
-      {
-        "original": "eggy",
-        "translation": "含卵的"
-      },
-      {
-        "original": "bubbly",
-        "translation": "多泡的"
-      },
-      {
-        "original": "pulpy",
-        "translation": "带颗粒的"
-      },
-      {
-        "original": "oily",
-        "translation": "油腻的"
-      },
-      {
-        "original": "coating",
-        "translation": "覆着性强的"
-      },
-      {
-        "original": "viscous",
-        "translation": "高黏度的"
-      },
-      {
-        "original": "semi-thick",
-        "translation": "较浓稠的"
-      },
-      {
-        "original": "juicy",
-        "translation": "多汁的"
-      },
-      {
-        "original": "liquid",
-        "translation": "液态的"
-      },
-      {
-        "original": "drippy",
-        "translation": "易滴落的"
-      },
-      {
-        "original": "smooth",
-        "translation": "顺滑的"
-      },
-      {
-        "original": "gooey",
-        "translation": "黏糊的"
-      },
-      {
-        "original": "molasses-like",
-        "translation": "糖蜜般的"
-      }
-    ]
-  }
+  ]
 }

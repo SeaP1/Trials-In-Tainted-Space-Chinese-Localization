@@ -3344,6 +3344,11 @@
       {
         "original": "Nikky",
         "translation": "尼基"
+      },
+      {
+        "original": "Alan",
+        "translation": "艾伦",
+        "explain": ""
       }
     ],
     "Generic Characters": [
@@ -15528,6 +15533,16 @@
       {
         "original": "Honeypot (Bodyshifter subspecies)",
         "translation": "蜜罐（身体变形者亚种）"
+      },
+      {
+        "original": "Naleen morph",
+        "translation": "纳林变形者",
+        "explain": ""
+      },
+      {
+        "original": "Netherfrostic whale",
+        "translation": "冥霜鲸",
+        "explain": ""
       }
     ],
     "Organizations": {
@@ -16450,6 +16465,11 @@
       {
         "original": "Backpack Beasties",
         "translation": "背包小兽"
+      },
+      {
+        "original": "John Wick",
+        "translation": "约翰·威克",
+        "explain": ""
       }
     ],
     "Other Terms": [

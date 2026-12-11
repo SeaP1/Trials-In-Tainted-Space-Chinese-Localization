@@ -1,0 +1,9315 @@
+{
+  "version": 2,
+  "cnOccupation": [
+    {
+      "original": "Smuggler",
+      "translation": "走私者"
+    },
+    {
+      "original": "Mercenary",
+      "translation": "雇佣兵"
+    },
+    {
+      "original": "Tech Specialist",
+      "translation": "技术专家"
+    },
+    {
+      "original": "Kineticist",
+      "translation": "念动师"
+    },
+    {
+      "original": "Undecided",
+      "translation": "尚未决定"
+    }
+  ],
+  "cnRace": [
+    {
+      "original": "frog",
+      "translation": "蛙族"
+    },
+    {
+      "original": "frosty",
+      "translation": "霜龙"
+    },
+    {
+      "original": "xhel",
+      "translation": "泽拉福格"
+    },
+    {
+      "original": "horse",
+      "translation": "马族"
+    },
+    {
+      "original": "Equine",
+      "translation": "马族"
+    },
+    {
+      "original": "insect",
+      "translation": "昆虫族"
+    },
+    {
+      "original": "red panda",
+      "translation": "小熊猫族"
+    },
+    {
+      "original": "redPanda",
+      "translation": "小熊猫族"
+    },
+    {
+      "original": "rodent",
+      "translation": "啮齿族"
+    },
+    {
+      "original": "snake",
+      "translation": "蛇族"
+    },
+    {
+      "original": "spider",
+      "translation": "蜘蛛族"
+    },
+    {
+      "original": "alicorn",
+      "translation": "天角兽"
+    },
+    {
+      "original": "unicorn",
+      "translation": "独角兽"
+    },
+    {
+      "original": "pegasus",
+      "translation": "飞马"
+    },
+    {
+      "original": "flying fox",
+      "translation": "狐蝠族"
+    },
+    {
+      "original": "flyingFox",
+      "translation": "狐蝠族"
+    },
+    {
+      "original": "faux vampire",
+      "translation": "伪吸血鬼"
+    },
+    {
+      "original": "fauxVampire",
+      "translation": "伪吸血鬼"
+    },
+    {
+      "original": "beetle",
+      "translation": "甲虫族"
+    },
+    {
+      "original": "dragonfly",
+      "translation": "蜻蜓族"
+    },
+    {
+      "original": "mantis",
+      "translation": "螳螂族"
+    },
+    {
+      "original": "amazon",
+      "translation": "亚马逊"
+    },
+    {
+      "original": "amazonian",
+      "translation": "亚马逊人"
+    },
+    {
+      "original": "cyborg",
+      "translation": "赛博格"
+    },
+    {
+      "original": "caesselian",
+      "translation": "凯瑟利"
+    },
+    {
+      "original": "vampire batfolk",
+      "translation": "吸血蝠人"
+    },
+    {
+      "original": "vampireBatfolk",
+      "translation": "吸血蝠人"
+    },
+    {
+      "original": "fruit batfolk",
+      "translation": "果蝠人"
+    },
+    {
+      "original": "fruitBatfolk",
+      "translation": "果蝠人"
+    },
+    {
+      "original": "alien-hybrid",
+      "translation": "异星混血"
+    },
+    {
+      "original": "goblin-morph",
+      "translation": "哥布林化人"
+    },
+    {
+      "original": "equine-morph",
+      "translation": "马化人"
+    },
+    {
+      "original": "flying fox-morph",
+      "translation": "狐蝠化人"
+    },
+    {
+      "original": "vampire bat-morph",
+      "translation": "吸血蝠化人"
+    },
+    {
+      "original": "insect-morph",
+      "translation": "昆虫化人"
+    },
+    {
+      "original": "beetle-morph",
+      "translation": "甲虫化人"
+    },
+    {
+      "original": "dragonfly-morph",
+      "translation": "蜻蜓化人"
+    },
+    {
+      "original": "mantis-morph",
+      "translation": "螳螂化人"
+    },
+    {
+      "original": "snake-morph",
+      "translation": "蛇化人"
+    },
+    {
+      "original": "anthro",
+      "translation": "兽人"
+    },
+    {
+      "original": "Alien",
+      "translation": "异星人"
+    },
+    {
+      "original": "Kitsune",
+      "translation": "九尾狐"
+    },
+    {
+      "original": "Lesser panda",
+      "translation": "小熊猫族"
+    },
+    {
+      "original": "Gabilani",
+      "translation": "加比拉尼"
+    },
+    {
+      "original": "Mothrine",
+      "translation": "莫瑟林"
+    },
+    {
+      "original": "Reptile",
+      "translation": "爬虫族"
+    },
+    {
+      "original": "Saurmorian",
+      "translation": "索莫里安"
+    },
+    {
+      "original": "Yinglet",
+      "translation": "英格莱特"
+    },
+    {
+      "original": "Goo",
+      "translation": "黏液体"
+    },
+    {
+      "original": "cow",
+      "translation": "奶牛族"
+    },
+    {
+      "original": "Bunny",
+      "translation": "兔族"
+    },
+    {
+      "original": "sheep",
+      "translation": "绵羊族"
+    },
+    {
+      "original": "Plant",
+      "translation": "植物族"
+    },
+    {
+      "original": "Panda",
+      "translation": "熊猫族"
+    },
+    {
+      "original": "goblin",
+      "translation": "哥布林"
+    }
+  ],
+  "functionMappings": {
+    "fluidNoun": [
+      {
+        "original": "milk",
+        "translation": "乳汁"
+      },
+      {
+        "original": "moo juice",
+        "translation": "奶牛汁"
+      },
+      {
+        "original": "cum",
+        "translation": "精液"
+      },
+      {
+        "original": "spunk",
+        "translation": "精液"
+      },
+      {
+        "original": "jism",
+        "translation": "精液"
+      },
+      {
+        "original": "jizz",
+        "translation": "精液"
+      },
+      {
+        "original": "spooge",
+        "translation": "精液"
+      },
+      {
+        "original": "girl-cum",
+        "translation": "淫液"
+      },
+      {
+        "original": "fem-cum",
+        "translation": "淫液"
+      },
+      {
+        "original": "girl-lube",
+        "translation": "女性润滑液"
+      },
+      {
+        "original": "girl-juice",
+        "translation": "女性汁液"
+      },
+      {
+        "original": "cunny-honey",
+        "translation": "蜜穴汁"
+      },
+      {
+        "original": "girl-spunk",
+        "translation": "女性精液"
+      },
+      {
+        "original": "fem-spunk",
+        "translation": "女性精液"
+      },
+      {
+        "original": "honey",
+        "translation": "蜂蜜"
+      },
+      {
+        "original": "oil",
+        "translation": "油液"
+      },
+      {
+        "original": "milk-sap",
+        "translation": "乳汁树液"
+      },
+      {
+        "original": "cum-sap",
+        "translation": "精液树液"
+      },
+      {
+        "original": "botanical spunk",
+        "translation": "植物精液"
+      },
+      {
+        "original": "floral jism",
+        "translation": "花卉精液"
+      },
+      {
+        "original": "nectar",
+        "translation": "花蜜"
+      },
+      {
+        "original": "yogurt",
+        "translation": "酸奶"
+      },
+      {
+        "original": "syrup",
+        "translation": "糖浆"
+      },
+      {
+        "original": "slime",
+        "translation": "黏液"
+      },
+      {
+        "original": "goo",
+        "translation": "胶液"
+      },
+      {
+        "original": "slime-spunk",
+        "translation": "黏液精液"
+      },
+      {
+        "original": "goo-cum",
+        "translation": "胶质精液"
+      },
+      {
+        "original": "slime-semen",
+        "translation": "黏液精液"
+      },
+      {
+        "original": "goo-spooge",
+        "translation": "胶质精液"
+      },
+      {
+        "original": "slime-spooge",
+        "translation": "黏液精液"
+      },
+      {
+        "original": "goo-spunk",
+        "translation": "胶质精液"
+      },
+      {
+        "original": "slime-cum",
+        "translation": "黏液精液"
+      },
+      {
+        "original": "seed",
+        "translation": "种液"
+      },
+      {
+        "original": "juice",
+        "translation": "果汁"
+      },
+      {
+        "original": "eggnog",
+        "translation": "蛋奶酒"
+      },
+      {
+        "original": "glaze",
+        "translation": "糖浆衣"
+      },
+      {
+        "original": "frosting",
+        "translation": "糖霜"
+      },
+      {
+        "original": "icing",
+        "translation": "糖衣"
+      }
+    ],
+    "fluidColor": [
+      {
+        "original": "pinkish white",
+        "translation": "淡粉白色"
+      },
+      {
+        "original": "white",
+        "translation": "白色"
+      },
+      {
+        "original": "alabaster",
+        "translation": "雪花石色"
+      },
+      {
+        "original": "ivory",
+        "translation": "象牙白"
+      },
+      {
+        "original": "amber",
+        "translation": "琥珀色"
+      },
+      {
+        "original": "yellow",
+        "translation": "黄色"
+      },
+      {
+        "original": "gold",
+        "translation": "金色"
+      },
+      {
+        "original": "tawny",
+        "translation": "黄褐色"
+      },
+      {
+        "original": "semi-transparent",
+        "translation": "半透明"
+      },
+      {
+        "original": "translucent brown",
+        "translation": "半透明棕色"
+      },
+      {
+        "original": "lucent",
+        "translation": "透亮"
+      },
+      {
+        "original": "whitish-yellow",
+        "translation": "黄白色"
+      },
+      {
+        "original": "ivory gold",
+        "translation": "象牙金色"
+      },
+      {
+        "original": "off-white",
+        "translation": "灰白色"
+      },
+      {
+        "original": "translucent",
+        "translation": "半透明"
+      },
+      {
+        "original": "clear",
+        "translation": "透明"
+      },
+      {
+        "original": "pearl-marbled amber",
+        "translation": "珠纹琥珀色"
+      },
+      {
+        "original": "ivory-amber",
+        "translation": "象牙琥珀色"
+      },
+      {
+        "original": "chocolate",
+        "translation": "巧克力色"
+      },
+      {
+        "original": "creamy brown",
+        "translation": "奶油棕色"
+      },
+      {
+        "original": "dark chocolate",
+        "translation": "黑巧克力色"
+      },
+      {
+        "original": "pink",
+        "translation": "粉色"
+      },
+      {
+        "original": "creamy pink",
+        "translation": "奶油粉色"
+      },
+      {
+        "original": "light pink",
+        "translation": "浅粉色"
+      },
+      {
+        "original": "orange",
+        "translation": "橙色"
+      },
+      {
+        "original": "creamy orange",
+        "translation": "奶油橙色"
+      },
+      {
+        "original": "light orange",
+        "translation": "浅橙色"
+      },
+      {
+        "original": "creamy yellow",
+        "translation": "奶油黄色"
+      },
+      {
+        "original": "light yellow",
+        "translation": "浅黄色"
+      },
+      {
+        "original": "green",
+        "translation": "绿色"
+      },
+      {
+        "original": "creamy green",
+        "translation": "奶油绿色"
+      },
+      {
+        "original": "light green",
+        "translation": "浅绿色"
+      },
+      {
+        "original": "blue",
+        "translation": "蓝色"
+      },
+      {
+        "original": "creamy blue",
+        "translation": "奶油蓝色"
+      },
+      {
+        "original": "light blue",
+        "translation": "浅蓝色"
+      },
+      {
+        "original": "lavender",
+        "translation": "薰衣草色"
+      },
+      {
+        "original": "creamy lavender",
+        "translation": "奶油薰衣草色"
+      },
+      {
+        "original": "light lavender",
+        "translation": "浅薰衣草色"
+      },
+      {
+        "original": "silvery",
+        "translation": "银亮色"
+      },
+      {
+        "original": "metallic silver",
+        "translation": "金属银色"
+      },
+      {
+        "original": "silver",
+        "translation": "银色"
+      },
+      {
+        "original": "milky-pink",
+        "translation": "乳粉色"
+      },
+      {
+        "original": "pink-marbled cream",
+        "translation": "粉纹奶油色"
+      },
+      {
+        "original": "violet",
+        "translation": "紫罗兰色"
+      },
+      {
+        "original": "milky-violet",
+        "translation": "乳紫色"
+      },
+      {
+        "original": "violet-marbled cream",
+        "translation": "紫纹奶油色"
+      },
+      {
+        "original": "glowing blue",
+        "translation": "发光蓝色"
+      },
+      {
+        "original": "glow-in-the-dark",
+        "translation": "夜光色"
+      },
+      {
+        "original": "purple",
+        "translation": "紫色"
+      },
+      {
+        "original": "semi-clear",
+        "translation": "半透明"
+      },
+      {
+        "original": "translucent white",
+        "translation": "半透明白色"
+      },
+      {
+        "original": "creamy white",
+        "translation": "乳白色"
+      },
+      {
+        "original": "nearly transparent",
+        "translation": "近乎透明"
+      },
+      {
+        "original": "ghostly white",
+        "translation": "幽白色"
+      },
+      {
+        "original": "emerald",
+        "translation": "翠绿色"
+      },
+      {
+        "original": "pale yellow",
+        "translation": "淡黄色"
+      },
+      {
+        "original": "blanched yellow",
+        "translation": "漂白黄色"
+      },
+      {
+        "original": "creamy lemon",
+        "translation": "奶油柠檬色"
+      },
+      {
+        "original": "muddy golden",
+        "translation": "浑浊金色"
+      },
+      {
+        "original": "cream colored",
+        "translation": "奶油色"
+      },
+      {
+        "original": "opaque white",
+        "translation": "不透明白色"
+      },
+      {
+        "original": "pure white",
+        "translation": "纯白色"
+      }
+    ],
+    "fluidViscosity": [
+      {
+        "original": "fluid",
+        "translation": "液态的"
+      },
+      {
+        "original": "creamy",
+        "translation": "乳脂般浓滑的"
+      },
+      {
+        "original": "thick",
+        "translation": "浓稠的"
+      },
+      {
+        "original": "slick",
+        "translation": "滑腻的"
+      },
+      {
+        "original": "slippery",
+        "translation": "滑溜的"
+      },
+      {
+        "original": "sticky",
+        "translation": "黏稠的"
+      },
+      {
+        "original": "syrupy",
+        "translation": "糖浆般黏稠的"
+      },
+      {
+        "original": "egg-filled",
+        "translation": "混有卵的"
+      },
+      {
+        "original": "eggy",
+        "translation": "含卵的"
+      },
+      {
+        "original": "bubbly",
+        "translation": "多泡的"
+      },
+      {
+        "original": "pulpy",
+        "translation": "带颗粒的"
+      },
+      {
+        "original": "oily",
+        "translation": "油腻的"
+      },
+      {
+        "original": "coating",
+        "translation": "覆着性强的"
+      },
+      {
+        "original": "viscous",
+        "translation": "高黏度的"
+      },
+      {
+        "original": "semi-thick",
+        "translation": "较浓稠的"
+      },
+      {
+        "original": "juicy",
+        "translation": "多汁的"
+      },
+      {
+        "original": "liquid",
+        "translation": "液态的"
+      },
+      {
+        "original": "drippy",
+        "translation": "易滴落的"
+      },
+      {
+        "original": "smooth",
+        "translation": "顺滑的"
+      },
+      {
+        "original": "gooey",
+        "translation": "黏糊的"
+      },
+      {
+        "original": "molasses-like",
+        "translation": "糖蜜般的"
+      }
+    ]
+  },
+  "descriptorMappings": {
+    "lipDescript": [
+      {
+        "original": "non-existent",
+        "translation": "几乎不存在的"
+      },
+      {
+        "original": "absent",
+        "translation": "缺失的"
+      },
+      {
+        "original": "insubstantial",
+        "translation": "不明显的"
+      },
+      {
+        "original": "pencil-thin",
+        "translation": "细如铅笔的"
+      },
+      {
+        "original": "lean",
+        "translation": "薄削的"
+      },
+      {
+        "original": "slender",
+        "translation": "纤薄的"
+      },
+      {
+        "original": "petite",
+        "translation": "小巧的"
+      },
+      {
+        "original": "full",
+        "translation": "丰满的"
+      },
+      {
+        "original": "pouty",
+        "translation": "微噘的"
+      },
+      {
+        "original": "shapely",
+        "translation": "优美的"
+      },
+      {
+        "original": "plump",
+        "translation": "丰满的"
+      },
+      {
+        "original": "succulent",
+        "translation": "饱满的"
+      },
+      {
+        "original": "juicy",
+        "translation": "水润的"
+      },
+      {
+        "original": "luscious",
+        "translation": "丰润的"
+      },
+      {
+        "original": "voluptuous",
+        "translation": "丰厚的"
+      },
+      {
+        "original": "bee-stung",
+        "translation": "蜂蜇般肿胀的"
+      },
+      {
+        "original": "swollen",
+        "translation": "肿胀的"
+      },
+      {
+        "original": "hypnotic",
+        "translation": "摄人心魄的"
+      },
+      {
+        "original": "dazzling",
+        "translation": "耀眼的"
+      },
+      {
+        "original": "fat",
+        "translation": "肥厚的"
+      },
+      {
+        "original": "exquisitely large",
+        "translation": "精致硕大的"
+      },
+      {
+        "original": "hyper-engorged",
+        "translation": "极度充血的"
+      },
+      {
+        "original": "constantly pursed",
+        "translation": "总是噘起的"
+      },
+      {
+        "original": "bloated",
+        "translation": "膨胀的"
+      },
+      {
+        "original": "‘O’ shaped",
+        "translation": "O形的"
+      },
+      {
+        "original": "whorish",
+        "translation": "淫荡的"
+      },
+      {
+        "original": "permanently puckered",
+        "translation": "永久噘起的"
+      },
+      {
+        "original": "jacquesian",
+        "translation": "雅克式夸张的"
+      },
+      {
+        "original": "scylla-tier",
+        "translation": "斯库拉级夸张的"
+      },
+      {
+        "original": "impossibly large",
+        "translation": "大得不可思议的"
+      },
+      {
+        "original": "universe-distorting",
+        "translation": "足以扭曲宇宙的"
+      },
+      {
+        "original": "lip",
+        "translation": "嘴唇"
+      },
+      {
+        "original": "lips",
+        "translation": "嘴唇"
+      },
+      {
+        "original": "pucker",
+        "translation": "嘴唇"
+      }
+    ],
+    "hipDescript": [
+      {
+        "original": "slim",
+        "translation": "纤细的"
+      },
+      {
+        "original": "narrow",
+        "translation": "窄小的"
+      },
+      {
+        "original": "boyish",
+        "translation": "少年般的"
+      },
+      {
+        "original": "slightly-flared",
+        "translation": "略微外扩的"
+      },
+      {
+        "original": "curved",
+        "translation": "带曲线的"
+      },
+      {
+        "original": "slender",
+        "translation": "修长的"
+      },
+      {
+        "original": "thin",
+        "translation": "纤薄的"
+      },
+      {
+        "original": "flared",
+        "translation": "外扩的"
+      },
+      {
+        "original": "curvy",
+        "translation": "曲线玲珑的"
+      },
+      {
+        "original": "well-formed",
+        "translation": "匀称的"
+      },
+      {
+        "original": "pleasant",
+        "translation": "悦目的"
+      },
+      {
+        "original": "waspish",
+        "translation": "蜂腰般的"
+      },
+      {
+        "original": "ample",
+        "translation": "宽阔的"
+      },
+      {
+        "original": "noticeable",
+        "translation": "显眼的"
+      },
+      {
+        "original": "girly",
+        "translation": "女性化的"
+      },
+      {
+        "original": "wide",
+        "translation": "宽大的"
+      },
+      {
+        "original": "voluptuous",
+        "translation": "丰腴的"
+      },
+      {
+        "original": "fertile",
+        "translation": "丰产型的"
+      },
+      {
+        "original": "child-bearing",
+        "translation": "适于生育的"
+      },
+      {
+        "original": "inhumanly-wide",
+        "translation": "非人般宽阔的"
+      },
+      {
+        "original": "cow-like",
+        "translation": "母牛般的"
+      },
+      {
+        "original": "broodmother-sized",
+        "translation": "育母般宽大的"
+      },
+      {
+        "original": "jutting",
+        "translation": "突出的"
+      },
+      {
+        "original": "broadly-sloped",
+        "translation": "宽阔倾斜的"
+      },
+      {
+        "original": "colossal",
+        "translation": "巨大的"
+      },
+      {
+        "original": "immensely broad",
+        "translation": "无比宽阔的"
+      },
+      {
+        "original": "far-reaching",
+        "translation": "向外延展的"
+      },
+      {
+        "original": "gargantuanly splayed",
+        "translation": "极度外张的"
+      },
+      {
+        "original": "masculine",
+        "translation": "男性化的"
+      },
+      {
+        "original": "muscular",
+        "translation": "肌肉发达的"
+      },
+      {
+        "original": "lean muscled",
+        "translation": "精瘦结实的"
+      },
+      {
+        "original": "soft",
+        "translation": "柔软的"
+      },
+      {
+        "original": "broad",
+        "translation": "宽阔的"
+      },
+      {
+        "original": "ridiculously perky",
+        "translation": "夸张挺翘的"
+      },
+      {
+        "original": "fake",
+        "translation": "仿造的"
+      },
+      {
+        "original": "plastic",
+        "translation": "塑胶般的"
+      },
+      {
+        "original": "artificially-enhanced",
+        "translation": "人工强化的"
+      },
+      {
+        "original": "augmented",
+        "translation": "增强过的"
+      },
+      {
+        "original": "silicone-filled",
+        "translation": "填充硅胶的"
+      },
+      {
+        "original": "perfectly rounded",
+        "translation": "圆润完美的"
+      },
+      {
+        "original": "tattooed",
+        "translation": "带纹身的"
+      },
+      {
+        "original": "hip",
+        "translation": "胯部"
+      },
+      {
+        "original": "hips",
+        "translation": "胯部"
+      },
+      {
+        "original": "flank",
+        "translation": "侧腰"
+      },
+      {
+        "original": "flanks",
+        "translation": "侧腰"
+      },
+      {
+        "original": "haunch",
+        "translation": "后胯"
+      },
+      {
+        "original": "haunches",
+        "translation": "后胯"
+      }
+    ],
+    "bellyDescript": [
+      {
+        "original": "ripped",
+        "translation": "肌肉分明的"
+      },
+      {
+        "original": "chiseled",
+        "translation": "线条如凿的"
+      },
+      {
+        "original": "rock-hard",
+        "translation": "坚硬如岩的"
+      },
+      {
+        "original": "washboard",
+        "translation": "搓衣板般结实的"
+      },
+      {
+        "original": "ab-lined",
+        "translation": "腹肌清晰的"
+      },
+      {
+        "original": "well-toned",
+        "translation": "紧实有型的"
+      },
+      {
+        "original": "toned",
+        "translation": "紧实的"
+      },
+      {
+        "original": "sculpted",
+        "translation": "线条优美的"
+      },
+      {
+        "original": "lightly-toned",
+        "translation": "略显紧实的"
+      },
+      {
+        "original": "tight",
+        "translation": "紧致的"
+      },
+      {
+        "original": "flat",
+        "translation": "平坦的"
+      },
+      {
+        "original": "slim",
+        "translation": "纤细的"
+      },
+      {
+        "original": "soft",
+        "translation": "柔软的"
+      },
+      {
+        "original": "cushy",
+        "translation": "柔软饱满的"
+      },
+      {
+        "original": "paunched",
+        "translation": "略有肚腩的"
+      },
+      {
+        "original": "pudgy",
+        "translation": "圆鼓鼓的"
+      },
+      {
+        "original": "large",
+        "translation": "硕大的"
+      },
+      {
+        "original": "hefty",
+        "translation": "厚重的"
+      },
+      {
+        "original": "considerable",
+        "translation": "相当大的"
+      },
+      {
+        "original": "generous",
+        "translation": "宽大的"
+      },
+      {
+        "original": "pregnant-looking",
+        "translation": "看似怀孕的"
+      },
+      {
+        "original": "full",
+        "translation": "饱满的"
+      },
+      {
+        "original": "round",
+        "translation": "圆润的"
+      },
+      {
+        "original": "bulky",
+        "translation": "臃肿的"
+      },
+      {
+        "original": "spacious",
+        "translation": "宽大的"
+      },
+      {
+        "original": "extensive",
+        "translation": "庞大的"
+      },
+      {
+        "original": "expansive",
+        "translation": "膨大的"
+      },
+      {
+        "original": "inflated",
+        "translation": "鼓胀的"
+      },
+      {
+        "original": "excessive",
+        "translation": "过度膨胀的"
+      },
+      {
+        "original": "whopping",
+        "translation": "硕大惊人的"
+      },
+      {
+        "original": "distended",
+        "translation": "胀大的"
+      },
+      {
+        "original": "immense",
+        "translation": "巨大的"
+      },
+      {
+        "original": "bloated",
+        "translation": "鼓胀的"
+      },
+      {
+        "original": "over-inflated",
+        "translation": "过度膨胀的"
+      },
+      {
+        "original": "jumbo-sized",
+        "translation": "超大号的"
+      },
+      {
+        "original": "very distended",
+        "translation": "极度胀大的"
+      },
+      {
+        "original": "monumental",
+        "translation": "庞然巨物般的"
+      },
+      {
+        "original": "massive",
+        "translation": "硕大的"
+      },
+      {
+        "original": "ginormous",
+        "translation": "无比巨大的"
+      },
+      {
+        "original": "blimp-like",
+        "translation": "飞艇般鼓胀的"
+      },
+      {
+        "original": "stuffed",
+        "translation": "塞得满满的"
+      },
+      {
+        "original": "swollen",
+        "translation": "肿胀的"
+      },
+      {
+        "original": "expectant",
+        "translation": "孕态明显的"
+      },
+      {
+        "original": "pregnant",
+        "translation": "怀孕的"
+      },
+      {
+        "original": "fruitful",
+        "translation": "孕育丰饶的"
+      },
+      {
+        "original": "fecund",
+        "translation": "多产的"
+      },
+      {
+        "original": "gravid",
+        "translation": "身怀有孕的"
+      },
+      {
+        "original": "six pack",
+        "translation": "六块腹肌"
+      },
+      {
+        "original": "midriff",
+        "translation": "腰腹"
+      },
+      {
+        "original": "middle",
+        "translation": "腰腹"
+      },
+      {
+        "original": "belly",
+        "translation": "腹部"
+      }
+    ],
+    "chestDesc": [
+      {
+        "original": "big",
+        "translation": "硕大的"
+      },
+      {
+        "original": "large",
+        "translation": "硕大的"
+      },
+      {
+        "original": "pillowy",
+        "translation": "枕垫般柔软的"
+      },
+      {
+        "original": "jiggly",
+        "translation": "颤巍巍的"
+      },
+      {
+        "original": "volleyball-sized",
+        "translation": "排球大小的"
+      },
+      {
+        "original": "soccerball-sized",
+        "translation": "足球大小的"
+      },
+      {
+        "original": "generous",
+        "translation": "丰满的"
+      },
+      {
+        "original": "jiggling",
+        "translation": "摇颤的"
+      },
+      {
+        "original": "basketball-sized",
+        "translation": "篮球大小的"
+      },
+      {
+        "original": "whorish",
+        "translation": "淫荡的"
+      },
+      {
+        "original": "cushiony",
+        "translation": "柔软丰厚的"
+      },
+      {
+        "original": "wobbling",
+        "translation": "晃动的"
+      },
+      {
+        "original": "massive motherly",
+        "translation": "硕大而母性十足的"
+      },
+      {
+        "original": "luscious",
+        "translation": "丰润的"
+      },
+      {
+        "original": "smothering",
+        "translation": "足以将人埋没的"
+      },
+      {
+        "original": "prodigious",
+        "translation": "惊人硕大的"
+      },
+      {
+        "original": "mountainous",
+        "translation": "山岳般的"
+      },
+      {
+        "original": "monumental",
+        "translation": "庞大的"
+      },
+      {
+        "original": "back-breaking",
+        "translation": "沉重得压垮脊背的"
+      },
+      {
+        "original": "exercise-ball-sized",
+        "translation": "健身球大小的"
+      },
+      {
+        "original": "immense",
+        "translation": "巨大的"
+      },
+      {
+        "original": "palmable",
+        "translation": "盈手可握的"
+      },
+      {
+        "original": "perky",
+        "translation": "挺翘的"
+      },
+      {
+        "original": "baseball-sized",
+        "translation": "棒球大小的"
+      },
+      {
+        "original": "nice",
+        "translation": "姣好的"
+      },
+      {
+        "original": "hand-filling",
+        "translation": "盈手饱满的"
+      },
+      {
+        "original": "well-rounded",
+        "translation": "圆润匀称的"
+      },
+      {
+        "original": "supple",
+        "translation": "柔软的"
+      },
+      {
+        "original": "breast",
+        "translation": "乳房"
+      },
+      {
+        "original": "breasts",
+        "translation": "乳房"
+      },
+      {
+        "original": "mammary",
+        "translation": "乳房"
+      },
+      {
+        "original": "mammaries",
+        "translation": "乳房"
+      },
+      {
+        "original": "boob",
+        "translation": "乳房"
+      },
+      {
+        "original": "boobs",
+        "translation": "乳房"
+      },
+      {
+        "original": "tit",
+        "translation": "乳房"
+      },
+      {
+        "original": "tits",
+        "translation": "乳房"
+      },
+      {
+        "original": "melon",
+        "translation": "乳房"
+      },
+      {
+        "original": "melons",
+        "translation": "乳房"
+      },
+      {
+        "original": "mound",
+        "translation": "乳房"
+      },
+      {
+        "original": "mounds",
+        "translation": "乳房"
+      },
+      {
+        "original": "jug",
+        "translation": "乳房"
+      },
+      {
+        "original": "jugs",
+        "translation": "乳房"
+      },
+      {
+        "original": "chest",
+        "translation": "胸膛"
+      },
+      {
+        "original": "pec",
+        "translation": "胸肌"
+      },
+      {
+        "original": "pecs",
+        "translation": "胸肌"
+      }
+    ],
+    "nippleDescript": [
+      {
+        "original": "imperceptibly flat",
+        "translation": "几乎平坦得难以察觉的"
+      },
+      {
+        "original": "nominal, though indistinct",
+        "translation": "虽存在却不明显的"
+      },
+      {
+        "original": "tiny",
+        "translation": "微小的"
+      },
+      {
+        "original": "itty-bitty",
+        "translation": "极小的"
+      },
+      {
+        "original": "teeny-tiny",
+        "translation": "小巧玲珑的"
+      },
+      {
+        "original": "dainty",
+        "translation": "精巧的"
+      },
+      {
+        "original": "prominent",
+        "translation": "突出的"
+      },
+      {
+        "original": "pencil eraser-sized",
+        "translation": "铅笔橡皮大小的"
+      },
+      {
+        "original": "eye-catching",
+        "translation": "引人注目的"
+      },
+      {
+        "original": "pronounced",
+        "translation": "明显突出的"
+      },
+      {
+        "original": "striking",
+        "translation": "醒目的"
+      },
+      {
+        "original": "forwards-jutting",
+        "translation": "向前突出的"
+      },
+      {
+        "original": "over-sized",
+        "translation": "过大的"
+      },
+      {
+        "original": "fleshy",
+        "translation": "肉感的"
+      },
+      {
+        "original": "large protruding",
+        "translation": "硕大突出的"
+      },
+      {
+        "original": "elongated",
+        "translation": "修长的"
+      },
+      {
+        "original": "massive",
+        "translation": "硕大的"
+      },
+      {
+        "original": "awkward",
+        "translation": "笨重的"
+      },
+      {
+        "original": "lavish",
+        "translation": "丰硕的"
+      },
+      {
+        "original": "hefty",
+        "translation": "粗大的"
+      },
+      {
+        "original": "bulky",
+        "translation": "粗大的"
+      },
+      {
+        "original": "ponderous",
+        "translation": "沉甸甸的"
+      },
+      {
+        "original": "thumb-sized",
+        "translation": "拇指大小的"
+      },
+      {
+        "original": "cock-sized",
+        "translation": "阴茎大小的"
+      },
+      {
+        "original": "cow-like",
+        "translation": "母牛般的"
+      },
+      {
+        "original": "nipple",
+        "translation": "乳头"
+      },
+      {
+        "original": "nipples",
+        "translation": "乳头"
+      },
+      {
+        "original": "bud",
+        "translation": "乳芽"
+      },
+      {
+        "original": "buds",
+        "translation": "乳芽"
+      },
+      {
+        "original": "teat",
+        "translation": "乳头"
+      },
+      {
+        "original": "teats",
+        "translation": "乳头"
+      }
+    ],
+    "areolaeDescript": [
+      {
+        "original": "non-existent",
+        "translation": "几乎不存在的"
+      },
+      {
+        "original": "fairly tiny",
+        "translation": "相当小巧的"
+      },
+      {
+        "original": "average-sized",
+        "translation": "普通大小的"
+      },
+      {
+        "original": "coin-sized",
+        "translation": "硬币大小的"
+      },
+      {
+        "original": "rather huge",
+        "translation": "相当巨大的"
+      },
+      {
+        "original": "saucer-sized",
+        "translation": "茶碟大小的"
+      },
+      {
+        "original": "appetizer plate-sized",
+        "translation": "餐前盘大小的"
+      },
+      {
+        "original": "dinner plate-sized",
+        "translation": "餐盘大小的"
+      },
+      {
+        "original": "quite massive",
+        "translation": "十分巨大的"
+      },
+      {
+        "original": "puffy",
+        "translation": "微微隆起的"
+      },
+      {
+        "original": "heart-shaped",
+        "translation": "心形的"
+      },
+      {
+        "original": "star-shaped",
+        "translation": "星形的"
+      },
+      {
+        "original": "flower-shaped",
+        "translation": "花形的"
+      },
+      {
+        "original": "areola",
+        "translation": "乳晕"
+      },
+      {
+        "original": "areolae",
+        "translation": "乳晕"
+      }
+    ],
+    "ballsDescript": [
+      {
+        "original": "a single",
+        "translation": "一颗"
+      },
+      {
+        "original": "a solitary",
+        "translation": "一颗"
+      },
+      {
+        "original": "a lone",
+        "translation": "一颗"
+      },
+      {
+        "original": "an individual",
+        "translation": "一颗"
+      },
+      {
+        "original": "single",
+        "translation": "一颗"
+      },
+      {
+        "original": "solitary",
+        "translation": "一颗"
+      },
+      {
+        "original": "lone",
+        "translation": "一颗"
+      },
+      {
+        "original": "a pair of",
+        "translation": "两颗"
+      },
+      {
+        "original": "pair of",
+        "translation": "两颗"
+      },
+      {
+        "original": "two",
+        "translation": "两颗"
+      },
+      {
+        "original": "a trio of",
+        "translation": "三颗"
+      },
+      {
+        "original": "trio of",
+        "translation": "三颗"
+      },
+      {
+        "original": "three",
+        "translation": "三颗"
+      },
+      {
+        "original": "a quartet of",
+        "translation": "四颗"
+      },
+      {
+        "original": "quartet of",
+        "translation": "四颗"
+      },
+      {
+        "original": "four",
+        "translation": "四颗"
+      },
+      {
+        "original": "five",
+        "translation": "五颗"
+      },
+      {
+        "original": "six",
+        "translation": "六颗"
+      },
+      {
+        "original": "seven",
+        "translation": "七颗"
+      },
+      {
+        "original": "eight",
+        "translation": "八颗"
+      },
+      {
+        "original": "nine",
+        "translation": "九颗"
+      },
+      {
+        "original": "ten",
+        "translation": "十颗"
+      },
+      {
+        "original": "large",
+        "translation": "硕大的"
+      },
+      {
+        "original": "baseball-sized",
+        "translation": "棒球大小的"
+      },
+      {
+        "original": "apple-sized",
+        "translation": "苹果大小的"
+      },
+      {
+        "original": "orange-sized",
+        "translation": "橙子大小的"
+      },
+      {
+        "original": "grapefruit-sized",
+        "translation": "葡萄柚大小的"
+      },
+      {
+        "original": "cantaloupe-sized",
+        "translation": "哈密瓜大小的"
+      },
+      {
+        "original": "soccerball-sized",
+        "translation": "足球大小的"
+      },
+      {
+        "original": "basketball-sized",
+        "translation": "篮球大小的"
+      },
+      {
+        "original": "watermelon-sized",
+        "translation": "西瓜大小的"
+      },
+      {
+        "original": "beachball-sized",
+        "translation": "沙滩球大小的"
+      },
+      {
+        "original": "barrel-sized",
+        "translation": "木桶大小的"
+      },
+      {
+        "original": "person-sized",
+        "translation": "人身大小的"
+      },
+      {
+        "original": "ball",
+        "translation": "睾丸"
+      },
+      {
+        "original": "balls",
+        "translation": "睾丸"
+      },
+      {
+        "original": "testicle",
+        "translation": "睾丸"
+      },
+      {
+        "original": "testicles",
+        "translation": "睾丸"
+      },
+      {
+        "original": "teste",
+        "translation": "睾丸"
+      },
+      {
+        "original": "testes",
+        "translation": "睾丸"
+      },
+      {
+        "original": "gonad",
+        "translation": "睾丸"
+      },
+      {
+        "original": "gonads",
+        "translation": "睾丸"
+      },
+      {
+        "original": "nut",
+        "translation": "睾丸"
+      },
+      {
+        "original": "nuts",
+        "translation": "睾丸"
+      }
+    ],
+    "vaginaDescript": [
+      {
+        "original": "drenched",
+        "translation": "湿透的"
+      },
+      {
+        "original": "soaked",
+        "translation": "湿透的"
+      },
+      {
+        "original": "wet",
+        "translation": "湿润的"
+      },
+      {
+        "original": "slick",
+        "translation": "滑腻的"
+      },
+      {
+        "original": "slippery",
+        "translation": "滑腻的"
+      },
+      {
+        "original": "tight",
+        "translation": "紧致的"
+      },
+      {
+        "original": "narrow",
+        "translation": "窄小的"
+      },
+      {
+        "original": "sleek",
+        "translation": "光滑的"
+      },
+      {
+        "original": "smooth",
+        "translation": "柔滑的"
+      },
+      {
+        "original": "squishy",
+        "translation": "柔软的"
+      },
+      {
+        "original": "plump",
+        "translation": "丰满的"
+      },
+      {
+        "original": "puffy",
+        "translation": "饱满的"
+      },
+      {
+        "original": "cushy",
+        "translation": "柔软丰厚的"
+      },
+      {
+        "original": "swollen",
+        "translation": "肿胀的"
+      },
+      {
+        "original": "reptile-cunt",
+        "translation": "爬虫类阴穴"
+      },
+      {
+        "original": "reptile-pussy",
+        "translation": "爬虫类阴穴"
+      },
+      {
+        "original": "dragon-cunt",
+        "translation": "龙形阴穴"
+      },
+      {
+        "original": "wyrm-cunt",
+        "translation": "龙穴"
+      },
+      {
+        "original": "draconic",
+        "translation": "龙形"
+      },
+      {
+        "original": "reptilian",
+        "translation": "爬虫类"
+      },
+      {
+        "original": "vagina",
+        "translation": "阴道"
+      },
+      {
+        "original": "pussy",
+        "translation": "阴穴"
+      },
+      {
+        "original": "cunt",
+        "translation": "阴穴"
+      },
+      {
+        "original": "slit",
+        "translation": "肉缝"
+      },
+      {
+        "original": "twat",
+        "translation": "阴穴"
+      },
+      {
+        "original": "gash",
+        "translation": "阴穴"
+      },
+      {
+        "original": "cunny",
+        "translation": "阴穴"
+      },
+      {
+        "original": "honeypot",
+        "translation": "蜜穴"
+      },
+      {
+        "original": "snatch",
+        "translation": "阴穴"
+      },
+      {
+        "original": "sopping",
+        "translation": "湿透的"
+      }
+    ],
+    "assholeDescript": [
+      {
+        "original": "virgin",
+        "translation": "未经开发的"
+      },
+      {
+        "original": "unspoiled",
+        "translation": "未经开发的"
+      },
+      {
+        "original": "unclaimed",
+        "translation": "未被占有的"
+      },
+      {
+        "original": "tight",
+        "translation": "紧致的"
+      },
+      {
+        "original": "narrow",
+        "translation": "狭窄的"
+      },
+      {
+        "original": "pliant",
+        "translation": "柔韧的"
+      },
+      {
+        "original": "supple",
+        "translation": "柔软的"
+      },
+      {
+        "original": "loose",
+        "translation": "松弛的"
+      },
+      {
+        "original": "welcoming",
+        "translation": "易于进入的"
+      },
+      {
+        "original": "stretched",
+        "translation": "被撑开的"
+      },
+      {
+        "original": "broad",
+        "translation": "宽大的"
+      },
+      {
+        "original": "gaping",
+        "translation": "大张的"
+      },
+      {
+        "original": "wide-open",
+        "translation": "敞开的"
+      },
+      {
+        "original": "puffy",
+        "translation": "饱满的"
+      },
+      {
+        "original": "plump",
+        "translation": "丰满的"
+      },
+      {
+        "original": "moist",
+        "translation": "湿润的"
+      },
+      {
+        "original": "lubricated",
+        "translation": "润滑的"
+      },
+      {
+        "original": "slick",
+        "translation": "滑腻的"
+      },
+      {
+        "original": "ass",
+        "translation": "肛门"
+      },
+      {
+        "original": "anus",
+        "translation": "肛门"
+      },
+      {
+        "original": "pucker",
+        "translation": "肛门"
+      },
+      {
+        "original": "asshole",
+        "translation": "肛门"
+      },
+      {
+        "original": "bum",
+        "translation": "肛门"
+      },
+      {
+        "original": "butthole",
+        "translation": "肛门"
+      },
+      {
+        "original": "sphincter",
+        "translation": "肛门"
+      },
+      {
+        "original": "backdoor",
+        "translation": "后庭"
+      },
+      {
+        "original": "tailhole",
+        "translation": "尾根穴"
+      }
+    ],
+    "buttDescript": [
+      {
+        "original": "barcode-stamped",
+        "translation": "印有条形码的"
+      },
+      {
+        "original": "barcode-branded",
+        "translation": "烙有条形码的"
+      },
+      {
+        "original": "barcoded",
+        "translation": "带条形码的"
+      },
+      {
+        "original": "id-branded",
+        "translation": "烙有编号的"
+      },
+      {
+        "original": "barcode-tattooed",
+        "translation": "纹有条形码的"
+      },
+      {
+        "original": "id-stamped",
+        "translation": "印有编号的"
+      },
+      {
+        "original": "AccuPitch-claimed",
+        "translation": "标为Accu-Pitch所有的"
+      },
+      {
+        "original": "barcode-bearing",
+        "translation": "带有条形码的"
+      },
+      {
+        "original": "incredibly tight",
+        "translation": "极其紧实的"
+      },
+      {
+        "original": "tiny",
+        "translation": "小巧的"
+      },
+      {
+        "original": "very small",
+        "translation": "非常小巧的"
+      },
+      {
+        "original": "dainty",
+        "translation": "小巧玲珑的"
+      },
+      {
+        "original": "perky",
+        "translation": "挺翘的"
+      },
+      {
+        "original": "muscular",
+        "translation": "肌肉发达的"
+      },
+      {
+        "original": "tight",
+        "translation": "紧实的"
+      },
+      {
+        "original": "toned",
+        "translation": "紧实有型的"
+      },
+      {
+        "original": "firm",
+        "translation": "紧致的"
+      },
+      {
+        "original": "compact",
+        "translation": "紧凑的"
+      },
+      {
+        "original": "petite",
+        "translation": "小巧的"
+      },
+      {
+        "original": "small",
+        "translation": "小巧的"
+      },
+      {
+        "original": "heart-shaped",
+        "translation": "心形的"
+      },
+      {
+        "original": "soft",
+        "translation": "柔软的"
+      },
+      {
+        "original": "cushy",
+        "translation": "软乎乎的"
+      },
+      {
+        "original": "snug",
+        "translation": "紧致的"
+      },
+      {
+        "original": "nicely muscled",
+        "translation": "肌肉匀称的"
+      },
+      {
+        "original": "nice",
+        "translation": "姣好的"
+      },
+      {
+        "original": "muscly",
+        "translation": "肌肉结实的"
+      },
+      {
+        "original": "fair",
+        "translation": "匀称的"
+      },
+      {
+        "original": "cushiony",
+        "translation": "柔软丰厚的"
+      },
+      {
+        "original": "nicely-rounded",
+        "translation": "圆润的"
+      },
+      {
+        "original": "squeezable",
+        "translation": "可揉捏的"
+      },
+      {
+        "original": "hand-filling",
+        "translation": "盈手的"
+      },
+      {
+        "original": "full",
+        "translation": "丰满的"
+      },
+      {
+        "original": "shapely",
+        "translation": "匀称的"
+      },
+      {
+        "original": "chiseled",
+        "translation": "线条分明的"
+      },
+      {
+        "original": "supple",
+        "translation": "柔软有弹性的"
+      },
+      {
+        "original": "somewhat jiggly",
+        "translation": "略微晃动的"
+      },
+      {
+        "original": "jiggly",
+        "translation": "颤巍巍的"
+      },
+      {
+        "original": "plush",
+        "translation": "软绵的"
+      },
+      {
+        "original": "rounded",
+        "translation": "圆润的"
+      },
+      {
+        "original": "spongy",
+        "translation": "软弹的"
+      },
+      {
+        "original": "large",
+        "translation": "硕大的"
+      },
+      {
+        "original": "substantial",
+        "translation": "丰满厚实的"
+      },
+      {
+        "original": "brawny",
+        "translation": "强健的"
+      },
+      {
+        "original": "powerful",
+        "translation": "强健有力的"
+      },
+      {
+        "original": "callipygian",
+        "translation": "臀形优美的"
+      },
+      {
+        "original": "bouncy",
+        "translation": "弹性十足的"
+      },
+      {
+        "original": "eye-catching",
+        "translation": "惹眼的"
+      },
+      {
+        "original": "slappable",
+        "translation": "适合拍打的"
+      },
+      {
+        "original": "pinchable",
+        "translation": "可掐捏的"
+      },
+      {
+        "original": "pleasantly plump",
+        "translation": "圆润丰满的"
+      },
+      {
+        "original": "thick",
+        "translation": "厚实的"
+      },
+      {
+        "original": "burly",
+        "translation": "壮实的"
+      },
+      {
+        "original": "heavy",
+        "translation": "沉甸甸的"
+      },
+      {
+        "original": "spacious",
+        "translation": "宽大的"
+      },
+      {
+        "original": "cloth-straining",
+        "translation": "撑紧衣物的"
+      },
+      {
+        "original": "strong",
+        "translation": "结实的"
+      },
+      {
+        "original": "super-soft",
+        "translation": "极其柔软的"
+      },
+      {
+        "original": "over-sized",
+        "translation": "过大的"
+      },
+      {
+        "original": "expansive",
+        "translation": "宽阔的"
+      },
+      {
+        "original": "voluminous",
+        "translation": "丰满硕大的"
+      },
+      {
+        "original": "generous",
+        "translation": "丰满的"
+      },
+      {
+        "original": "well-built",
+        "translation": "结实有型的"
+      },
+      {
+        "original": "wide",
+        "translation": "宽大的"
+      },
+      {
+        "original": "pillow-like",
+        "translation": "枕头般柔软的"
+      },
+      {
+        "original": "thickly-padded",
+        "translation": "肉垫丰厚的"
+      },
+      {
+        "original": "padded",
+        "translation": "肉垫丰厚的"
+      },
+      {
+        "original": "huge",
+        "translation": "巨大的"
+      },
+      {
+        "original": "vast",
+        "translation": "庞大的"
+      },
+      {
+        "original": "immense",
+        "translation": "巨大的"
+      },
+      {
+        "original": "muscle-bound",
+        "translation": "肌肉虬结的"
+      },
+      {
+        "original": "giant",
+        "translation": "巨大的"
+      },
+      {
+        "original": "ginormous",
+        "translation": "极其巨大的"
+      },
+      {
+        "original": "colossal",
+        "translation": "庞大的"
+      },
+      {
+        "original": "tremendous",
+        "translation": "巨大的"
+      },
+      {
+        "original": "gigantic",
+        "translation": "巨大的"
+      },
+      {
+        "original": "statuesque",
+        "translation": "雕塑般优美的"
+      },
+      {
+        "original": "sculpted",
+        "translation": "线条如雕塑般的"
+      },
+      {
+        "original": "manly",
+        "translation": "男性化的"
+      },
+      {
+        "original": "gravity defying",
+        "translation": "反重力般挺翘的"
+      },
+      {
+        "original": "ridiculously perky",
+        "translation": "夸张挺翘的"
+      },
+      {
+        "original": "fake",
+        "translation": "仿造的"
+      },
+      {
+        "original": "plastic",
+        "translation": "塑胶般的"
+      },
+      {
+        "original": "artificially-enhanced",
+        "translation": "人工强化的"
+      },
+      {
+        "original": "augmented",
+        "translation": "增强过的"
+      },
+      {
+        "original": "silicone-filled",
+        "translation": "填充硅胶的"
+      },
+      {
+        "original": "perfectly rounded",
+        "translation": "圆润完美的"
+      },
+      {
+        "original": "globular",
+        "translation": "浑圆的"
+      },
+      {
+        "original": "tattooed",
+        "translation": "带纹身的"
+      },
+      {
+        "original": "ass cheeks",
+        "translation": "臀瓣"
+      },
+      {
+        "original": "cheeks",
+        "translation": "臀瓣"
+      },
+      {
+        "original": "bubble butt",
+        "translation": "翘臀"
+      },
+      {
+        "original": "bubbles",
+        "translation": "翘臀"
+      },
+      {
+        "original": "butt",
+        "translation": "臀部"
+      },
+      {
+        "original": "ass",
+        "translation": "臀部"
+      },
+      {
+        "original": "backside",
+        "translation": "臀部"
+      },
+      {
+        "original": "booty",
+        "translation": "翘臀"
+      },
+      {
+        "original": "derriere",
+        "translation": "臀部"
+      },
+      {
+        "original": "rump",
+        "translation": "臀部"
+      },
+      {
+        "original": "bottom",
+        "translation": "臀部"
+      },
+      {
+        "original": "tush",
+        "translation": "臀部"
+      },
+      {
+        "original": "rear end",
+        "translation": "臀部"
+      },
+      {
+        "original": "cheek",
+        "translation": "臀瓣"
+      }
+    ],
+    "cockDescript": [
+      {
+        "original": "a pair of",
+        "translation": "两根"
+      },
+      {
+        "original": "pair of",
+        "translation": "两根"
+      },
+      {
+        "original": "two",
+        "translation": "两根"
+      },
+      {
+        "original": "a trio of",
+        "translation": "三根"
+      },
+      {
+        "original": "trio of",
+        "translation": "三根"
+      },
+      {
+        "original": "three",
+        "translation": "三根"
+      },
+      {
+        "original": "a bundle of",
+        "translation": "一束"
+      },
+      {
+        "original": "bundle of",
+        "translation": "一束"
+      },
+      {
+        "original": "an obscene group of",
+        "translation": "一大丛"
+      },
+      {
+        "original": "obscene group of",
+        "translation": "一大丛"
+      },
+      {
+        "original": "a cluster of",
+        "translation": "一簇"
+      },
+      {
+        "original": "cluster of",
+        "translation": "一簇"
+      },
+      {
+        "original": "bulbous",
+        "translation": "球根状的"
+      },
+      {
+        "original": "tapered",
+        "translation": "锥形的"
+      },
+      {
+        "original": "knotted",
+        "translation": "带肉结的"
+      },
+      {
+        "original": "knotty",
+        "translation": "带肉结的"
+      },
+      {
+        "original": "ribbed",
+        "translation": "带棱纹的"
+      },
+      {
+        "original": "segmented",
+        "translation": "分节的"
+      },
+      {
+        "original": "veiny",
+        "translation": "青筋毕露的"
+      },
+      {
+        "original": "thick",
+        "translation": "粗壮的"
+      },
+      {
+        "original": "slender",
+        "translation": "纤细的"
+      },
+      {
+        "original": "long",
+        "translation": "修长的"
+      },
+      {
+        "original": "large",
+        "translation": "硕大的"
+      },
+      {
+        "original": "massive",
+        "translation": "巨大的"
+      },
+      {
+        "original": "mixed",
+        "translation": "混合形态的"
+      },
+      {
+        "original": "mismatched",
+        "translation": "形态不一的"
+      },
+      {
+        "original": "mutated",
+        "translation": "变异的"
+      },
+      {
+        "original": "cock",
+        "translation": "阴茎"
+      },
+      {
+        "original": "cocks",
+        "translation": "阴茎"
+      },
+      {
+        "original": "dick",
+        "translation": "阴茎"
+      },
+      {
+        "original": "dicks",
+        "translation": "阴茎"
+      },
+      {
+        "original": "phallus",
+        "translation": "阴茎"
+      },
+      {
+        "original": "phalluses",
+        "translation": "阴茎"
+      },
+      {
+        "original": "prick",
+        "translation": "阴茎"
+      },
+      {
+        "original": "pricks",
+        "translation": "阴茎"
+      },
+      {
+        "original": "tool",
+        "translation": "肉棒"
+      },
+      {
+        "original": "tools",
+        "translation": "肉棒"
+      },
+      {
+        "original": "member",
+        "translation": "阳具"
+      },
+      {
+        "original": "members",
+        "translation": "阳具"
+      },
+      {
+        "original": "shaft",
+        "translation": "阴茎"
+      },
+      {
+        "original": "shafts",
+        "translation": "阴茎"
+      },
+      {
+        "original": "dong",
+        "translation": "阴茎"
+      },
+      {
+        "original": "dongs",
+        "translation": "阴茎"
+      },
+      {
+        "original": "penis",
+        "translation": "阴茎"
+      },
+      {
+        "original": "penises",
+        "translation": "阴茎"
+      },
+      {
+        "original": "wang",
+        "translation": "阴茎"
+      },
+      {
+        "original": "wangs",
+        "translation": "阴茎"
+      }
+    ],
+    "clitDescript": [
+      {
+        "original": "pleasure-buzzer",
+        "translation": "敏感阴蒂"
+      },
+      {
+        "original": "clitosaurus",
+        "translation": "巨型阴蒂"
+      },
+      {
+        "original": "girl-pole",
+        "translation": "阴蒂棒"
+      },
+      {
+        "original": "clitty",
+        "translation": "阴蒂"
+      },
+      {
+        "original": "button",
+        "translation": "阴蒂"
+      },
+      {
+        "original": "clit",
+        "translation": "阴蒂"
+      },
+      {
+        "original": "tiny",
+        "translation": "极小的"
+      },
+      {
+        "original": "little",
+        "translation": "小巧的"
+      },
+      {
+        "original": "petite",
+        "translation": "娇小的"
+      },
+      {
+        "original": "diminutive",
+        "translation": "细小的"
+      },
+      {
+        "original": "miniature",
+        "translation": "迷你的"
+      },
+      {
+        "original": "large",
+        "translation": "硕大的"
+      },
+      {
+        "original": "substantial",
+        "translation": "粗大的"
+      },
+      {
+        "original": "considerable",
+        "translation": "可观的"
+      },
+      {
+        "original": "dick-sized",
+        "translation": "阴茎大小的"
+      },
+      {
+        "original": "phallus-like",
+        "translation": "阳具般的"
+      },
+      {
+        "original": "cock-like",
+        "translation": "肉棒般的"
+      },
+      {
+        "original": "banana-sized",
+        "translation": "香蕉大小的"
+      },
+      {
+        "original": "hulking",
+        "translation": "巨硕的"
+      },
+      {
+        "original": "bulky",
+        "translation": "粗壮的"
+      },
+      {
+        "original": "monster",
+        "translation": "怪物般的"
+      },
+      {
+        "original": "tremendous",
+        "translation": "巨大的"
+      },
+      {
+        "original": "colossal",
+        "translation": "庞大的"
+      },
+      {
+        "original": "enormous",
+        "translation": "硕大无比的"
+      },
+      {
+        "original": "oversized",
+        "translation": "超大号的"
+      },
+      {
+        "original": "foxy",
+        "translation": "狐狸般的"
+      },
+      {
+        "original": "throbbing",
+        "translation": "搏动的"
+      },
+      {
+        "original": "pulsating",
+        "translation": "跳动的"
+      },
+      {
+        "original": "hard",
+        "translation": "硬挺的"
+      },
+      {
+        "original": "insatiable",
+        "translation": "贪得无厌的"
+      },
+      {
+        "original": "greedy",
+        "translation": "贪婪的"
+      },
+      {
+        "original": "demanding",
+        "translation": "需索无度的"
+      },
+      {
+        "original": "rapacious",
+        "translation": "饥渴难填的"
+      },
+      {
+        "original": "pierced",
+        "translation": "穿孔的"
+      },
+      {
+        "original": "pleasure-buzzers",
+        "translation": "敏感阴蒂"
+      },
+      {
+        "original": "clitosauruses",
+        "translation": "巨型阴蒂"
+      },
+      {
+        "original": "girl-poles",
+        "translation": "阴蒂棒"
+      },
+      {
+        "original": "clitties",
+        "translation": "阴蒂"
+      },
+      {
+        "original": "buttons",
+        "translation": "阴蒂"
+      },
+      {
+        "original": "clits",
+        "translation": "阴蒂"
+      }
+    ],
+    "hairDescript": [
+      {
+        "original": "feather-hair",
+        "translation": "羽发"
+      },
+      {
+        "original": "plumage",
+        "translation": "羽毛"
+      },
+      {
+        "original": "hair",
+        "translation": "头发"
+      }
+    ],
+    "wingDescript": [
+      {
+        "original": "non-existent",
+        "translation": "不存在的"
+      },
+      {
+        "original": "small",
+        "translation": "小巧的"
+      },
+      {
+        "original": "tiny",
+        "translation": "微小的"
+      },
+      {
+        "original": "cute",
+        "translation": "可爱的"
+      },
+      {
+        "original": "insect-like",
+        "translation": "昆虫般的"
+      },
+      {
+        "original": "insectile",
+        "translation": "昆虫型的"
+      },
+      {
+        "original": "shimmering",
+        "translation": "闪烁的"
+      },
+      {
+        "original": "large",
+        "translation": "硕大的"
+      },
+      {
+        "original": "dark blue",
+        "translation": "深蓝色"
+      },
+      {
+        "original": "bee",
+        "translation": "蜜蜂般的"
+      },
+      {
+        "original": "membrane-covered",
+        "translation": "覆膜的"
+      },
+      {
+        "original": "transparent",
+        "translation": "透明的"
+      },
+      {
+        "original": "bat-like",
+        "translation": "蝙蝠般的"
+      },
+      {
+        "original": "demon-like",
+        "translation": "恶魔般的"
+      },
+      {
+        "original": "demonic",
+        "translation": "恶魔般的"
+      },
+      {
+        "original": "wicked",
+        "translation": "邪异的"
+      },
+      {
+        "original": "incubus",
+        "translation": "雄魅魔般的"
+      },
+      {
+        "original": "succubus",
+        "translation": "魅魔般的"
+      },
+      {
+        "original": "shark-like",
+        "translation": "鲨鱼般的"
+      },
+      {
+        "original": "dorsal fin",
+        "translation": "背鳍"
+      },
+      {
+        "original": "bird-like",
+        "translation": "鸟类般的"
+      },
+      {
+        "original": "avian",
+        "translation": "鸟类的"
+      },
+      {
+        "original": "feathery",
+        "translation": "覆羽的"
+      },
+      {
+        "original": "dragon-like",
+        "translation": "龙形的"
+      },
+      {
+        "original": "scaled",
+        "translation": "覆鳞的"
+      },
+      {
+        "original": "draconic",
+        "translation": "龙形的"
+      },
+      {
+        "original": "magnificent",
+        "translation": "壮丽的"
+      },
+      {
+        "original": "mighty",
+        "translation": "强健的"
+      },
+      {
+        "original": "majestic",
+        "translation": "雄伟的"
+      },
+      {
+        "original": "gryvain",
+        "translation": "格里文式的"
+      },
+      {
+        "original": "giant",
+        "translation": "巨大的"
+      },
+      {
+        "original": "dragonfly",
+        "translation": "蜻蜓般的"
+      },
+      {
+        "original": "iridescent",
+        "translation": "虹彩的"
+      },
+      {
+        "original": "gossamer",
+        "translation": "薄如蝉翼的"
+      },
+      {
+        "original": "delicate",
+        "translation": "纤巧的"
+      },
+      {
+        "original": "beetle-like",
+        "translation": "甲虫般的"
+      },
+      {
+        "original": "elytra-shielded",
+        "translation": "受鞘翅保护的"
+      },
+      {
+        "original": "armored",
+        "translation": "甲胄化的"
+      },
+      {
+        "original": "chitin-shelled",
+        "translation": "甲壳包覆的"
+      },
+      {
+        "original": "mantis-like",
+        "translation": "螳螂般的"
+      },
+      {
+        "original": "colorful",
+        "translation": "色彩斑斓的"
+      },
+      {
+        "original": "scintillating",
+        "translation": "闪耀的"
+      },
+      {
+        "original": "slender",
+        "translation": "纤细的"
+      },
+      {
+        "original": "sylvan",
+        "translation": "林精般的"
+      },
+      {
+        "original": "blue gossamer",
+        "translation": "蓝色薄纱般的"
+      },
+      {
+        "original": "dark sylvan",
+        "translation": "暗黑林精般的"
+      },
+      {
+        "original": "black gossamer",
+        "translation": "黑色薄纱般的"
+      },
+      {
+        "original": "shadowy",
+        "translation": "如影的"
+      },
+      {
+        "original": "mothrine",
+        "translation": "莫瑟林式的"
+      },
+      {
+        "original": "patterned",
+        "translation": "带纹样的"
+      },
+      {
+        "original": "graceful",
+        "translation": "优雅的"
+      },
+      {
+        "original": "fuzzy",
+        "translation": "绒茸的"
+      },
+      {
+        "original": "furred",
+        "translation": "覆毛的"
+      },
+      {
+        "original": "fragile",
+        "translation": "脆弱的"
+      },
+      {
+        "original": "dove-like",
+        "translation": "鸽翼般的"
+      },
+      {
+        "original": "soft",
+        "translation": "柔软的"
+      },
+      {
+        "original": "wriggling",
+        "translation": "扭动的"
+      },
+      {
+        "original": "squirming",
+        "translation": "蠕动的"
+      },
+      {
+        "original": "undulating",
+        "translation": "起伏摆动的"
+      },
+      {
+        "original": "oily",
+        "translation": "油亮的"
+      },
+      {
+        "original": "prehensile",
+        "translation": "可抓握的"
+      },
+      {
+        "original": "lithe",
+        "translation": "柔韧的"
+      },
+      {
+        "original": "snaky",
+        "translation": "蛇形的"
+      },
+      {
+        "original": "smooth",
+        "translation": "光滑的"
+      },
+      {
+        "original": "slithery",
+        "translation": "蜿蜒扭动的"
+      },
+      {
+        "original": "plant-like",
+        "translation": "植物般的"
+      },
+      {
+        "original": "vine-like",
+        "translation": "藤蔓般的"
+      },
+      {
+        "original": "alien-like",
+        "translation": "异形般的"
+      },
+      {
+        "original": "tentacle",
+        "translation": "触手"
+      },
+      {
+        "original": "dorsal cock",
+        "translation": "背部阴茎"
+      },
+      {
+        "original": "back penis",
+        "translation": "背部阴茎"
+      },
+      {
+        "original": "cockvine",
+        "translation": "肉棒藤蔓"
+      },
+      {
+        "original": "pteroid",
+        "translation": "翼手类的"
+      },
+      {
+        "original": "bat",
+        "translation": "蝙蝠般的"
+      },
+      {
+        "original": "chiropteran",
+        "translation": "翼手目般的"
+      },
+      {
+        "original": "membranous",
+        "translation": "膜质的"
+      },
+      {
+        "original": "wing",
+        "translation": "翅膀"
+      },
+      {
+        "original": "wings",
+        "translation": "翅膀"
+      }
+    ],
+    "faceDescript": [
+      {
+        "original": "face",
+        "translation": "脸"
+      },
+      {
+        "original": "muzzle",
+        "translation": "吻部"
+      },
+      {
+        "original": "snout",
+        "translation": "口鼻部"
+      },
+      {
+        "original": "snoot",
+        "translation": "小鼻吻"
+      },
+      {
+        "original": "beak",
+        "translation": "喙"
+      },
+      {
+        "original": "canine",
+        "translation": "犬型的"
+      },
+      {
+        "original": "dog-like",
+        "translation": "犬形的"
+      },
+      {
+        "original": "feline",
+        "translation": "猫型的"
+      },
+      {
+        "original": "cat-like",
+        "translation": "猫形的"
+      },
+      {
+        "original": "leonine",
+        "translation": "狮型的"
+      },
+      {
+        "original": "lion-like",
+        "translation": "狮形的"
+      },
+      {
+        "original": "equine",
+        "translation": "马型的"
+      },
+      {
+        "original": "horse-like",
+        "translation": "马形的"
+      },
+      {
+        "original": "bovine",
+        "translation": "牛型的"
+      },
+      {
+        "original": "cow-like",
+        "translation": "牛形的"
+      },
+      {
+        "original": "lizan",
+        "translation": "蜥蜴型的"
+      },
+      {
+        "original": "reptilian",
+        "translation": "爬虫类的"
+      },
+      {
+        "original": "snake-like",
+        "translation": "蛇形的"
+      },
+      {
+        "original": "draconic",
+        "translation": "龙形的"
+      },
+      {
+        "original": "lapine",
+        "translation": "兔型的"
+      },
+      {
+        "original": "rabbit-like",
+        "translation": "兔形的"
+      },
+      {
+        "original": "naga",
+        "translation": "纳迦型的"
+      },
+      {
+        "original": "masked",
+        "translation": "覆面的"
+      },
+      {
+        "original": "kui-tan",
+        "translation": "奎坦型的"
+      },
+      {
+        "original": "tanuki-like",
+        "translation": "狸猫形的"
+      },
+      {
+        "original": "raccoon-like",
+        "translation": "浣熊形的"
+      },
+      {
+        "original": "vulpine",
+        "translation": "狐型的"
+      },
+      {
+        "original": "fox-like",
+        "translation": "狐形的"
+      },
+      {
+        "original": "lupine",
+        "translation": "狼型的"
+      },
+      {
+        "original": "wolf-like",
+        "translation": "狼形的"
+      },
+      {
+        "original": "mouse-like",
+        "translation": "鼠形的"
+      },
+      {
+        "original": "bear-like",
+        "translation": "熊形的"
+      },
+      {
+        "original": "mustelid-like",
+        "translation": "鼬科形的"
+      },
+      {
+        "original": "frog-like",
+        "translation": "蛙形的"
+      },
+      {
+        "original": "avian",
+        "translation": "鸟型的"
+      },
+      {
+        "original": "bird-like",
+        "translation": "鸟形的"
+      },
+      {
+        "original": "shark-like",
+        "translation": "鲨鱼形的"
+      },
+      {
+        "original": "piscine",
+        "translation": "鱼类的"
+      },
+      {
+        "original": "pig-nosed",
+        "translation": "猪鼻的"
+      },
+      {
+        "original": "simian",
+        "translation": "猿猴型的"
+      },
+      {
+        "original": "monkey-like",
+        "translation": "猴形的"
+      },
+      {
+        "original": "caprine",
+        "translation": "山羊型的"
+      },
+      {
+        "original": "goat-like",
+        "translation": "山羊形的"
+      },
+      {
+        "original": "insectoid",
+        "translation": "昆虫型的"
+      },
+      {
+        "original": "insect-like",
+        "translation": "昆虫形的"
+      },
+      {
+        "original": "chitinous",
+        "translation": "覆有甲壳的"
+      },
+      {
+        "original": "noseless",
+        "translation": "无鼻的"
+      },
+      {
+        "original": "inhuman",
+        "translation": "非人的"
+      },
+      {
+        "original": "reptile-like",
+        "translation": "爬虫形的"
+      },
+      {
+        "original": "angular",
+        "translation": "棱角分明的"
+      },
+      {
+        "original": "long",
+        "translation": "修长的"
+      },
+      {
+        "original": "short",
+        "translation": "短小的"
+      },
+      {
+        "original": "flat",
+        "translation": "扁平的"
+      },
+      {
+        "original": "freckled",
+        "translation": "带雀斑的"
+      },
+      {
+        "original": "bestial",
+        "translation": "兽形的"
+      },
+      {
+        "original": "snek",
+        "translation": "蛇蛇形的"
+      },
+      {
+        "original": "bunny",
+        "translation": "兔形的"
+      },
+      {
+        "original": "foxy",
+        "translation": "狐形的"
+      },
+      {
+        "original": "mousey",
+        "translation": "鼠形的"
+      },
+      {
+        "original": "mouse",
+        "translation": "鼠形的"
+      },
+      {
+        "original": "panda",
+        "translation": "熊猫形的"
+      },
+      {
+        "original": "badger",
+        "translation": "獾形的"
+      },
+      {
+        "original": "mustelid",
+        "translation": "鼬科形的"
+      },
+      {
+        "original": "kangaroo",
+        "translation": "袋鼠形的"
+      },
+      {
+        "original": "‘roo-like",
+        "translation": "袋鼠形的"
+      },
+      {
+        "original": "'roo-like",
+        "translation": "袋鼠形的"
+      },
+      {
+        "original": "mothrine",
+        "translation": "蛾族形的"
+      },
+      {
+        "original": "alien",
+        "translation": "异星的"
+      },
+      {
+        "original": "armored",
+        "translation": "覆甲的"
+      },
+      {
+        "original": "gilded",
+        "translation": "镀金的"
+      },
+      {
+        "original": "plated",
+        "translation": "覆板甲的"
+      },
+      {
+        "original": "tattooed",
+        "translation": "带纹身的"
+      }
+    ],
+    "handDescript": [
+      {
+        "original": "hand",
+        "translation": "手"
+      },
+      {
+        "original": "hands",
+        "translation": "双手"
+      },
+      {
+        "original": "paw",
+        "translation": "爪掌"
+      },
+      {
+        "original": "paws",
+        "translation": "双爪掌"
+      },
+      {
+        "original": "talon",
+        "translation": "利爪"
+      },
+      {
+        "original": "talons",
+        "translation": "双利爪"
+      },
+      {
+        "original": "clawed",
+        "translation": "带爪的"
+      },
+      {
+        "original": "padded",
+        "translation": "带肉垫的"
+      },
+      {
+        "original": "webbed",
+        "translation": "带蹼的"
+      },
+      {
+        "original": "sticky",
+        "translation": "黏性的"
+      },
+      {
+        "original": "bestial",
+        "translation": "兽形的"
+      },
+      {
+        "original": "animalistic",
+        "translation": "兽性的"
+      },
+      {
+        "original": "slimy",
+        "translation": "黏滑的"
+      },
+      {
+        "original": "slick",
+        "translation": "滑腻的"
+      },
+      {
+        "original": "gooey",
+        "translation": "胶质的"
+      },
+      {
+        "original": "chitinous",
+        "translation": "覆有甲壳的"
+      },
+      {
+        "original": "tentacled",
+        "translation": "带触手的"
+      },
+      {
+        "original": "tentacle-fingered",
+        "translation": "触手指状的"
+      },
+      {
+        "original": "big",
+        "translation": "宽大的"
+      },
+      {
+        "original": "rabbit-like",
+        "translation": "兔形的"
+      },
+      {
+        "original": "broad",
+        "translation": "宽阔的"
+      },
+      {
+        "original": "furry",
+        "translation": "覆毛的"
+      },
+      {
+        "original": "delicate",
+        "translation": "纤巧的"
+      },
+      {
+        "original": "bunny",
+        "translation": "兔形的"
+      },
+      {
+        "original": "tattooed",
+        "translation": "带纹身的"
+      }
+    ],
+    "fingerDescript": [
+      {
+        "original": "finger",
+        "translation": "手指"
+      },
+      {
+        "original": "fingers",
+        "translation": "手指"
+      },
+      {
+        "original": "clawed",
+        "translation": "带爪的"
+      },
+      {
+        "original": "padded",
+        "translation": "带肉垫的"
+      },
+      {
+        "original": "webbed",
+        "translation": "带蹼的"
+      },
+      {
+        "original": "sticky",
+        "translation": "黏性的"
+      },
+      {
+        "original": "hoof-tipped",
+        "translation": "蹄端的"
+      },
+      {
+        "original": "slimy",
+        "translation": "黏滑的"
+      },
+      {
+        "original": "slick",
+        "translation": "滑腻的"
+      },
+      {
+        "original": "gooey",
+        "translation": "胶质的"
+      },
+      {
+        "original": "chitinous",
+        "translation": "覆有甲壳的"
+      }
+    ],
+    "tailDescript": [
+      {
+        "original": "tail",
+        "translation": "尾部"
+      },
+      {
+        "original": "tails",
+        "translation": "尾部"
+      },
+      {
+        "original": "abdomen",
+        "translation": "腹节"
+      },
+      {
+        "original": "poof",
+        "translation": "绒球尾"
+      },
+      {
+        "original": "puffball",
+        "translation": "绒球尾"
+      },
+      {
+        "original": "puff",
+        "translation": "绒球尾"
+      },
+      {
+        "original": "dragon-like",
+        "translation": "龙形的"
+      },
+      {
+        "original": "draconic",
+        "translation": "龙形的"
+      },
+      {
+        "original": "gryvain",
+        "translation": "格里文式的"
+      },
+      {
+        "original": "genitail",
+        "translation": "生殖尾"
+      },
+      {
+        "original": "tail-cock",
+        "translation": "尾部肉棒"
+      },
+      {
+        "original": "tail-cunt",
+        "translation": "尾部阴穴"
+      },
+      {
+        "original": "ovipositor",
+        "translation": "产卵器"
+      },
+      {
+        "original": "one of your",
+        "translation": "你的一条"
+      },
+      {
+        "original": "each of your",
+        "translation": "你的每条"
+      },
+      {
+        "original": "your",
+        "translation": "你的"
+      },
+      {
+        "original": "twitching",
+        "translation": "抽动的"
+      },
+      {
+        "original": "rabbit-like",
+        "translation": "兔形的"
+      },
+      {
+        "original": "lapine",
+        "translation": "兔型的"
+      },
+      {
+        "original": "soft",
+        "translation": "柔软的"
+      },
+      {
+        "original": "bunny",
+        "translation": "兔形的"
+      },
+      {
+        "original": "fluffy",
+        "translation": "蓬松的"
+      },
+      {
+        "original": "equine",
+        "translation": "马型的"
+      },
+      {
+        "original": "horse-like",
+        "translation": "马形的"
+      },
+      {
+        "original": "canine",
+        "translation": "犬型的"
+      },
+      {
+        "original": "dog-like",
+        "translation": "犬形的"
+      },
+      {
+        "original": "ausar",
+        "translation": "奥萨尔式的"
+      },
+      {
+        "original": "huskar",
+        "translation": "哈斯卡式的"
+      },
+      {
+        "original": "curled",
+        "translation": "卷曲的"
+      },
+      {
+        "original": "bovine",
+        "translation": "牛型的"
+      },
+      {
+        "original": "cow-like",
+        "translation": "牛形的"
+      },
+      {
+        "original": "snake-like",
+        "translation": "蛇形的"
+      },
+      {
+        "original": "panda",
+        "translation": "熊猫型的"
+      },
+      {
+        "original": "bear-like",
+        "translation": "熊形的"
+      },
+      {
+        "original": "lesser panda",
+        "translation": "小熊猫型的"
+      },
+      {
+        "original": "lesser panda-like",
+        "translation": "小熊猫形的"
+      },
+      {
+        "original": "feline",
+        "translation": "猫型的"
+      },
+      {
+        "original": "cat-like",
+        "translation": "猫形的"
+      },
+      {
+        "original": "kaithrit",
+        "translation": "凯瑟瑞特式的"
+      },
+      {
+        "original": "leonine",
+        "translation": "狮型的"
+      },
+      {
+        "original": "lion-like",
+        "translation": "狮形的"
+      },
+      {
+        "original": "dangling",
+        "translation": "垂悬的"
+      },
+      {
+        "original": "insectile",
+        "translation": "昆虫型的"
+      },
+      {
+        "original": "insect-like",
+        "translation": "昆虫形的"
+      },
+      {
+        "original": "arachnid",
+        "translation": "蛛形的"
+      },
+      {
+        "original": "spherical",
+        "translation": "球状的"
+      },
+      {
+        "original": "zil",
+        "translation": "兹尔式的"
+      },
+      {
+        "original": "bee-like",
+        "translation": "蜂形的"
+      },
+      {
+        "original": "myr",
+        "translation": "米尔式的"
+      },
+      {
+        "original": "ant-like",
+        "translation": "蚁形的"
+      },
+      {
+        "original": "demonic",
+        "translation": "恶魔般的"
+      },
+      {
+        "original": "spade-tipped",
+        "translation": "铲形尖端的"
+      },
+      {
+        "original": "whip-like",
+        "translation": "鞭状的"
+      },
+      {
+        "original": "inhuman",
+        "translation": "非人的"
+      },
+      {
+        "original": "shark",
+        "translation": "鲨鱼型的"
+      },
+      {
+        "original": "finned",
+        "translation": "带鳍的"
+      },
+      {
+        "original": "fish-like",
+        "translation": "鱼形的"
+      },
+      {
+        "original": "fin-tipped",
+        "translation": "鳍端的"
+      },
+      {
+        "original": "reptilian",
+        "translation": "爬虫类的"
+      },
+      {
+        "original": "lizard-like",
+        "translation": "蜥蜴形的"
+      },
+      {
+        "original": "avian",
+        "translation": "鸟型的"
+      },
+      {
+        "original": "bird-like",
+        "translation": "鸟形的"
+      },
+      {
+        "original": "kangaroo",
+        "translation": "袋鼠型的"
+      },
+      {
+        "original": "‘roo-like",
+        "translation": "袋鼠形的"
+      },
+      {
+        "original": "'roo-like",
+        "translation": "袋鼠形的"
+      },
+      {
+        "original": "vulpine",
+        "translation": "狐型的"
+      },
+      {
+        "original": "fox-like",
+        "translation": "狐形的"
+      },
+      {
+        "original": "fox",
+        "translation": "狐形的"
+      },
+      {
+        "original": "lupine",
+        "translation": "狼型的"
+      },
+      {
+        "original": "wolf-like",
+        "translation": "狼形的"
+      },
+      {
+        "original": "wolf",
+        "translation": "狼形的"
+      },
+      {
+        "original": "bestial",
+        "translation": "兽形的"
+      },
+      {
+        "original": "behemoth-like",
+        "translation": "巨兽形的"
+      },
+      {
+        "original": "blunt-tipped",
+        "translation": "钝头的"
+      },
+      {
+        "original": "spiked",
+        "translation": "带尖刺的"
+      },
+      {
+        "original": "tanuki",
+        "translation": "狸猫型的"
+      },
+      {
+        "original": "raccoon-like",
+        "translation": "浣熊形的"
+      },
+      {
+        "original": "kui-tan",
+        "translation": "奎坦式的"
+      },
+      {
+        "original": "mouse",
+        "translation": "鼠形的"
+      },
+      {
+        "original": "mousey",
+        "translation": "鼠形的"
+      },
+      {
+        "original": "mouse-like",
+        "translation": "鼠形的"
+      },
+      {
+        "original": "cute",
+        "translation": "可爱的"
+      },
+      {
+        "original": "badger",
+        "translation": "獾形的"
+      },
+      {
+        "original": "mustelid",
+        "translation": "鼬科形的"
+      },
+      {
+        "original": "tufted",
+        "translation": "簇毛的"
+      },
+      {
+        "original": "raskvel",
+        "translation": "拉斯克维尔式的"
+      },
+      {
+        "original": "serpent",
+        "translation": "蛇形的"
+      },
+      {
+        "original": "sydian",
+        "translation": "西迪安式的"
+      },
+      {
+        "original": "wicked-shaped",
+        "translation": "邪异形状的"
+      },
+      {
+        "original": "vine-like",
+        "translation": "藤蔓状的"
+      },
+      {
+        "original": "ovir",
+        "translation": "欧维尔式的"
+      },
+      {
+        "original": "vanae",
+        "translation": "瓦奈式的"
+      },
+      {
+        "original": "tentacled-like",
+        "translation": "触手状的"
+      },
+      {
+        "original": "sucker-lined",
+        "translation": "排列着吸盘的"
+      },
+      {
+        "original": "deer",
+        "translation": "鹿形的"
+      },
+      {
+        "original": "frog",
+        "translation": "蛙形的"
+      },
+      {
+        "original": "tadpole-like",
+        "translation": "蝌蚪形的"
+      },
+      {
+        "original": "short",
+        "translation": "短小的"
+      },
+      {
+        "original": "nubby",
+        "translation": "带凸粒的"
+      },
+      {
+        "original": "nubbed",
+        "translation": "带突起的"
+      },
+      {
+        "original": "swine",
+        "translation": "猪型的"
+      },
+      {
+        "original": "pig-like",
+        "translation": "猪形的"
+      },
+      {
+        "original": "sheep",
+        "translation": "羊型的"
+      },
+      {
+        "original": "sheep-like",
+        "translation": "羊形的"
+      },
+      {
+        "original": "simii",
+        "translation": "西米式的"
+      },
+      {
+        "original": "simian",
+        "translation": "猿猴型的"
+      },
+      {
+        "original": "monkey",
+        "translation": "猴形的"
+      },
+      {
+        "original": "monkey-like",
+        "translation": "猴形的"
+      },
+      {
+        "original": "chunky",
+        "translation": "粗壮的"
+      },
+      {
+        "original": "stumpy",
+        "translation": "粗短的"
+      },
+      {
+        "original": "scale topped",
+        "translation": "顶端覆鳞的"
+      },
+      {
+        "original": "armored",
+        "translation": "覆甲的"
+      },
+      {
+        "original": "gilded",
+        "translation": "镀金的"
+      },
+      {
+        "original": "plated",
+        "translation": "覆板甲的"
+      },
+      {
+        "original": "coarse",
+        "translation": "粗糙的"
+      },
+      {
+        "original": "bushy",
+        "translation": "蓬乱的"
+      },
+      {
+        "original": "segmented",
+        "translation": "分节的"
+      },
+      {
+        "original": "chitinous",
+        "translation": "覆有甲壳的"
+      },
+      {
+        "original": "dragonfly",
+        "translation": "蜻蜓型的"
+      },
+      {
+        "original": "triangular",
+        "translation": "三角形的"
+      },
+      {
+        "original": "membranous",
+        "translation": "膜翼状的"
+      },
+      {
+        "original": "velvety",
+        "translation": "天鹅绒般的"
+      },
+      {
+        "original": "leathery",
+        "translation": "皮革般的"
+      },
+      {
+        "original": "yinglet",
+        "translation": "英格莱特式的"
+      },
+      {
+        "original": "ying-like",
+        "translation": "英格莱特形的"
+      },
+      {
+        "original": "scav-type",
+        "translation": "拾荒者形的"
+      },
+      {
+        "original": "writhing",
+        "translation": "扭动的"
+      },
+      {
+        "original": "tentacle-like",
+        "translation": "触手状的"
+      },
+      {
+        "original": "penis-tipped",
+        "translation": "阴茎尖端的"
+      },
+      {
+        "original": "pussy-tipped",
+        "translation": "阴穴尖端的"
+      },
+      {
+        "original": "talented",
+        "translation": "灵巧的"
+      },
+      {
+        "original": "nimble",
+        "translation": "灵活的"
+      },
+      {
+        "original": "lengthy",
+        "translation": "修长的"
+      },
+      {
+        "original": "long",
+        "translation": "修长的"
+      },
+      {
+        "original": "smooth",
+        "translation": "光滑的"
+      },
+      {
+        "original": "sleek",
+        "translation": "光滑流线的"
+      },
+      {
+        "original": "fuzz-tipped",
+        "translation": "绒毛尖端的"
+      },
+      {
+        "original": "versatile",
+        "translation": "多用途的"
+      },
+      {
+        "original": "zaika-limb",
+        "translation": "扎伊卡肢体"
+      },
+      {
+        "original": "breeder’s bulb",
+        "translation": "繁育者球茎"
+      },
+      {
+        "original": "breeder's bulb",
+        "translation": "繁育者球茎"
+      },
+      {
+        "original": "furry",
+        "translation": "覆毛的"
+      },
+      {
+        "original": "furred",
+        "translation": "覆毛的"
+      },
+      {
+        "original": "scaled",
+        "translation": "覆鳞的"
+      },
+      {
+        "original": "scaly",
+        "translation": "覆鳞的"
+      },
+      {
+        "original": "thick",
+        "translation": "粗壮的"
+      },
+      {
+        "original": "girthy",
+        "translation": "粗大的"
+      },
+      {
+        "original": "stinger-tipped",
+        "translation": "毒刺尖端的"
+      },
+      {
+        "original": "dangerous",
+        "translation": "危险的"
+      },
+      {
+        "original": "tapered",
+        "translation": "渐细的"
+      },
+      {
+        "original": "conical",
+        "translation": "圆锥形的"
+      },
+      {
+        "original": "feathered",
+        "translation": "覆羽的"
+      },
+      {
+        "original": "feathery",
+        "translation": "羽毛般的"
+      },
+      {
+        "original": "slimy",
+        "translation": "黏滑的"
+      },
+      {
+        "original": "slick",
+        "translation": "滑腻的"
+      },
+      {
+        "original": "gooey",
+        "translation": "胶质的"
+      },
+      {
+        "original": "sticky",
+        "translation": "黏性的"
+      },
+      {
+        "original": "curly",
+        "translation": "卷曲的"
+      }
+    ],
+    "crotchDescript": [
+      {
+        "original": "bare crotch",
+        "translation": "光秃的胯间"
+      },
+      {
+        "original": "bare groin",
+        "translation": "光秃的腹股沟"
+      },
+      {
+        "original": "crotch",
+        "translation": "胯间"
+      },
+      {
+        "original": "groin",
+        "translation": "腹股沟"
+      },
+      {
+        "original": "cunt",
+        "translation": "阴穴"
+      },
+      {
+        "original": "cunts",
+        "translation": "阴穴"
+      }
+    ]
+  },
+  "placeholderDescriptors": {
+    "lip": "lipDescript",
+    "lips": "lipDescript",
+    "lipDescript": "lipDescript",
+    "hip": "hipDescript",
+    "hips": "hipDescript",
+    "hipDescript": "hipDescript",
+    "belly": "bellyDescript",
+    "bellyDescript": "bellyDescript",
+    "chest": "chestDesc",
+    "chestDesc": "chestDesc",
+    "nipple": "nippleDescript",
+    "nipples": "nippleDescript",
+    "nippleDescript": "nippleDescript",
+    "areola": "areolaeDescript",
+    "areolae": "areolaeDescript",
+    "areolaeDescript": "areolaeDescript",
+    "ball": "ballsDescript",
+    "balls": "ballsDescript",
+    "ballDescript": "ballsDescript",
+    "ballsDescript": "ballsDescript",
+    "vagina": "vaginaDescript",
+    "vaginas": "vaginaDescript",
+    "vaginaDescript": "vaginaDescript",
+    "asshole": "assholeDescript",
+    "anus": "assholeDescript",
+    "assholeDescript": "assholeDescript",
+    "anusDescript": "assholeDescript",
+    "butt": "buttDescript",
+    "ass": "buttDescript",
+    "backside": "buttDescript",
+    "buttDescript": "buttDescript",
+    "cock": "cockDescript",
+    "cocks": "cockDescript",
+    "cockDescript": "cockDescript",
+    "cocksDescript": "cockDescript",
+    "multiCockDescript": "cockDescript",
+    "eachVagina": "vaginaDescript",
+    "oneVagina": "vaginaDescript",
+    "vaginaNoun": "vaginaDescript",
+    "vaginaNounDescript": "vaginaDescript",
+    "vaginaNounSimple": "vaginaDescript",
+    "vaginaNounComplex": "vaginaDescript",
+    "pussy": "vaginaDescript",
+    "pussies": "vaginaDescript",
+    "clit": "clitDescript",
+    "clits": "clitDescript",
+    "oneClit": "clitDescript",
+    "clitNoun": "clitDescript",
+    "clitNounDescript": "clitDescript",
+    "clitDescript": "clitDescript",
+    "hair": "hairDescript",
+    "hairNoun": "hairDescript",
+    "hairsNoun": "hairDescript",
+    "hairDescript": "hairDescript",
+    "wing": "wingDescript",
+    "wings": "wingDescript",
+    "wingNoun": "wingDescript",
+    "wingsNoun": "wingDescript",
+    "wingDescript": "wingDescript",
+    "wingsDescript": "wingDescript",
+    "allChestDescript": "chestDesc",
+    "fullChest": "chestDesc",
+    "chestFull": "chestDesc",
+    "face": "faceDescript",
+    "faceDescript": "faceDescript",
+    "hand": "handDescript",
+    "hands": "handDescript",
+    "finger": "fingerDescript",
+    "fingers": "fingerDescript",
+    "tail": "tailDescript",
+    "tails": "tailDescript",
+    "oneTail": "tailDescript",
+    "oneTailDescript": "tailDescript",
+    "eachTail": "tailDescript",
+    "eachTailDescript": "tailDescript",
+    "tailDescript": "tailDescript",
+    "tailsDescript": "tailDescript",
+    "crotch": "crotchDescript",
+    "groin": "crotchDescript",
+    "genitals": "crotchDescript",
+    "cunt": "vaginaDescript",
+    "cunts": "vaginaDescript"
+  },
+  "descriptorComponents": [
+    {
+      "original": "adorable",
+      "translation": "可爱的"
+    },
+    {
+      "original": "agape",
+      "translation": "大张的"
+    },
+    {
+      "original": "airplane",
+      "translation": "飞机"
+    },
+    {
+      "original": "alien",
+      "translation": "异星的"
+    },
+    {
+      "original": "ample",
+      "translation": "丰满的"
+    },
+    {
+      "original": "and",
+      "translation": "、"
+    },
+    {
+      "original": "anemone",
+      "translation": "海葵"
+    },
+    {
+      "original": "animal",
+      "translation": "兽类"
+    },
+    {
+      "original": "animalistic",
+      "translation": "兽性的"
+    },
+    {
+      "original": "aphrodisiac",
+      "translation": "催情的"
+    },
+    {
+      "original": "aquatic",
+      "translation": "水生的"
+    },
+    {
+      "original": "arm",
+      "translation": "手臂"
+    },
+    {
+      "original": "artificial",
+      "translation": "人造的"
+    },
+    {
+      "original": "artificially",
+      "translation": "人工地"
+    },
+    {
+      "original": "ass",
+      "translation": "臀部"
+    },
+    {
+      "original": "augmented",
+      "translation": "经强化的"
+    },
+    {
+      "original": "average",
+      "translation": "普通的"
+    },
+    {
+      "original": "avian",
+      "translation": "鸟型"
+    },
+    {
+      "original": "awe",
+      "translation": "令人惊叹的"
+    },
+    {
+      "original": "ball",
+      "translation": "睾丸"
+    },
+    {
+      "original": "balloon",
+      "translation": "气球般的"
+    },
+    {
+      "original": "banned",
+      "translation": "被禁止的"
+    },
+    {
+      "original": "barbed",
+      "translation": "带倒钩的"
+    },
+    {
+      "original": "based",
+      "translation": "基部的"
+    },
+    {
+      "original": "beading",
+      "translation": "凝着液珠的"
+    },
+    {
+      "original": "bear",
+      "translation": "熊型"
+    },
+    {
+      "original": "beast",
+      "translation": "野兽"
+    },
+    {
+      "original": "bee",
+      "translation": "蜜蜂"
+    },
+    {
+      "original": "beefcake",
+      "translation": "肌肉猛男般的"
+    },
+    {
+      "original": "beefy",
+      "translation": "粗壮的"
+    },
+    {
+      "original": "behemoth",
+      "translation": "巨兽般的"
+    },
+    {
+      "original": "bestial",
+      "translation": "野兽般的"
+    },
+    {
+      "original": "big",
+      "translation": "硕大的"
+    },
+    {
+      "original": "bird",
+      "translation": "鸟"
+    },
+    {
+      "original": "birdy",
+      "translation": "鸟儿般的"
+    },
+    {
+      "original": "bitch",
+      "translation": "母狗"
+    },
+    {
+      "original": "blighted",
+      "translation": "枯萎病变的"
+    },
+    {
+      "original": "bloated",
+      "translation": "鼓胀的"
+    },
+    {
+      "original": "blossoming",
+      "translation": "绽放的"
+    },
+    {
+      "original": "blunt",
+      "translation": "钝头的"
+    },
+    {
+      "original": "blunted",
+      "translation": "钝头的"
+    },
+    {
+      "original": "boar",
+      "translation": "野猪"
+    },
+    {
+      "original": "body",
+      "translation": "身体"
+    },
+    {
+      "original": "bolt",
+      "translation": "铆钉"
+    },
+    {
+      "original": "boner",
+      "translation": "勃起阴茎"
+    },
+    {
+      "original": "boob",
+      "translation": "乳房"
+    },
+    {
+      "original": "box",
+      "translation": "阴穴"
+    },
+    {
+      "original": "boy",
+      "translation": "男孩般的"
+    },
+    {
+      "original": "boyish",
+      "translation": "男孩般的"
+    },
+    {
+      "original": "breaking",
+      "translation": "足以撑裂的"
+    },
+    {
+      "original": "brightly",
+      "translation": "鲜亮地"
+    },
+    {
+      "original": "bristle",
+      "translation": "硬毛"
+    },
+    {
+      "original": "broad",
+      "translation": "宽阔的"
+    },
+    {
+      "original": "broodmother",
+      "translation": "育母"
+    },
+    {
+      "original": "brush",
+      "translation": "刷状的"
+    },
+    {
+      "original": "bubbling",
+      "translation": "冒泡的"
+    },
+    {
+      "original": "bug",
+      "translation": "虫型"
+    },
+    {
+      "original": "bulbous",
+      "translation": "球根状的"
+    },
+    {
+      "original": "bulging",
+      "translation": "鼓胀的"
+    },
+    {
+      "original": "bulgy",
+      "translation": "鼓胀"
+    },
+    {
+      "original": "bumpy",
+      "translation": "凹凸不平的"
+    },
+    {
+      "original": "burly",
+      "translation": "魁梧的"
+    },
+    {
+      "original": "bursting",
+      "translation": "胀裂般的"
+    },
+    {
+      "original": "bus",
+      "translation": "巴士"
+    },
+    {
+      "original": "but",
+      "translation": "但"
+    },
+    {
+      "original": "camouflaged",
+      "translation": "伪装的"
+    },
+    {
+      "original": "canine",
+      "translation": "犬型"
+    },
+    {
+      "original": "capped",
+      "translation": "顶端带有"
+    },
+    {
+      "original": "caprine",
+      "translation": "山羊型"
+    },
+    {
+      "original": "car",
+      "translation": "汽车"
+    },
+    {
+      "original": "cat",
+      "translation": "猫型"
+    },
+    {
+      "original": "catching",
+      "translation": "能挂住的"
+    },
+    {
+      "original": "cavernous",
+      "translation": "洞穴般"
+    },
+    {
+      "original": "celibate",
+      "translation": "禁欲的"
+    },
+    {
+      "original": "centaur",
+      "translation": "半人马"
+    },
+    {
+      "original": "chained",
+      "translation": "链状的"
+    },
+    {
+      "original": "cheeks",
+      "translation": "臀瓣"
+    },
+    {
+      "original": "chest",
+      "translation": "胸膛"
+    },
+    {
+      "original": "chiseled",
+      "translation": "轮廓分明的"
+    },
+    {
+      "original": "chubby",
+      "translation": "胖乎乎的"
+    },
+    {
+      "original": "cilia",
+      "translation": "纤毛"
+    },
+    {
+      "original": "cilla",
+      "translation": "纤毛"
+    },
+    {
+      "original": "clasper",
+      "translation": "交接器"
+    },
+    {
+      "original": "clearing",
+      "translation": "能清空的"
+    },
+    {
+      "original": "clenching",
+      "translation": "紧缩的"
+    },
+    {
+      "original": "cloth",
+      "translation": "布料"
+    },
+    {
+      "original": "cloud",
+      "translation": "云雾"
+    },
+    {
+      "original": "clydesdale",
+      "translation": "克莱兹代尔马型"
+    },
+    {
+      "original": "coated",
+      "translation": "覆满的"
+    },
+    {
+      "original": "cock",
+      "translation": "阴茎"
+    },
+    {
+      "original": "collared",
+      "translation": "戴项圈的"
+    },
+    {
+      "original": "colored",
+      "translation": "有色的"
+    },
+    {
+      "original": "colossal",
+      "translation": "硕大无朋的"
+    },
+    {
+      "original": "completely",
+      "translation": "完全"
+    },
+    {
+      "original": "compressed",
+      "translation": "压缩的"
+    },
+    {
+      "original": "concealed",
+      "translation": "隐藏的"
+    },
+    {
+      "original": "concealing",
+      "translation": "遮掩的"
+    },
+    {
+      "original": "constantly",
+      "translation": "不断地"
+    },
+    {
+      "original": "consuming",
+      "translation": "能吞没的"
+    },
+    {
+      "original": "copious",
+      "translation": "丰厚的"
+    },
+    {
+      "original": "corkscrew",
+      "translation": "螺旋锥"
+    },
+    {
+      "original": "corkscrewed",
+      "translation": "螺旋状的"
+    },
+    {
+      "original": "corrupted",
+      "translation": "腐化的"
+    },
+    {
+      "original": "couch",
+      "translation": "沙发般的"
+    },
+    {
+      "original": "cover",
+      "translation": "覆盖物"
+    },
+    {
+      "original": "covered",
+      "translation": "覆满的"
+    },
+    {
+      "original": "cow",
+      "translation": "牛型"
+    },
+    {
+      "original": "cream",
+      "translation": "乳浆"
+    },
+    {
+      "original": "creamy",
+      "translation": "乳脂般的"
+    },
+    {
+      "original": "crinkly",
+      "translation": "皱褶的"
+    },
+    {
+      "original": "crotch",
+      "translation": "胯部"
+    },
+    {
+      "original": "crowned",
+      "translation": "顶端带冠的"
+    },
+    {
+      "original": "crushing",
+      "translation": "压倒性的"
+    },
+    {
+      "original": "cucumber",
+      "translation": "黄瓜"
+    },
+    {
+      "original": "cuddly",
+      "translation": "柔软可爱的"
+    },
+    {
+      "original": "cum",
+      "translation": "精液"
+    },
+    {
+      "original": "cunny",
+      "translation": "阴穴"
+    },
+    {
+      "original": "cunt",
+      "translation": "阴穴"
+    },
+    {
+      "original": "curved",
+      "translation": "弯曲的"
+    },
+    {
+      "original": "cushiony",
+      "translation": "软垫般的"
+    },
+    {
+      "original": "cushy",
+      "translation": "柔软丰厚的"
+    },
+    {
+      "original": "cute",
+      "translation": "可爱的"
+    },
+    {
+      "original": "cyber",
+      "translation": "赛博型"
+    },
+    {
+      "original": "cybernetic",
+      "translation": "机械化的"
+    },
+    {
+      "original": "dainty",
+      "translation": "小巧的"
+    },
+    {
+      "original": "damp",
+      "translation": "湿润的"
+    },
+    {
+      "original": "daynar",
+      "translation": "戴纳尔"
+    },
+    {
+      "original": "daynarian",
+      "translation": "戴纳尔型"
+    },
+    {
+      "original": "dazzling",
+      "translation": "夺目的"
+    },
+    {
+      "original": "decorated",
+      "translation": "点缀着"
+    },
+    {
+      "original": "deer",
+      "translation": "鹿"
+    },
+    {
+      "original": "defined",
+      "translation": "轮廓分明的"
+    },
+    {
+      "original": "defying",
+      "translation": "足以无视的"
+    },
+    {
+      "original": "delicious",
+      "translation": "诱人的"
+    },
+    {
+      "original": "demon",
+      "translation": "恶魔"
+    },
+    {
+      "original": "demonic",
+      "translation": "恶魔型"
+    },
+    {
+      "original": "designer",
+      "translation": "定制的"
+    },
+    {
+      "original": "desperate",
+      "translation": "饥渴难耐的"
+    },
+    {
+      "original": "destroying",
+      "translation": "足以摧毁的"
+    },
+    {
+      "original": "devouring",
+      "translation": "足以吞噬的"
+    },
+    {
+      "original": "dewy",
+      "translation": "沾露的"
+    },
+    {
+      "original": "dexterous",
+      "translation": "灵巧的"
+    },
+    {
+      "original": "dick",
+      "translation": "阴茎"
+    },
+    {
+      "original": "diminutive",
+      "translation": "袖珍的"
+    },
+    {
+      "original": "dino",
+      "translation": "恐龙型"
+    },
+    {
+      "original": "dinosaur",
+      "translation": "恐龙"
+    },
+    {
+      "original": "distended",
+      "translation": "膨胀的"
+    },
+    {
+      "original": "distorting",
+      "translation": "足以扭曲的"
+    },
+    {
+      "original": "distractingly",
+      "translation": "令人分心地"
+    },
+    {
+      "original": "doe",
+      "translation": "雌鹿"
+    },
+    {
+      "original": "dog",
+      "translation": "犬型"
+    },
+    {
+      "original": "doggie",
+      "translation": "小狗般的"
+    },
+    {
+      "original": "dominating",
+      "translation": "压倒性的"
+    },
+    {
+      "original": "dong",
+      "translation": "阴茎"
+    },
+    {
+      "original": "donut",
+      "translation": "甜甜圈状的"
+    },
+    {
+      "original": "double",
+      "translation": "双重"
+    },
+    {
+      "original": "draconic",
+      "translation": "龙型"
+    },
+    {
+      "original": "dragging",
+      "translation": "拖地的"
+    },
+    {
+      "original": "dragon",
+      "translation": "龙型"
+    },
+    {
+      "original": "drained",
+      "translation": "榨干的"
+    },
+    {
+      "original": "dressed",
+      "translation": "穿好衣服"
+    },
+    {
+      "original": "dribbling",
+      "translation": "滴淌着的"
+    },
+    {
+      "original": "dripping",
+      "translation": "滴液的"
+    },
+    {
+      "original": "drooling",
+      "translation": "淌液的"
+    },
+    {
+      "original": "drunk",
+      "translation": "酩酊的"
+    },
+    {
+      "original": "dzaan",
+      "translation": "德赞型"
+    },
+    {
+      "original": "eager",
+      "translation": "急切的"
+    },
+    {
+      "original": "ebony",
+      "translation": "乌黑的"
+    },
+    {
+      "original": "eclipsing",
+      "translation": "能遮蔽的"
+    },
+    {
+      "original": "egg",
+      "translation": "卵"
+    },
+    {
+      "original": "elastically",
+      "translation": "富有弹性地"
+    },
+    {
+      "original": "elephantine",
+      "translation": "象般巨大的"
+    },
+    {
+      "original": "elk",
+      "translation": "麋鹿型"
+    },
+    {
+      "original": "empty",
+      "translation": "已排空的"
+    },
+    {
+      "original": "encased",
+      "translation": "包覆的"
+    },
+    {
+      "original": "enclosed",
+      "translation": "包裹的"
+    },
+    {
+      "original": "endowment",
+      "translation": "雄伟阳具"
+    },
+    {
+      "original": "engorged",
+      "translation": "充血肿胀的"
+    },
+    {
+      "original": "engulfing",
+      "translation": "足以吞没的"
+    },
+    {
+      "original": "enhanced",
+      "translation": "增强的"
+    },
+    {
+      "original": "enormous",
+      "translation": "巨大的"
+    },
+    {
+      "original": "enormously",
+      "translation": "无比"
+    },
+    {
+      "original": "equine",
+      "translation": "马型"
+    },
+    {
+      "original": "erect",
+      "translation": "勃起的"
+    },
+    {
+      "original": "excessively",
+      "translation": "过分地"
+    },
+    {
+      "original": "exotic",
+      "translation": "异域的"
+    },
+    {
+      "original": "expanse",
+      "translation": "宽阔的表面"
+    },
+    {
+      "original": "expansive",
+      "translation": "宽阔的"
+    },
+    {
+      "original": "exquisitely",
+      "translation": "精美地"
+    },
+    {
+      "original": "extensive",
+      "translation": "宽大的"
+    },
+    {
+      "original": "extra",
+      "translation": "额外的"
+    },
+    {
+      "original": "extremely",
+      "translation": "极其"
+    },
+    {
+      "original": "eye",
+      "translation": "眼睛"
+    },
+    {
+      "original": "fabric",
+      "translation": "布料"
+    },
+    {
+      "original": "fair",
+      "translation": "匀称的"
+    },
+    {
+      "original": "fake",
+      "translation": "人造的"
+    },
+    {
+      "original": "fat",
+      "translation": "肥厚的"
+    },
+    {
+      "original": "fattened",
+      "translation": "肥厚的"
+    },
+    {
+      "original": "featureless",
+      "translation": "光秃秃的"
+    },
+    {
+      "original": "feeler",
+      "translation": "触须"
+    },
+    {
+      "original": "feline",
+      "translation": "猫型"
+    },
+    {
+      "original": "feral",
+      "translation": "野性的"
+    },
+    {
+      "original": "fiendish",
+      "translation": "邪恶的"
+    },
+    {
+      "original": "filled",
+      "translation": "充盈的"
+    },
+    {
+      "original": "filling",
+      "translation": "充盈的"
+    },
+    {
+      "original": "finned",
+      "translation": "带鳍的"
+    },
+    {
+      "original": "firm",
+      "translation": "紧实的"
+    },
+    {
+      "original": "fishy",
+      "translation": "鱼型的"
+    },
+    {
+      "original": "fit",
+      "translation": "健美的"
+    },
+    {
+      "original": "flared",
+      "translation": "外扩的"
+    },
+    {
+      "original": "flaring",
+      "translation": "张开的"
+    },
+    {
+      "original": "flat",
+      "translation": "平坦的"
+    },
+    {
+      "original": "flesh",
+      "translation": "肉质"
+    },
+    {
+      "original": "fleshy",
+      "translation": "肉质的"
+    },
+    {
+      "original": "flooding",
+      "translation": "喷涌的"
+    },
+    {
+      "original": "floor",
+      "translation": "地板"
+    },
+    {
+      "original": "floral",
+      "translation": "花状的"
+    },
+    {
+      "original": "flower",
+      "translation": "花朵"
+    },
+    {
+      "original": "fluid",
+      "translation": "体液"
+    },
+    {
+      "original": "foot",
+      "translation": "脚"
+    },
+    {
+      "original": "forearm",
+      "translation": "前臂"
+    },
+    {
+      "original": "foreskin",
+      "translation": "包皮"
+    },
+    {
+      "original": "fox",
+      "translation": "狐型"
+    },
+    {
+      "original": "foxy",
+      "translation": "狐狸般的"
+    },
+    {
+      "original": "fragrant",
+      "translation": "芳香的"
+    },
+    {
+      "original": "framed",
+      "translation": "轮廓分明的"
+    },
+    {
+      "original": "freakish",
+      "translation": "畸形巨大的"
+    },
+    {
+      "original": "fronded",
+      "translation": "带叶状突起的"
+    },
+    {
+      "original": "fuck",
+      "translation": "性交"
+    },
+    {
+      "original": "fuckable",
+      "translation": "诱人插入的"
+    },
+    {
+      "original": "fuckrod",
+      "translation": "肉棒"
+    },
+    {
+      "original": "full",
+      "translation": "饱满的"
+    },
+    {
+      "original": "fully",
+      "translation": "完全"
+    },
+    {
+      "original": "gabilani",
+      "translation": "加比拉尼型"
+    },
+    {
+      "original": "gabilanian",
+      "translation": "加比拉尼型"
+    },
+    {
+      "original": "galaxy",
+      "translation": "银河"
+    },
+    {
+      "original": "game",
+      "translation": "游戏"
+    },
+    {
+      "original": "gaping",
+      "translation": "大张的"
+    },
+    {
+      "original": "gargantuan",
+      "translation": "庞大无比的"
+    },
+    {
+      "original": "garment",
+      "translation": "衣物"
+    },
+    {
+      "original": "gash",
+      "translation": "阴缝"
+    },
+    {
+      "original": "generous",
+      "translation": "丰满的"
+    },
+    {
+      "original": "generously",
+      "translation": "十分地"
+    },
+    {
+      "original": "giant",
+      "translation": "巨型的"
+    },
+    {
+      "original": "gigantic",
+      "translation": "巨大的"
+    },
+    {
+      "original": "gina",
+      "translation": "阴穴"
+    },
+    {
+      "original": "girlish",
+      "translation": "女性化的"
+    },
+    {
+      "original": "girly",
+      "translation": "女性化的"
+    },
+    {
+      "original": "girthy",
+      "translation": "粗壮的"
+    },
+    {
+      "original": "globular",
+      "translation": "球状的"
+    },
+    {
+      "original": "glossy",
+      "translation": "有光泽的"
+    },
+    {
+      "original": "goat",
+      "translation": "山羊型"
+    },
+    {
+      "original": "goblin",
+      "translation": "哥布林"
+    },
+    {
+      "original": "godzilla",
+      "translation": "哥斯拉式"
+    },
+    {
+      "original": "goo",
+      "translation": "胶质"
+    },
+    {
+      "original": "gooey",
+      "translation": "黏胶状的"
+    },
+    {
+      "original": "googina",
+      "translation": "胶质阴穴"
+    },
+    {
+      "original": "goopy",
+      "translation": "黏糊糊的"
+    },
+    {
+      "original": "gorgeously",
+      "translation": "华美地"
+    },
+    {
+      "original": "gravity",
+      "translation": "重力"
+    },
+    {
+      "original": "greatly",
+      "translation": "非常"
+    },
+    {
+      "original": "greedy",
+      "translation": "贪婪的"
+    },
+    {
+      "original": "ground",
+      "translation": "地面"
+    },
+    {
+      "original": "gryvain",
+      "translation": "格里文型"
+    },
+    {
+      "original": "gushing",
+      "translation": "喷涌着的"
+    },
+    {
+      "original": "half",
+      "translation": "半"
+    },
+    {
+      "original": "hall",
+      "translation": "大厅"
+    },
+    {
+      "original": "hallway",
+      "translation": "走廊"
+    },
+    {
+      "original": "handful",
+      "translation": "一手可握的"
+    },
+    {
+      "original": "hard",
+      "translation": "坚硬的"
+    },
+    {
+      "original": "headed",
+      "translation": "头部呈"
+    },
+    {
+      "original": "healthy",
+      "translation": "健康的"
+    },
+    {
+      "original": "heart",
+      "translation": "心形"
+    },
+    {
+      "original": "heated",
+      "translation": "发热的"
+    },
+    {
+      "original": "heavy",
+      "translation": "沉甸甸的"
+    },
+    {
+      "original": "hidden",
+      "translation": "隐藏的"
+    },
+    {
+      "original": "hideously",
+      "translation": "骇人地"
+    },
+    {
+      "original": "hiding",
+      "translation": "隐藏的"
+    },
+    {
+      "original": "high",
+      "translation": "高耸的"
+    },
+    {
+      "original": "hog",
+      "translation": "野猪型"
+    },
+    {
+      "original": "hole",
+      "translation": "穴口"
+    },
+    {
+      "original": "honey",
+      "translation": "蜂蜜"
+    },
+    {
+      "original": "honeypot",
+      "translation": "蜜穴"
+    },
+    {
+      "original": "horse",
+      "translation": "马型"
+    },
+    {
+      "original": "hot",
+      "translation": "炽热的"
+    },
+    {
+      "original": "house",
+      "translation": "房屋"
+    },
+    {
+      "original": "huge",
+      "translation": "巨大的"
+    },
+    {
+      "original": "hulking",
+      "translation": "庞大的"
+    },
+    {
+      "original": "human",
+      "translation": "人类型"
+    },
+    {
+      "original": "hungry",
+      "translation": "饥渴的"
+    },
+    {
+      "original": "hyper",
+      "translation": "超巨型的"
+    },
+    {
+      "original": "hypnotic",
+      "translation": "催眠般的"
+    },
+    {
+      "original": "immaculately",
+      "translation": "完美地"
+    },
+    {
+      "original": "immense",
+      "translation": "无比巨大的"
+    },
+    {
+      "original": "immensely",
+      "translation": "极其强烈地"
+    },
+    {
+      "original": "impairing",
+      "translation": "足以妨碍的"
+    },
+    {
+      "original": "imposing",
+      "translation": "气势逼人的"
+    },
+    {
+      "original": "impossibly",
+      "translation": "难以置信地"
+    },
+    {
+      "original": "impressive",
+      "translation": "傲人的"
+    },
+    {
+      "original": "inconspicuous",
+      "translation": "不显眼的"
+    },
+    {
+      "original": "incredibly",
+      "translation": "无比"
+    },
+    {
+      "original": "inflated",
+      "translation": "膨胀的"
+    },
+    {
+      "original": "infused",
+      "translation": "灌注的"
+    },
+    {
+      "original": "inhuman",
+      "translation": "非人的"
+    },
+    {
+      "original": "inhumanly",
+      "translation": "非人般地"
+    },
+    {
+      "original": "insatiable",
+      "translation": "贪得无厌的"
+    },
+    {
+      "original": "insect",
+      "translation": "昆虫"
+    },
+    {
+      "original": "insectile",
+      "translation": "昆虫型"
+    },
+    {
+      "original": "inseminator",
+      "translation": "授精器"
+    },
+    {
+      "original": "inspiring",
+      "translation": "令人敬畏的"
+    },
+    {
+      "original": "inverted",
+      "translation": "内陷的"
+    },
+    {
+      "original": "jacquesian",
+      "translation": "雅克式夸张的"
+    },
+    {
+      "original": "jammed",
+      "translation": "塞满的"
+    },
+    {
+      "original": "jewelry",
+      "translation": "珠宝"
+    },
+    {
+      "original": "jiggling",
+      "translation": "摇晃的"
+    },
+    {
+      "original": "jiggly",
+      "translation": "颤巍巍的"
+    },
+    {
+      "original": "jizz",
+      "translation": "精液"
+    },
+    {
+      "original": "jug",
+      "translation": "壶"
+    },
+    {
+      "original": "juicy",
+      "translation": "水润的"
+    },
+    {
+      "original": "kaiju",
+      "translation": "怪兽"
+    },
+    {
+      "original": "kaithrit",
+      "translation": "凯斯里特型"
+    },
+    {
+      "original": "kanga",
+      "translation": "袋鼠型"
+    },
+    {
+      "original": "kangaroo",
+      "translation": "袋鼠型"
+    },
+    {
+      "original": "kissable",
+      "translation": "诱人亲吻的"
+    },
+    {
+      "original": "kissy",
+      "translation": "适合亲吻的"
+    },
+    {
+      "original": "kitty",
+      "translation": "小猫般的"
+    },
+    {
+      "original": "knee",
+      "translation": "膝盖"
+    },
+    {
+      "original": "knot",
+      "translation": "肉结"
+    },
+    {
+      "original": "knotted",
+      "translation": "带肉结的"
+    },
+    {
+      "original": "knotty",
+      "translation": "带肉结的"
+    },
+    {
+      "original": "knuckle",
+      "translation": "指节"
+    },
+    {
+      "original": "korg",
+      "translation": "科尔贡型"
+    },
+    {
+      "original": "korgonne",
+      "translation": "科尔贡型"
+    },
+    {
+      "original": "kui",
+      "translation": "奎坦型"
+    },
+    {
+      "original": "laced",
+      "translation": "带纹的"
+    },
+    {
+      "original": "lacquered",
+      "translation": "油亮的"
+    },
+    {
+      "original": "lactating",
+      "translation": "泌乳的"
+    },
+    {
+      "original": "lactation",
+      "translation": "泌乳"
+    },
+    {
+      "original": "laden",
+      "translation": "充盈的"
+    },
+    {
+      "original": "lady",
+      "translation": "阴部"
+    },
+    {
+      "original": "large",
+      "translation": "硕大的"
+    },
+    {
+      "original": "latex",
+      "translation": "乳胶"
+    },
+    {
+      "original": "layer",
+      "translation": "层"
+    },
+    {
+      "original": "leaking",
+      "translation": "渗液的"
+    },
+    {
+      "original": "leithan",
+      "translation": "莱坦型"
+    },
+    {
+      "original": "length",
+      "translation": "棒身"
+    },
+    {
+      "original": "lengthy",
+      "translation": "修长的"
+    },
+    {
+      "original": "leonine",
+      "translation": "狮型"
+    },
+    {
+      "original": "lewdly",
+      "translation": "淫荡地"
+    },
+    {
+      "original": "libido",
+      "translation": "性欲"
+    },
+    {
+      "original": "licker",
+      "translation": "舔舐器"
+    },
+    {
+      "original": "licking",
+      "translation": "舔舐的"
+    },
+    {
+      "original": "lightly",
+      "translation": "微微"
+    },
+    {
+      "original": "like",
+      "translation": "般的"
+    },
+    {
+      "original": "lined",
+      "translation": "排列着"
+    },
+    {
+      "original": "lion",
+      "translation": "狮型"
+    },
+    {
+      "original": "lip",
+      "translation": "嘴唇"
+    },
+    {
+      "original": "lipped",
+      "translation": "唇状的"
+    },
+    {
+      "original": "lipple",
+      "translation": "乳头嘴"
+    },
+    {
+      "original": "liptastic",
+      "translation": "诱人双唇般的"
+    },
+    {
+      "original": "little",
+      "translation": "小巧的"
+    },
+    {
+      "original": "lizan",
+      "translation": "蜥蜴型"
+    },
+    {
+      "original": "lizard",
+      "translation": "蜥蜴"
+    },
+    {
+      "original": "long",
+      "translation": "修长的"
+    },
+    {
+      "original": "looking",
+      "translation": "外观的"
+    },
+    {
+      "original": "lube",
+      "translation": "润滑液"
+    },
+    {
+      "original": "lubricated",
+      "translation": "润滑"
+    },
+    {
+      "original": "lubricating",
+      "translation": "润滑的"
+    },
+    {
+      "original": "luscious",
+      "translation": "丰润诱人的"
+    },
+    {
+      "original": "lust",
+      "translation": "欲望"
+    },
+    {
+      "original": "mammoth",
+      "translation": "猛犸般巨大的"
+    },
+    {
+      "original": "manhole",
+      "translation": "人孔盖"
+    },
+    {
+      "original": "manly",
+      "translation": "男性化的"
+    },
+    {
+      "original": "mannishly",
+      "translation": "男性化地"
+    },
+    {
+      "original": "mansion",
+      "translation": "豪宅"
+    },
+    {
+      "original": "mare",
+      "translation": "母马"
+    },
+    {
+      "original": "marsupial",
+      "translation": "有袋类"
+    },
+    {
+      "original": "massive",
+      "translation": "硕大的"
+    },
+    {
+      "original": "mastiff",
+      "translation": "獒犬型"
+    },
+    {
+      "original": "maw",
+      "translation": "兽口"
+    },
+    {
+      "original": "meaty",
+      "translation": "肉感粗壮的"
+    },
+    {
+      "original": "mecha",
+      "translation": "机械型"
+    },
+    {
+      "original": "mechanical",
+      "translation": "机械的"
+    },
+    {
+      "original": "mega",
+      "translation": "超巨型的"
+    },
+    {
+      "original": "melon",
+      "translation": "甜瓜"
+    },
+    {
+      "original": "member",
+      "translation": "阳具"
+    },
+    {
+      "original": "metallic",
+      "translation": "金属质的"
+    },
+    {
+      "original": "milk",
+      "translation": "乳汁"
+    },
+    {
+      "original": "milker",
+      "translation": "泌乳乳房"
+    },
+    {
+      "original": "milky",
+      "translation": "乳汁充盈的"
+    },
+    {
+      "original": "mimbrane",
+      "translation": "拟态膜怪型"
+    },
+    {
+      "original": "mini",
+      "translation": "迷你的"
+    },
+    {
+      "original": "misplaced",
+      "translation": "长错位置的"
+    },
+    {
+      "original": "modest",
+      "translation": "适中的"
+    },
+    {
+      "original": "moist",
+      "translation": "湿润的"
+    },
+    {
+      "original": "moistened",
+      "translation": "湿润的"
+    },
+    {
+      "original": "monkey",
+      "translation": "猴型"
+    },
+    {
+      "original": "monster",
+      "translation": "怪物般的"
+    },
+    {
+      "original": "monstrous",
+      "translation": "怪物般的"
+    },
+    {
+      "original": "monstrously",
+      "translation": "骇人地"
+    },
+    {
+      "original": "monumental",
+      "translation": "庞大的"
+    },
+    {
+      "original": "monumentally",
+      "translation": "极其巨大地"
+    },
+    {
+      "original": "moose",
+      "translation": "驼鹿型"
+    },
+    {
+      "original": "morphed",
+      "translation": "变异的"
+    },
+    {
+      "original": "moth",
+      "translation": "蛾型"
+    },
+    {
+      "original": "motherly",
+      "translation": "母性十足的"
+    },
+    {
+      "original": "mothipositor",
+      "translation": "蛾型产卵器"
+    },
+    {
+      "original": "mothrine",
+      "translation": "莫瑟林"
+    },
+    {
+      "original": "mounted",
+      "translation": "装设的"
+    },
+    {
+      "original": "mouth",
+      "translation": "口腔"
+    },
+    {
+      "original": "mouthgina",
+      "translation": "口阴"
+    },
+    {
+      "original": "movement",
+      "translation": "动作"
+    },
+    {
+      "original": "muff",
+      "translation": "阴穴"
+    },
+    {
+      "original": "muscled",
+      "translation": "肌肉紧实的"
+    },
+    {
+      "original": "muscly",
+      "translation": "肌肉发达的"
+    },
+    {
+      "original": "muscular",
+      "translation": "肌肉发达的"
+    },
+    {
+      "original": "musky",
+      "translation": "麝香浓郁的"
+    },
+    {
+      "original": "mutated",
+      "translation": "变异的"
+    },
+    {
+      "original": "muted",
+      "translation": "暗淡的"
+    },
+    {
+      "original": "naleen",
+      "translation": "纳林"
+    },
+    {
+      "original": "narrow",
+      "translation": "狭窄的"
+    },
+    {
+      "original": "near",
+      "translation": "近乎"
+    },
+    {
+      "original": "needy",
+      "translation": "饥渴的"
+    },
+    {
+      "original": "nice",
+      "translation": "漂亮的"
+    },
+    {
+      "original": "nip",
+      "translation": "乳头"
+    },
+    {
+      "original": "nipple",
+      "translation": "乳头"
+    },
+    {
+      "original": "nub",
+      "translation": "凸粒"
+    },
+    {
+      "original": "nubby",
+      "translation": "布满凸粒的"
+    },
+    {
+      "original": "nuki",
+      "translation": "努基"
+    },
+    {
+      "original": "nyrea",
+      "translation": "尼瑞亚型"
+    },
+    {
+      "original": "nyrean",
+      "translation": "尼瑞安型"
+    },
+    {
+      "original": "o",
+      "translation": "O"
+    },
+    {
+      "original": "obscene",
+      "translation": "淫秽的"
+    },
+    {
+      "original": "obscenely",
+      "translation": "淫秽地"
+    },
+    {
+      "original": "of",
+      "translation": "的"
+    },
+    {
+      "original": "on",
+      "translation": "上的"
+    },
+    {
+      "original": "oozing",
+      "translation": "渗液的"
+    },
+    {
+      "original": "ophidian",
+      "translation": "蛇型"
+    },
+    {
+      "original": "orchid",
+      "translation": "兰花"
+    },
+    {
+      "original": "organ",
+      "translation": "器官"
+    },
+    {
+      "original": "over",
+      "translation": "过度"
+    },
+    {
+      "original": "overflowing",
+      "translation": "满溢的"
+    },
+    {
+      "original": "overflowingly",
+      "translation": "满溢地"
+    },
+    {
+      "original": "overly",
+      "translation": "过度"
+    },
+    {
+      "original": "oversized",
+      "translation": "超大号的"
+    },
+    {
+      "original": "ovi",
+      "translation": "产卵型"
+    },
+    {
+      "original": "ovipositor",
+      "translation": "产卵器"
+    },
+    {
+      "original": "packed",
+      "translation": "塞满的"
+    },
+    {
+      "original": "padded",
+      "translation": "带软垫的"
+    },
+    {
+      "original": "painted",
+      "translation": "涂色的"
+    },
+    {
+      "original": "pant",
+      "translation": "喘息"
+    },
+    {
+      "original": "panty",
+      "translation": "内裤"
+    },
+    {
+      "original": "parasite",
+      "translation": "寄生虫型"
+    },
+    {
+      "original": "passable",
+      "translation": "尚可的"
+    },
+    {
+      "original": "pebbly",
+      "translation": "布满颗粒的"
+    },
+    {
+      "original": "pecker",
+      "translation": "阴茎"
+    },
+    {
+      "original": "penetrable",
+      "translation": "可插入的"
+    },
+    {
+      "original": "penis",
+      "translation": "阴茎"
+    },
+    {
+      "original": "perfectly",
+      "translation": "完美地"
+    },
+    {
+      "original": "perky",
+      "translation": "挺翘的"
+    },
+    {
+      "original": "permanently",
+      "translation": "永久地"
+    },
+    {
+      "original": "person",
+      "translation": "人"
+    },
+    {
+      "original": "perverse",
+      "translation": "变态的"
+    },
+    {
+      "original": "perverted",
+      "translation": "淫邪的"
+    },
+    {
+      "original": "petal",
+      "translation": "花瓣"
+    },
+    {
+      "original": "petaled",
+      "translation": "花瓣状的"
+    },
+    {
+      "original": "petite",
+      "translation": "娇小的"
+    },
+    {
+      "original": "phallus",
+      "translation": "阴茎"
+    },
+    {
+      "original": "pheromonal",
+      "translation": "充满信息素的"
+    },
+    {
+      "original": "pheromone",
+      "translation": "信息素"
+    },
+    {
+      "original": "pierced",
+      "translation": "穿了环的"
+    },
+    {
+      "original": "pig",
+      "translation": "猪"
+    },
+    {
+      "original": "pillow",
+      "translation": "枕头"
+    },
+    {
+      "original": "pillowy",
+      "translation": "柔软如枕的"
+    },
+    {
+      "original": "piscine",
+      "translation": "鱼型"
+    },
+    {
+      "original": "plain",
+      "translation": "普通的"
+    },
+    {
+      "original": "planet",
+      "translation": "行星"
+    },
+    {
+      "original": "plant",
+      "translation": "植物型"
+    },
+    {
+      "original": "plastic",
+      "translation": "假体的"
+    },
+    {
+      "original": "pleasantly",
+      "translation": "恰到好处地"
+    },
+    {
+      "original": "pleasing",
+      "translation": "赏心悦目的"
+    },
+    {
+      "original": "pleasure",
+      "translation": "快感"
+    },
+    {
+      "original": "pliable",
+      "translation": "柔韧的"
+    },
+    {
+      "original": "plugger",
+      "translation": "堵塞器"
+    },
+    {
+      "original": "plump",
+      "translation": "丰满的"
+    },
+    {
+      "original": "plush",
+      "translation": "丰软的"
+    },
+    {
+      "original": "pointed",
+      "translation": "尖头的"
+    },
+    {
+      "original": "polishing",
+      "translation": "抛光的"
+    },
+    {
+      "original": "ponderous",
+      "translation": "沉重硕大的"
+    },
+    {
+      "original": "pony",
+      "translation": "小马型"
+    },
+    {
+      "original": "pornographic",
+      "translation": "淫秽的"
+    },
+    {
+      "original": "pornstar",
+      "translation": "色情明星"
+    },
+    {
+      "original": "positively",
+      "translation": "俨然"
+    },
+    {
+      "original": "pouty",
+      "translation": "噘起的"
+    },
+    {
+      "original": "practically",
+      "translation": "几乎"
+    },
+    {
+      "original": "pre",
+      "translation": "先液"
+    },
+    {
+      "original": "precum",
+      "translation": "先液"
+    },
+    {
+      "original": "predator",
+      "translation": "掠食者般的"
+    },
+    {
+      "original": "predatory",
+      "translation": "掠食者般的"
+    },
+    {
+      "original": "prehistoric",
+      "translation": "史前巨兽般的"
+    },
+    {
+      "original": "preposterously",
+      "translation": "荒谬地"
+    },
+    {
+      "original": "prick",
+      "translation": "阴茎"
+    },
+    {
+      "original": "prodigious",
+      "translation": "硕大的"
+    },
+    {
+      "original": "profile",
+      "translation": "轮廓"
+    },
+    {
+      "original": "prominent",
+      "translation": "突出的"
+    },
+    {
+      "original": "prong",
+      "translation": "肉杈"
+    },
+    {
+      "original": "proportioned",
+      "translation": "比例匀称的"
+    },
+    {
+      "original": "prostate",
+      "translation": "前列腺"
+    },
+    {
+      "original": "puckered",
+      "translation": "紧皱的"
+    },
+    {
+      "original": "pudgy",
+      "translation": "胖乎乎的"
+    },
+    {
+      "original": "puffy",
+      "translation": "饱满的"
+    },
+    {
+      "original": "pulsating",
+      "translation": "搏动的"
+    },
+    {
+      "original": "pump",
+      "translation": "泵动的"
+    },
+    {
+      "original": "pumped",
+      "translation": "充血的"
+    },
+    {
+      "original": "puppy",
+      "translation": "小狗般的"
+    },
+    {
+      "original": "pure",
+      "translation": "纯洁的"
+    },
+    {
+      "original": "pursed",
+      "translation": "抿起的"
+    },
+    {
+      "original": "pussy",
+      "translation": "阴穴"
+    },
+    {
+      "original": "pussycat",
+      "translation": "小猫"
+    },
+    {
+      "original": "quad",
+      "translation": "四颗"
+    },
+    {
+      "original": "quaking",
+      "translation": "颤抖的"
+    },
+    {
+      "original": "quim",
+      "translation": "阴穴"
+    },
+    {
+      "original": "quivering",
+      "translation": "颤抖的"
+    },
+    {
+      "original": "rask",
+      "translation": "拉斯克型"
+    },
+    {
+      "original": "raskvel",
+      "translation": "拉斯克维尔型"
+    },
+    {
+      "original": "ravenous",
+      "translation": "贪婪的"
+    },
+    {
+      "original": "ready",
+      "translation": "准备就绪的"
+    },
+    {
+      "original": "reptile",
+      "translation": "爬虫型"
+    },
+    {
+      "original": "reptilian",
+      "translation": "爬虫型"
+    },
+    {
+      "original": "ribbed",
+      "translation": "带棱纹的"
+    },
+    {
+      "original": "ridge",
+      "translation": "棱脊"
+    },
+    {
+      "original": "ridged",
+      "translation": "带棱脊的"
+    },
+    {
+      "original": "ridiculously",
+      "translation": "荒谬地"
+    },
+    {
+      "original": "ringed",
+      "translation": "环纹的"
+    },
+    {
+      "original": "ripping",
+      "translation": "足以撑裂的"
+    },
+    {
+      "original": "rippling",
+      "translation": "波浪般起伏的"
+    },
+    {
+      "original": "robo",
+      "translation": "机器人型"
+    },
+    {
+      "original": "robot",
+      "translation": "机器人"
+    },
+    {
+      "original": "robotic",
+      "translation": "机械的"
+    },
+    {
+      "original": "robust",
+      "translation": "健壮的"
+    },
+    {
+      "original": "rock",
+      "translation": "岩石般的"
+    },
+    {
+      "original": "rod",
+      "translation": "肉棒"
+    },
+    {
+      "original": "room",
+      "translation": "房间"
+    },
+    {
+      "original": "rounded",
+      "translation": "圆钝的"
+    },
+    {
+      "original": "rubber",
+      "translation": "橡胶"
+    },
+    {
+      "original": "salaciously",
+      "translation": "淫荡地"
+    },
+    {
+      "original": "saurian",
+      "translation": "蜥蜴般"
+    },
+    {
+      "original": "saurmorian",
+      "translation": "索莫里安型"
+    },
+    {
+      "original": "savage",
+      "translation": "野蛮的"
+    },
+    {
+      "original": "scaly",
+      "translation": "覆鳞的"
+    },
+    {
+      "original": "scav",
+      "translation": "拾荒者型"
+    },
+    {
+      "original": "schlong",
+      "translation": "肉棒"
+    },
+    {
+      "original": "scraping",
+      "translation": "磨出"
+    },
+    {
+      "original": "scylla",
+      "translation": "斯库拉型"
+    },
+    {
+      "original": "sea",
+      "translation": "海洋"
+    },
+    {
+      "original": "seam",
+      "translation": "缝隙"
+    },
+    {
+      "original": "seeping",
+      "translation": "渗液的"
+    },
+    {
+      "original": "segmented",
+      "translation": "分节的"
+    },
+    {
+      "original": "self",
+      "translation": "自身"
+    },
+    {
+      "original": "semen",
+      "translation": "精液"
+    },
+    {
+      "original": "semi",
+      "translation": "半"
+    },
+    {
+      "original": "sensitive",
+      "translation": "敏感的"
+    },
+    {
+      "original": "serpentine",
+      "translation": "蛇形的"
+    },
+    {
+      "original": "sex",
+      "translation": "性器官"
+    },
+    {
+      "original": "sexy",
+      "translation": "性感的"
+    },
+    {
+      "original": "shaft",
+      "translation": "棒身"
+    },
+    {
+      "original": "shaming",
+      "translation": "令人羞耻的"
+    },
+    {
+      "original": "shaped",
+      "translation": "形状的"
+    },
+    {
+      "original": "shapely",
+      "translation": "形状优美的"
+    },
+    {
+      "original": "shark",
+      "translation": "鲨鱼型"
+    },
+    {
+      "original": "sheathed",
+      "translation": "带鞘的"
+    },
+    {
+      "original": "ship",
+      "translation": "飞船"
+    },
+    {
+      "original": "short",
+      "translation": "短小的"
+    },
+    {
+      "original": "shredding",
+      "translation": "足以撕裂的"
+    },
+    {
+      "original": "shrink",
+      "translation": "缩小的"
+    },
+    {
+      "original": "shrouded",
+      "translation": "遮覆的"
+    },
+    {
+      "original": "shrouding",
+      "translation": "足以遮蔽的"
+    },
+    {
+      "original": "silicone",
+      "translation": "硅胶"
+    },
+    {
+      "original": "silken",
+      "translation": "丝绸般的"
+    },
+    {
+      "original": "silky",
+      "translation": "丝滑的"
+    },
+    {
+      "original": "simian",
+      "translation": "猿型"
+    },
+    {
+      "original": "simii",
+      "translation": "西米型"
+    },
+    {
+      "original": "simulated",
+      "translation": "仿真的"
+    },
+    {
+      "original": "sinuous",
+      "translation": "蜿蜒的"
+    },
+    {
+      "original": "sized",
+      "translation": "大小的"
+    },
+    {
+      "original": "skinned",
+      "translation": "覆皮的"
+    },
+    {
+      "original": "sky",
+      "translation": "天空"
+    },
+    {
+      "original": "slappable",
+      "translation": "适合拍打的"
+    },
+    {
+      "original": "sleek",
+      "translation": "光滑流线的"
+    },
+    {
+      "original": "slender",
+      "translation": "纤细的"
+    },
+    {
+      "original": "slick",
+      "translation": "滑腻的"
+    },
+    {
+      "original": "slicked",
+      "translation": "滑润的"
+    },
+    {
+      "original": "slightly",
+      "translation": "略微"
+    },
+    {
+      "original": "slime",
+      "translation": "黏液"
+    },
+    {
+      "original": "slimy",
+      "translation": "黏滑的"
+    },
+    {
+      "original": "slippery",
+      "translation": "滑溜的"
+    },
+    {
+      "original": "slit",
+      "translation": "阴缝"
+    },
+    {
+      "original": "slithering",
+      "translation": "蜿蜒的"
+    },
+    {
+      "original": "sloppy",
+      "translation": "湿漉漉的"
+    },
+    {
+      "original": "sloshing",
+      "translation": "晃荡的"
+    },
+    {
+      "original": "slutty",
+      "translation": "淫荡的"
+    },
+    {
+      "original": "small",
+      "translation": "小巧的"
+    },
+    {
+      "original": "smartly",
+      "translation": "利落地"
+    },
+    {
+      "original": "smooth",
+      "translation": "光滑的"
+    },
+    {
+      "original": "snake",
+      "translation": "蛇型"
+    },
+    {
+      "original": "snatch",
+      "translation": "阴穴"
+    },
+    {
+      "original": "snug",
+      "translation": "紧致的"
+    },
+    {
+      "original": "soaked",
+      "translation": "湿透的"
+    },
+    {
+      "original": "sock",
+      "translation": "阴茎套"
+    },
+    {
+      "original": "soft",
+      "translation": "柔软的"
+    },
+    {
+      "original": "solar",
+      "translation": "太阳般的"
+    },
+    {
+      "original": "solid",
+      "translation": "坚实的"
+    },
+    {
+      "original": "sow",
+      "translation": "母猪型"
+    },
+    {
+      "original": "spike",
+      "translation": "尖刺"
+    },
+    {
+      "original": "spiked",
+      "translation": "带尖刺的"
+    },
+    {
+      "original": "spilling",
+      "translation": "倾泻的"
+    },
+    {
+      "original": "spine",
+      "translation": "棘刺"
+    },
+    {
+      "original": "spined",
+      "translation": "带棘的"
+    },
+    {
+      "original": "spongy",
+      "translation": "海绵般柔软的"
+    },
+    {
+      "original": "squeezed",
+      "translation": "挤压的"
+    },
+    {
+      "original": "squirming",
+      "translation": "扭动的"
+    },
+    {
+      "original": "squirmy",
+      "translation": "蠕动的"
+    },
+    {
+      "original": "stadium",
+      "translation": "竞技场"
+    },
+    {
+      "original": "stallion",
+      "translation": "种马"
+    },
+    {
+      "original": "stick",
+      "translation": "肉棒"
+    },
+    {
+      "original": "stiff",
+      "translation": "坚挺的"
+    },
+    {
+      "original": "stinger",
+      "translation": "毒刺"
+    },
+    {
+      "original": "straining",
+      "translation": "紧绷的"
+    },
+    {
+      "original": "stretchy",
+      "translation": "富有弹性的"
+    },
+    {
+      "original": "strong",
+      "translation": "强壮的"
+    },
+    {
+      "original": "stuffed",
+      "translation": "塞得满满的"
+    },
+    {
+      "original": "stung",
+      "translation": "被蜇肿的"
+    },
+    {
+      "original": "style",
+      "translation": "造型"
+    },
+    {
+      "original": "styled",
+      "translation": "造型的"
+    },
+    {
+      "original": "substantial",
+      "translation": "可观的"
+    },
+    {
+      "original": "succulent",
+      "translation": "丰润的"
+    },
+    {
+      "original": "sucker",
+      "translation": "吸盘"
+    },
+    {
+      "original": "sugar",
+      "translation": "蜜糖"
+    },
+    {
+      "original": "sugary",
+      "translation": "甜美的"
+    },
+    {
+      "original": "suit",
+      "translation": "套装"
+    },
+    {
+      "original": "super",
+      "translation": "超级"
+    },
+    {
+      "original": "supple",
+      "translation": "柔软的"
+    },
+    {
+      "original": "suula",
+      "translation": "苏拉"
+    },
+    {
+      "original": "swaddled",
+      "translation": "包裹的"
+    },
+    {
+      "original": "swallowing",
+      "translation": "足以吞没的"
+    },
+    {
+      "original": "sweet",
+      "translation": "甜美的"
+    },
+    {
+      "original": "sweetened",
+      "translation": "甜润的"
+    },
+    {
+      "original": "swine",
+      "translation": "猪型"
+    },
+    {
+      "original": "swollen",
+      "translation": "肿胀的"
+    },
+    {
+      "original": "sydian",
+      "translation": "西迪安型"
+    },
+    {
+      "original": "synth",
+      "translation": "合成型"
+    },
+    {
+      "original": "synthetic",
+      "translation": "合成的"
+    },
+    {
+      "original": "syrupy",
+      "translation": "糖浆般的"
+    },
+    {
+      "original": "tail",
+      "translation": "尾部"
+    },
+    {
+      "original": "tailcunt",
+      "translation": "尾穴"
+    },
+    {
+      "original": "tailgina",
+      "translation": "尾穴"
+    },
+    {
+      "original": "tan",
+      "translation": "棕褐色"
+    },
+    {
+      "original": "tank",
+      "translation": "储罐"
+    },
+    {
+      "original": "tanuki",
+      "translation": "狸猫型"
+    },
+    {
+      "original": "tapered",
+      "translation": "锥形的"
+    },
+    {
+      "original": "tattooed",
+      "translation": "带纹身的"
+    },
+    {
+      "original": "taur",
+      "translation": "兽身"
+    },
+    {
+      "original": "teat",
+      "translation": "乳头"
+    },
+    {
+      "original": "tech",
+      "translation": "科技型"
+    },
+    {
+      "original": "techno",
+      "translation": "科技"
+    },
+    {
+      "original": "tender",
+      "translation": "柔嫩的"
+    },
+    {
+      "original": "tendril",
+      "translation": "卷须"
+    },
+    {
+      "original": "tenta",
+      "translation": "触手型"
+    },
+    {
+      "original": "tentacle",
+      "translation": "触手"
+    },
+    {
+      "original": "tentacled",
+      "translation": "带触手的"
+    },
+    {
+      "original": "terran",
+      "translation": "人类型"
+    },
+    {
+      "original": "thick",
+      "translation": "粗壮的"
+    },
+    {
+      "original": "thickly",
+      "translation": "厚厚地"
+    },
+    {
+      "original": "thin",
+      "translation": "纤薄的"
+    },
+    {
+      "original": "thong",
+      "translation": "丁字裤"
+    },
+    {
+      "original": "three",
+      "translation": "三"
+    },
+    {
+      "original": "throbbing",
+      "translation": "搏动的"
+    },
+    {
+      "original": "tier",
+      "translation": "层"
+    },
+    {
+      "original": "tight",
+      "translation": "紧致的"
+    },
+    {
+      "original": "tightly",
+      "translation": "紧紧地"
+    },
+    {
+      "original": "tiny",
+      "translation": "微小的"
+    },
+    {
+      "original": "tipless",
+      "translation": "无头的"
+    },
+    {
+      "original": "tipped",
+      "translation": "顶端呈"
+    },
+    {
+      "original": "titanically",
+      "translation": "泰坦般巨大地"
+    },
+    {
+      "original": "titty",
+      "translation": "乳房"
+    },
+    {
+      "original": "together",
+      "translation": "并拢的"
+    },
+    {
+      "original": "toned",
+      "translation": "紧实的"
+    },
+    {
+      "original": "tool",
+      "translation": "家伙"
+    },
+    {
+      "original": "topped",
+      "translation": "顶端带有"
+    },
+    {
+      "original": "topping",
+      "translation": "顶端覆盖着"
+    },
+    {
+      "original": "totally",
+      "translation": "完全"
+    },
+    {
+      "original": "towering",
+      "translation": "高耸的"
+    },
+    {
+      "original": "toy",
+      "translation": "玩具"
+    },
+    {
+      "original": "trembling",
+      "translation": "颤抖的"
+    },
+    {
+      "original": "tremendous",
+      "translation": "硕大无比的"
+    },
+    {
+      "original": "tremendously",
+      "translation": "极其"
+    },
+    {
+      "original": "triple",
+      "translation": "三颗"
+    },
+    {
+      "original": "truly",
+      "translation": "真正地"
+    },
+    {
+      "original": "tubular",
+      "translation": "管状的"
+    },
+    {
+      "original": "tumescent",
+      "translation": "肿胀勃起的"
+    },
+    {
+      "original": "turgid",
+      "translation": "肿胀勃起的"
+    },
+    {
+      "original": "twat",
+      "translation": "阴穴"
+    },
+    {
+      "original": "twisted",
+      "translation": "扭曲的"
+    },
+    {
+      "original": "twisting",
+      "translation": "扭动的"
+    },
+    {
+      "original": "two",
+      "translation": "两"
+    },
+    {
+      "original": "udder",
+      "translation": "乳房"
+    },
+    {
+      "original": "ultra",
+      "translation": "超级"
+    },
+    {
+      "original": "ultraporn",
+      "translation": "超色情的"
+    },
+    {
+      "original": "ultrapornstar",
+      "translation": "超级色情明星般的"
+    },
+    {
+      "original": "undeniably",
+      "translation": "无疑地"
+    },
+    {
+      "original": "undulating",
+      "translation": "起伏的"
+    },
+    {
+      "original": "universe",
+      "translation": "宇宙"
+    },
+    {
+      "original": "unnaturally",
+      "translation": "反常地"
+    },
+    {
+      "original": "unremarkable",
+      "translation": "平平无奇的"
+    },
+    {
+      "original": "unspoiled",
+      "translation": "未经染指的"
+    },
+    {
+      "original": "unused",
+      "translation": "未使用的"
+    },
+    {
+      "original": "unwieldy",
+      "translation": "笨重的"
+    },
+    {
+      "original": "vagina",
+      "translation": "阴道"
+    },
+    {
+      "original": "vanae",
+      "translation": "瓦奈"
+    },
+    {
+      "original": "vehicle",
+      "translation": "载具"
+    },
+    {
+      "original": "vein",
+      "translation": "血管"
+    },
+    {
+      "original": "veiny",
+      "translation": "青筋凸起的"
+    },
+    {
+      "original": "venom",
+      "translation": "毒液"
+    },
+    {
+      "original": "venomous",
+      "translation": "有毒的"
+    },
+    {
+      "original": "very",
+      "translation": "非常"
+    },
+    {
+      "original": "vine",
+      "translation": "藤蔓"
+    },
+    {
+      "original": "virgin",
+      "translation": "处女般的"
+    },
+    {
+      "original": "virginal",
+      "translation": "未经人事的"
+    },
+    {
+      "original": "voluminous",
+      "translation": "丰硕的"
+    },
+    {
+      "original": "voluptuous",
+      "translation": "丰腴的"
+    },
+    {
+      "original": "vulpine",
+      "translation": "狐型"
+    },
+    {
+      "original": "waifish",
+      "translation": "纤弱的"
+    },
+    {
+      "original": "wasp",
+      "translation": "黄蜂"
+    },
+    {
+      "original": "waspish",
+      "translation": "黄蜂型"
+    },
+    {
+      "original": "watering",
+      "translation": "使人垂涎的"
+    },
+    {
+      "original": "well",
+      "translation": "充分地"
+    },
+    {
+      "original": "wet",
+      "translation": "湿润的"
+    },
+    {
+      "original": "whorish",
+      "translation": "淫荡的"
+    },
+    {
+      "original": "wide",
+      "translation": "宽大的"
+    },
+    {
+      "original": "wiggle",
+      "translation": "扭动"
+    },
+    {
+      "original": "wiggling",
+      "translation": "不断扭动的"
+    },
+    {
+      "original": "wiggly",
+      "translation": "扭动的"
+    },
+    {
+      "original": "wobbly",
+      "translation": "摇晃"
+    },
+    {
+      "original": "wrapped",
+      "translation": "包裹的"
+    },
+    {
+      "original": "wrench",
+      "translation": "扳手"
+    },
+    {
+      "original": "wriggle",
+      "translation": "扭动的"
+    },
+    {
+      "original": "wriggling",
+      "translation": "扭动的"
+    },
+    {
+      "original": "writhing",
+      "translation": "蠕动的"
+    },
+    {
+      "original": "wyrm",
+      "translation": "龙型"
+    },
+    {
+      "original": "xeno",
+      "translation": "异星的"
+    },
+    {
+      "original": "yawning",
+      "translation": "大张的"
+    },
+    {
+      "original": "yet",
+      "translation": "却"
+    },
+    {
+      "original": "ying",
+      "translation": "英格莱特型"
+    },
+    {
+      "original": "yinglet",
+      "translation": "英格莱特型"
+    },
+    {
+      "original": "yummy",
+      "translation": "美味的"
+    },
+    {
+      "original": "zil",
+      "translation": "兹尔型"
+    }
+  ],
+  "descriptorCompounds": [
+    {
+      "original": "‘nuki",
+      "translation": "努基型"
+    },
+    {
+      "original": "‘O’-shaped",
+      "translation": "O形的"
+    },
+    {
+      "original": "airplane-catching",
+      "translation": "能挂住飞机的"
+    },
+    {
+      "original": "animalistic cat",
+      "translation": "兽形猫科的"
+    },
+    {
+      "original": "animalistic lion",
+      "translation": "兽形狮类的"
+    },
+    {
+      "original": "aphrodisiac-laced",
+      "translation": "充满催情成分的"
+    },
+    {
+      "original": "arm-sized",
+      "translation": "手臂大小的"
+    },
+    {
+      "original": "artificially-enhanced",
+      "translation": "人工强化的"
+    },
+    {
+      "original": "awe-inspiring",
+      "translation": "令人敬畏的"
+    },
+    {
+      "original": "balloon",
+      "translation": "气球般的乳房"
+    },
+    {
+      "original": "bear-like",
+      "translation": "熊般的"
+    },
+    {
+      "original": "bee-stung",
+      "translation": "蜂蜇般肿胀的"
+    },
+    {
+      "original": "behemoth fuck-hole",
+      "translation": "巨兽般的肉穴"
+    },
+    {
+      "original": "behemoth fuck-stick",
+      "translation": "巨兽般的肉棒"
+    },
+    {
+      "original": "big-but-fit",
+      "translation": "硕大但健美的"
+    },
+    {
+      "original": "big-but-tight",
+      "translation": "硕大但紧实的"
+    },
+    {
+      "original": "big-cat",
+      "translation": "大型猫科的"
+    },
+    {
+      "original": "big, burly",
+      "translation": "硕大而壮实的"
+    },
+    {
+      "original": "big, muscular",
+      "translation": "硕大而肌肉发达的"
+    },
+    {
+      "original": "big, muscular chest",
+      "translation": "硕大而肌肉发达的胸膛"
+    },
+    {
+      "original": "big, slappable",
+      "translation": "硕大而适合拍打的"
+    },
+    {
+      "original": "blunt-tipped",
+      "translation": "钝头的"
+    },
+    {
+      "original": "body-dominating",
+      "translation": "大得压过身体的"
+    },
+    {
+      "original": "bolt-on",
+      "translation": "假体隆起的"
+    },
+    {
+      "original": "boob-mouth",
+      "translation": "乳房上的小嘴"
+    },
+    {
+      "original": "brightly-colored",
+      "translation": "色彩鲜艳的"
+    },
+    {
+      "original": "bristle-covered",
+      "translation": "覆满硬毛的"
+    },
+    {
+      "original": "broad, cuddly",
+      "translation": "宽阔而柔软可爱的"
+    },
+    {
+      "original": "broad, cuddly chest",
+      "translation": "宽阔而柔软可爱的胸膛"
+    },
+    {
+      "original": "brush-coated",
+      "translation": "覆满硬毛的"
+    },
+    {
+      "original": "bus-length",
+      "translation": "巴士般长的"
+    },
+    {
+      "original": "bus-sized",
+      "translation": "巴士大小的"
+    },
+    {
+      "original": "car-sized",
+      "translation": "汽车大小的"
+    },
+    {
+      "original": "cilia-filled",
+      "translation": "布满纤毛的"
+    },
+    {
+      "original": "cilia-lined",
+      "translation": "排列着纤毛的"
+    },
+    {
+      "original": "cilia-ringed",
+      "translation": "纤毛环绕的"
+    },
+    {
+      "original": "cilla-filled",
+      "translation": "布满纤毛的"
+    },
+    {
+      "original": "cilla-lined",
+      "translation": "排列着纤毛的"
+    },
+    {
+      "original": "cloud-licking",
+      "translation": "高耸入云的"
+    },
+    {
+      "original": "clydesdale-sized",
+      "translation": "克莱兹代尔马大小的"
+    },
+    {
+      "original": "cock-concealing",
+      "translation": "足以藏住阴茎的"
+    },
+    {
+      "original": "cock-hungry",
+      "translation": "渴求阴茎的"
+    },
+    {
+      "original": "cock-pillow",
+      "translation": "含肉软枕"
+    },
+    {
+      "original": "cock-sucker",
+      "translation": "吸精小嘴"
+    },
+    {
+      "original": "colossal yet toned",
+      "translation": "庞大却紧实有型的"
+    },
+    {
+      "original": "colossal, well-defined",
+      "translation": "庞大而轮廓分明的"
+    },
+    {
+      "original": "completely cavernous",
+      "translation": "宽大如洞穴的"
+    },
+    {
+      "original": "compressed-together",
+      "translation": "紧紧挤在一起的"
+    },
+    {
+      "original": "copious ass-flesh",
+      "translation": "丰厚的臀肉"
+    },
+    {
+      "original": "copious, fleshy ass cheeks",
+      "translation": "丰厚肉感的臀瓣"
+    },
+    {
+      "original": "corkscrew-shaped",
+      "translation": "螺旋状的"
+    },
+    {
+      "original": "couch-length",
+      "translation": "沙发般长的"
+    },
+    {
+      "original": "crotch-consuming",
+      "translation": "大得遮住胯部的"
+    },
+    {
+      "original": "cucumber-sized",
+      "translation": "黄瓜大小的"
+    },
+    {
+      "original": "cum-engorged",
+      "translation": "精液充盈的"
+    },
+    {
+      "original": "cushy-looking",
+      "translation": "看起来柔软丰厚的"
+    },
+    {
+      "original": "dainty yet soft",
+      "translation": "小巧而柔软的"
+    },
+    {
+      "original": "deer-like",
+      "translation": "鹿型的"
+    },
+    {
+      "original": "delicious-looking",
+      "translation": "看起来诱人的"
+    },
+    {
+      "original": "dewy-petaled flower",
+      "translation": "沾着露珠的花瓣状"
+    },
+    {
+      "original": "dick-hiding",
+      "translation": "足以藏住阴茎的"
+    },
+    {
+      "original": "dick-pillow",
+      "translation": "含肉软枕"
+    },
+    {
+      "original": "dick-sucker",
+      "translation": "吸精小嘴"
+    },
+    {
+      "original": "distractingly distended",
+      "translation": "胀大得令人分心的"
+    },
+    {
+      "original": "double-crowned",
+      "translation": "双冠的"
+    },
+    {
+      "original": "dragon-like",
+      "translation": "龙型的"
+    },
+    {
+      "original": "ebony-coated",
+      "translation": "覆着乌黑色泽的"
+    },
+    {
+      "original": "egg-layer",
+      "translation": "产卵阳具"
+    },
+    {
+      "original": "egg-organ",
+      "translation": "产卵器"
+    },
+    {
+      "original": "egg-shaft",
+      "translation": "产卵阴茎"
+    },
+    {
+      "original": "elastically yawning",
+      "translation": "弹性十足而大张的"
+    },
+    {
+      "original": "excessively agape",
+      "translation": "张得过大的"
+    },
+    {
+      "original": "excessively padded",
+      "translation": "肉垫厚得过分的"
+    },
+    {
+      "original": "expansive, jiggling",
+      "translation": "宽大而摇晃的"
+    },
+    {
+      "original": "expansive, jiggling ass cheeks",
+      "translation": "宽大而摇晃的臀瓣"
+    },
+    {
+      "original": "expansive, muscled",
+      "translation": "宽大而肌肉紧实的"
+    },
+    {
+      "original": "exquisitely large",
+      "translation": "精美而硕大的"
+    },
+    {
+      "original": "exquisitely over-sized",
+      "translation": "精美而硕大的"
+    },
+    {
+      "original": "extra-knotty",
+      "translation": "肉结格外突出的"
+    },
+    {
+      "original": "eye-pleasing",
+      "translation": "赏心悦目的"
+    },
+    {
+      "original": "fair-sized",
+      "translation": "大小适中的"
+    },
+    {
+      "original": "feeler-filled",
+      "translation": "布满触须的"
+    },
+    {
+      "original": "feeler-lined",
+      "translation": "排列着触须的"
+    },
+    {
+      "original": "finned, tubular",
+      "translation": "带鳍的管状"
+    },
+    {
+      "original": "flaring, broodmother-sized",
+      "translation": "外扩如育母般硕大的"
+    },
+    {
+      "original": "flaring, cow-like",
+      "translation": "外扩而如母牛般丰宽的"
+    },
+    {
+      "original": "flaring, inhumanly-wide",
+      "translation": "外扩且宽得不像人的"
+    },
+    {
+      "original": "flat-tipped",
+      "translation": "扁平头的"
+    },
+    {
+      "original": "flat, girly",
+      "translation": "平坦而女性化的"
+    },
+    {
+      "original": "flat, girly chest",
+      "translation": "平坦而女性化的胸膛"
+    },
+    {
+      "original": "fleshy, manly",
+      "translation": "肉感而男性化的"
+    },
+    {
+      "original": "fleshy, manly chest",
+      "translation": "肉感而男性化的胸膛"
+    },
+    {
+      "original": "floor-dragging",
+      "translation": "拖到地面的"
+    },
+    {
+      "original": "floor-polishing",
+      "translation": "能擦亮地板的"
+    },
+    {
+      "original": "flower-shaped",
+      "translation": "花朵状的"
+    },
+    {
+      "original": "forearm-length",
+      "translation": "前臂般长的"
+    },
+    {
+      "original": "foreskin-covered",
+      "translation": "覆有包皮的"
+    },
+    {
+      "original": "foreskin-sheathed",
+      "translation": "包皮包覆的"
+    },
+    {
+      "original": "fronded flower",
+      "translation": "带叶状突起的花形"
+    },
+    {
+      "original": "fuck-hole",
+      "translation": "肉穴"
+    },
+    {
+      "original": "fuck-hungry",
+      "translation": "饥渴难耐的"
+    },
+    {
+      "original": "fuck-pillow",
+      "translation": "肉欲软枕"
+    },
+    {
+      "original": "galaxy-swallowing",
+      "translation": "足以吞没银河的"
+    },
+    {
+      "original": "game-breaking",
+      "translation": "突破常理的"
+    },
+    {
+      "original": "generously gargantuan",
+      "translation": "极其庞大的"
+    },
+    {
+      "original": "generously padded",
+      "translation": "肉垫丰厚的"
+    },
+    {
+      "original": "generously-proportioned",
+      "translation": "比例十分匀称的"
+    },
+    {
+      "original": "gigantic, rippling",
+      "translation": "巨大而波浪般起伏的"
+    },
+    {
+      "original": "glossy bird",
+      "translation": "有光泽的鸟型"
+    },
+    {
+      "original": "Godzilla-tier",
+      "translation": "哥斯拉级的"
+    },
+    {
+      "original": "gorgeously gigantic",
+      "translation": "华美而巨大的"
+    },
+    {
+      "original": "gravity defying",
+      "translation": "违反重力的"
+    },
+    {
+      "original": "greatly padded",
+      "translation": "肉垫十分丰厚的"
+    },
+    {
+      "original": "ground-dragging",
+      "translation": "拖到地面的"
+    },
+    {
+      "original": "hall-length",
+      "translation": "大厅般长的"
+    },
+    {
+      "original": "hallway-clearing",
+      "translation": "大到能清空走廊的"
+    },
+    {
+      "original": "heart-framed",
+      "translation": "心形轮廓的"
+    },
+    {
+      "original": "heart-shaped",
+      "translation": "心形的"
+    },
+    {
+      "original": "hideously swollen and oversized",
+      "translation": "骇人地肿胀且大得过头的"
+    },
+    {
+      "original": "high-profile",
+      "translation": "高挺显眼的"
+    },
+    {
+      "original": "honey-engorged",
+      "translation": "蜂蜜充盈的"
+    },
+    {
+      "original": "honey-stuffed",
+      "translation": "塞满蜂蜜的"
+    },
+    {
+      "original": "honey-swollen",
+      "translation": "蜂蜜胀满的"
+    },
+    {
+      "original": "horse-like",
+      "translation": "马型的"
+    },
+    {
+      "original": "house-crushing",
+      "translation": "足以压垮房屋的"
+    },
+    {
+      "original": "huge, plump",
+      "translation": "巨大而丰满的"
+    },
+    {
+      "original": "human-like",
+      "translation": "人形的"
+    },
+    {
+      "original": "hyper-engorged",
+      "translation": "极度充血肿胀的"
+    },
+    {
+      "original": "hyper-sensitive",
+      "translation": "极度敏感的"
+    },
+    {
+      "original": "hyper-sized",
+      "translation": "超巨型的"
+    },
+    {
+      "original": "immaculately lubricated",
+      "translation": "润滑得恰到好处的"
+    },
+    {
+      "original": "immensely swollen",
+      "translation": "肿胀得惊人的"
+    },
+    {
+      "original": "impossibly large",
+      "translation": "大得难以置信的"
+    },
+    {
+      "original": "impossibly lengthy",
+      "translation": "长得难以置信的"
+    },
+    {
+      "original": "impossibly long",
+      "translation": "长得难以置信的"
+    },
+    {
+      "original": "impossibly voluminous",
+      "translation": "丰满得难以置信的"
+    },
+    {
+      "original": "incredibly waspish, broodmother-sized",
+      "translation": "极具蜂族特征、如育母般硕大的"
+    },
+    {
+      "original": "incredibly waspish, cow-like",
+      "translation": "极具蜂腰特征、又如母牛般丰宽的"
+    },
+    {
+      "original": "incredibly waspish, inhumanly-wide",
+      "translation": "极具蜂腰特征、宽得不像人的"
+    },
+    {
+      "original": "insectile ovi",
+      "translation": "昆虫型产卵"
+    },
+    {
+      "original": "jewelry-covered",
+      "translation": "饰满珠宝的"
+    },
+    {
+      "original": "jewelry-decorated",
+      "translation": "珠宝点缀的"
+    },
+    {
+      "original": "jewelry-encased",
+      "translation": "珠宝包覆的"
+    },
+    {
+      "original": "jewelry-ringed",
+      "translation": "珠宝环绕的"
+    },
+    {
+      "original": "jiggling expanse of ass",
+      "translation": "宽大而摇晃的臀部"
+    },
+    {
+      "original": "kaiju fuck-hole",
+      "translation": "怪兽般的肉穴"
+    },
+    {
+      "original": "kaiju fuck-stick",
+      "translation": "怪兽般的肉棒"
+    },
+    {
+      "original": "knee-length",
+      "translation": "齐膝长的"
+    },
+    {
+      "original": "knot-lined",
+      "translation": "布满肉结的"
+    },
+    {
+      "original": "korg-style",
+      "translation": "科尔贡式的"
+    },
+    {
+      "original": "kui-tan",
+      "translation": "奎坦"
+    },
+    {
+      "original": "lactation-engorged",
+      "translation": "因泌乳而胀大的"
+    },
+    {
+      "original": "lactation-slicked",
+      "translation": "沾满乳汁的"
+    },
+    {
+      "original": "lactation-swollen",
+      "translation": "因泌乳而肿胀的"
+    },
+    {
+      "original": "lady-cock",
+      "translation": "女性化的阴茎"
+    },
+    {
+      "original": "latex-lined",
+      "translation": "衬有乳胶的"
+    },
+    {
+      "original": "libido-drunk",
+      "translation": "因性欲而鼓胀的"
+    },
+    {
+      "original": "licker-lined",
+      "translation": "排列着舔舐器的"
+    },
+    {
+      "original": "lip-nipple",
+      "translation": "唇形乳头"
+    },
+    {
+      "original": "liptastic",
+      "translation": "诱人双唇般的"
+    },
+    {
+      "original": "lizan-like",
+      "translation": "蜥蜴型的"
+    },
+    {
+      "original": "long, tentacle nipple",
+      "translation": "修长的触手状乳头"
+    },
+    {
+      "original": "lube-drooling",
+      "translation": "润滑液淋漓的"
+    },
+    {
+      "original": "lube-flooding",
+      "translation": "润滑液泛滥的"
+    },
+    {
+      "original": "lust-swollen",
+      "translation": "因欲望而胀大的"
+    },
+    {
+      "original": "mammoth-sized",
+      "translation": "猛犸般巨大的"
+    },
+    {
+      "original": "manhole cover-sized",
+      "translation": "人孔盖大小的"
+    },
+    {
+      "original": "manly, rippling",
+      "translation": "男性化且肌肉起伏的"
+    },
+    {
+      "original": "manly, rippling chest",
+      "translation": "男性化且肌肉起伏的胸膛"
+    },
+    {
+      "original": "mansion-filling",
+      "translation": "足以塞满豪宅的"
+    },
+    {
+      "original": "mastiff-sized",
+      "translation": "獒犬大小的"
+    },
+    {
+      "original": "mega-sized",
+      "translation": "超巨型的"
+    },
+    {
+      "original": "milk-bloated",
+      "translation": "乳汁鼓胀的"
+    },
+    {
+      "original": "milk-engorged",
+      "translation": "乳汁充盈的"
+    },
+    {
+      "original": "milk-jug",
+      "translation": "奶壶般的乳房"
+    },
+    {
+      "original": "milk-leaking",
+      "translation": "渗着乳汁的"
+    },
+    {
+      "original": "milk-packed",
+      "translation": "塞满乳汁的"
+    },
+    {
+      "original": "milk-seeping",
+      "translation": "渗着乳汁的"
+    },
+    {
+      "original": "milk-stuffed",
+      "translation": "塞满乳汁的"
+    },
+    {
+      "original": "milk-swollen",
+      "translation": "乳汁胀满的"
+    },
+    {
+      "original": "milk-tank",
+      "translation": "储奶罐般的乳房"
+    },
+    {
+      "original": "milker",
+      "translation": "泌乳乳房"
+    },
+    {
+      "original": "mimbrane-enhanced",
+      "translation": "经拟态膜强化的"
+    },
+    {
+      "original": "mimbrane-padded",
+      "translation": "经拟态膜增厚的"
+    },
+    {
+      "original": "misplaced mouth",
+      "translation": "长错位置的嘴"
+    },
+    {
+      "original": "monumentally long",
+      "translation": "极其修长的"
+    },
+    {
+      "original": "monumentally plump",
+      "translation": "丰满得惊人的"
+    },
+    {
+      "original": "moose-like",
+      "translation": "驼鹿型的"
+    },
+    {
+      "original": "mouth-like",
+      "translation": "嘴状的"
+    },
+    {
+      "original": "mouth-watering",
+      "translation": "令人垂涎的"
+    },
+    {
+      "original": "movement-impairing",
+      "translation": "妨碍行动的"
+    },
+    {
+      "original": "muscly handful of ass",
+      "translation": "一手可握、肌肉紧实的臀部"
+    },
+    {
+      "original": "naleen-morphed",
+      "translation": "纳林化的"
+    },
+    {
+      "original": "narrow-tipped",
+      "translation": "窄头的"
+    },
+    {
+      "original": "nub-covered",
+      "translation": "布满凸粒的"
+    },
+    {
+      "original": "nub-ringed",
+      "translation": "凸粒环绕的"
+    },
+    {
+      "original": "obscenely swollen",
+      "translation": "淫秽地胀起的"
+    },
+    {
+      "original": "overflowingly massive",
+      "translation": "硕大而满溢的"
+    },
+    {
+      "original": "overly imposing",
+      "translation": "庞大得过分的"
+    },
+    {
+      "original": "ovi-cock",
+      "translation": "产卵阴茎"
+    },
+    {
+      "original": "ovi-dick",
+      "translation": "产卵阴茎"
+    },
+    {
+      "original": "ovi-dong",
+      "translation": "产卵阴茎"
+    },
+    {
+      "original": "ovi-member",
+      "translation": "产卵阳具"
+    },
+    {
+      "original": "pant-bulging",
+      "translation": "撑得裤裆鼓起的"
+    },
+    {
+      "original": "pant-ripping",
+      "translation": "足以撑裂裤子的"
+    },
+    {
+      "original": "panty-destroying",
+      "translation": "足以撑破内裤的"
+    },
+    {
+      "original": "perfectly pouty",
+      "translation": "噘得恰到好处的"
+    },
+    {
+      "original": "perfectly rounded",
+      "translation": "圆润完美的"
+    },
+    {
+      "original": "person-sized",
+      "translation": "人体大小的"
+    },
+    {
+      "original": "pheromone-laden",
+      "translation": "充满信息素的"
+    },
+    {
+      "original": "planet-engulfing",
+      "translation": "足以吞没行星的"
+    },
+    {
+      "original": "plant-like",
+      "translation": "植物型的"
+    },
+    {
+      "original": "pleasantly squeezed",
+      "translation": "恰到好处地挤在一起的"
+    },
+    {
+      "original": "pleasure-pillow",
+      "translation": "销魂软枕"
+    },
+    {
+      "original": "pony-sized",
+      "translation": "小马大小的"
+    },
+    {
+      "original": "pornstar-sized",
+      "translation": "色情明星级的"
+    },
+    {
+      "original": "positively hyper-sized",
+      "translation": "绝对超巨型的"
+    },
+    {
+      "original": "practically sloshing",
+      "translation": "满得几乎晃荡的"
+    },
+    {
+      "original": "pre-beading",
+      "translation": "凝着先液珠的"
+    },
+    {
+      "original": "pre-dribbling",
+      "translation": "滴淌先液的"
+    },
+    {
+      "original": "pre-drooling",
+      "translation": "先液淋漓的"
+    },
+    {
+      "original": "pre-gushing",
+      "translation": "喷涌先液的"
+    },
+    {
+      "original": "pre-leaking",
+      "translation": "渗着先液的"
+    },
+    {
+      "original": "pre-oozing",
+      "translation": "渗着先液的"
+    },
+    {
+      "original": "pre-slicked",
+      "translation": "沾满先液的"
+    },
+    {
+      "original": "pre-soaked",
+      "translation": "被先液浸透的"
+    },
+    {
+      "original": "precum-oozing",
+      "translation": "渗着先液的"
+    },
+    {
+      "original": "preposterously fat",
+      "translation": "肥厚得离谱的"
+    },
+    {
+      "original": "pump-enhanced",
+      "translation": "经泵注强化的"
+    },
+    {
+      "original": "pump-fattened",
+      "translation": "经泵注增厚的"
+    },
+    {
+      "original": "pure and unspoiled",
+      "translation": "纯洁且未经染指的"
+    },
+    {
+      "original": "ridge-lined",
+      "translation": "布满棱脊的"
+    },
+    {
+      "original": "ridiculously fat",
+      "translation": "肥厚得离谱的"
+    },
+    {
+      "original": "ridiculously massive",
+      "translation": "大得离谱的"
+    },
+    {
+      "original": "ridiculously perky",
+      "translation": "挺翘得离谱的"
+    },
+    {
+      "original": "room-dominating",
+      "translation": "霸占整间房的"
+    },
+    {
+      "original": "room-filling",
+      "translation": "足以塞满房间的"
+    },
+    {
+      "original": "room-sized",
+      "translation": "房间大小的"
+    },
+    {
+      "original": "rubber-lined",
+      "translation": "衬有橡胶的"
+    },
+    {
+      "original": "rubber-painted",
+      "translation": "涂覆橡胶的"
+    },
+    {
+      "original": "scylla-tier",
+      "translation": "斯库拉级的"
+    },
+    {
+      "original": "seam-bursting",
+      "translation": "撑得接缝欲裂的"
+    },
+    {
+      "original": "seam-destroying",
+      "translation": "足以撑裂接缝的"
+    },
+    {
+      "original": "seam-shredding",
+      "translation": "足以撕裂接缝的"
+    },
+    {
+      "original": "seam-straining",
+      "translation": "撑得接缝紧绷的"
+    },
+    {
+      "original": "self-lubricating",
+      "translation": "自润滑的"
+    },
+    {
+      "original": "shaft-shrouding",
+      "translation": "足以遮住阴茎的"
+    },
+    {
+      "original": "shark-like",
+      "translation": "鲨鱼型的"
+    },
+    {
+      "original": "ship-length",
+      "translation": "飞船般长的"
+    },
+    {
+      "original": "ship-sized",
+      "translation": "飞船大小的"
+    },
+    {
+      "original": "shrink-wrapped",
+      "translation": "紧裹的"
+    },
+    {
+      "original": "sky-scraping",
+      "translation": "高耸入云的"
+    },
+    {
+      "original": "slender insect",
+      "translation": "纤细的昆虫型"
+    },
+    {
+      "original": "slime-drooling",
+      "translation": "黏液淋漓的"
+    },
+    {
+      "original": "slime-slick",
+      "translation": "沾满黏液而滑腻的"
+    },
+    {
+      "original": "slime-spilling",
+      "translation": "黏液四溢的"
+    },
+    {
+      "original": "smartly dressed",
+      "translation": "打扮得体的"
+    },
+    {
+      "original": "smooth wasp",
+      "translation": "光滑的黄蜂型"
+    },
+    {
+      "original": "smooth, featureless",
+      "translation": "光滑而无明显特征的"
+    },
+    {
+      "original": "smooth, featureless chest",
+      "translation": "光滑而无明显特征的胸膛"
+    },
+    {
+      "original": "snake-like",
+      "translation": "蛇型的"
+    },
+    {
+      "original": "sock-sheathed",
+      "translation": "套着阴茎套的"
+    },
+    {
+      "original": "sock-shrouded",
+      "translation": "套着阴茎套的"
+    },
+    {
+      "original": "soft-barbed",
+      "translation": "带柔软倒钩的"
+    },
+    {
+      "original": "soft-spined",
+      "translation": "带柔软棘刺的"
+    },
+    {
+      "original": "soft, flat",
+      "translation": "柔软而平坦的"
+    },
+    {
+      "original": "soft, flat chest",
+      "translation": "柔软而平坦的胸膛"
+    },
+    {
+      "original": "soft, plump",
+      "translation": "柔软而丰满的"
+    },
+    {
+      "original": "solar-eclipsing",
+      "translation": "足以遮蔽太阳的"
+    },
+    {
+      "original": "spike-ringed",
+      "translation": "带环状尖刺的"
+    },
+    {
+      "original": "spine-covered",
+      "translation": "覆满棘刺的"
+    },
+    {
+      "original": "spined kitty",
+      "translation": "带棘的猫型"
+    },
+    {
+      "original": "squirming tentacle",
+      "translation": "扭动的触手"
+    },
+    {
+      "original": "squirming vine",
+      "translation": "扭动的藤蔓"
+    },
+    {
+      "original": "stadium-sized",
+      "translation": "竞技场大小的"
+    },
+    {
+      "original": "stinger-based",
+      "translation": "基部带毒刺的"
+    },
+    {
+      "original": "stinger-covered",
+      "translation": "覆满毒刺的"
+    },
+    {
+      "original": "stinger-laden",
+      "translation": "布满毒刺的"
+    },
+    {
+      "original": "stinger-lined",
+      "translation": "排列着毒刺的"
+    },
+    {
+      "original": "stinger-ringed",
+      "translation": "毒刺环绕的"
+    },
+    {
+      "original": "stinger-tipped",
+      "translation": "顶端带毒刺的"
+    },
+    {
+      "original": "strong, tremendously large",
+      "translation": "结实而极其硕大的"
+    },
+    {
+      "original": "sucker-capped",
+      "translation": "顶端带吸盘的"
+    },
+    {
+      "original": "sucker-crowned",
+      "translation": "顶端带吸盘的"
+    },
+    {
+      "original": "sucker-tipped",
+      "translation": "顶端带吸盘的"
+    },
+    {
+      "original": "sucker-topped",
+      "translation": "顶端带吸盘的"
+    },
+    {
+      "original": "sugar-engorged",
+      "translation": "蜜糖充盈的"
+    },
+    {
+      "original": "sugar-laden",
+      "translation": "蜜糖丰沛的"
+    },
+    {
+      "original": "sugar-melon",
+      "translation": "蜜糖乳瓜"
+    },
+    {
+      "original": "sugar-slit",
+      "translation": "蜜糖阴缝"
+    },
+    {
+      "original": "sugar-stuffed",
+      "translation": "塞满蜜糖的"
+    },
+    {
+      "original": "sugar-swollen",
+      "translation": "蜜糖胀满的"
+    },
+    {
+      "original": "suit-encased",
+      "translation": "紧身衣包裹的"
+    },
+    {
+      "original": "super high-profile",
+      "translation": "极为高挺显眼的"
+    },
+    {
+      "original": "super-soft, jiggling",
+      "translation": "极其柔软、颤巍巍的"
+    },
+    {
+      "original": "supple, handful of ass",
+      "translation": "一手可握而柔软有弹性的臀部"
+    },
+    {
+      "original": "suula-like",
+      "translation": "苏拉式的"
+    },
+    {
+      "original": "swollen, pillow-like",
+      "translation": "肿胀而枕头般柔软的"
+    },
+    {
+      "original": "tail-mounted",
+      "translation": "长在尾巴上的"
+    },
+    {
+      "original": "tail-topping",
+      "translation": "长在尾端的"
+    },
+    {
+      "original": "tentacle filled",
+      "translation": "布满触手的"
+    },
+    {
+      "original": "tentacle-filled",
+      "translation": "布满触手的"
+    },
+    {
+      "original": "tentacle-laden",
+      "translation": "布满触手的"
+    },
+    {
+      "original": "tentacle-lined",
+      "translation": "排列着触手的"
+    },
+    {
+      "original": "tentacle-ringed",
+      "translation": "触手环绕的"
+    },
+    {
+      "original": "thick-lipped",
+      "translation": "厚唇的"
+    },
+    {
+      "original": "thick-skinned",
+      "translation": "覆着厚皮的"
+    },
+    {
+      "original": "thong-devouring",
+      "translation": "大得会吞没丁字裤的"
+    },
+    {
+      "original": "three-ringed",
+      "translation": "带三道环纹的"
+    },
+    {
+      "original": "tightly-compressed",
+      "translation": "紧紧挤在一起的"
+    },
+    {
+      "original": "tiny yet soft",
+      "translation": "小巧而柔软的"
+    },
+    {
+      "original": "titanically plump",
+      "translation": "泰坦般丰满的"
+    },
+    {
+      "original": "toy-sized",
+      "translation": "玩具大小的"
+    },
+    {
+      "original": "tremendous, muscled",
+      "translation": "巨大而肌肉紧实的"
+    },
+    {
+      "original": "tremendous, thickly padded",
+      "translation": "巨大而肉垫丰厚的"
+    },
+    {
+      "original": "truly tremendous",
+      "translation": "确实硕大无比的"
+    },
+    {
+      "original": "tubular, finned",
+      "translation": "管状且带鳍的"
+    },
+    {
+      "original": "two-headed",
+      "translation": "双头的"
+    },
+    {
+      "original": "ultra hyper-sized",
+      "translation": "极端超巨型的"
+    },
+    {
+      "original": "ultraporn-banned",
+      "translation": "色情到足以遭禁播的"
+    },
+    {
+      "original": "ultrapornstar-sized",
+      "translation": "超级色情明星级的"
+    },
+    {
+      "original": "universe-distorting",
+      "translation": "足以扭曲宇宙的"
+    },
+    {
+      "original": "universe-shaming",
+      "translation": "大得令宇宙汗颜的"
+    },
+    {
+      "original": "unnaturally large",
+      "translation": "大得反常的"
+    },
+    {
+      "original": "vehicle-length",
+      "translation": "载具般长的"
+    },
+    {
+      "original": "vein-laced",
+      "translation": "血管密布的"
+    },
+    {
+      "original": "very small yet soft",
+      "translation": "非常小巧而柔软的"
+    },
+    {
+      "original": "voluminous, rippling",
+      "translation": "丰满硕大、波浪般起伏的"
+    },
+    {
+      "original": "well-defined",
+      "translation": "轮廓分明的"
+    },
+    {
+      "original": "well-padded",
+      "translation": "肉垫丰厚的"
+    },
+    {
+      "original": "wide, jiggling",
+      "translation": "宽大而摇晃的"
+    },
+    {
+      "original": "wrench-length",
+      "translation": "扳手般长的"
+    },
+    {
+      "original": "ying-",
+      "translation": "英格莱特型"
+    },
+    {
+      "original": "yinglet",
+      "translation": "英格莱特型"
+    },
+    {
+      "original": "yummy-looking",
+      "translation": "看起来美味的"
+    },
+    {
+      "original": "zil-styled",
+      "translation": "兹尔式的"
+    }
+  ],
+  "cnColor": [
+    {
+      "original": "fair",
+      "translation": "白皙"
+    },
+    {
+      "original": "pale",
+      "translation": "苍白"
+    },
+    {
+      "original": "light",
+      "translation": "浅色"
+    },
+    {
+      "original": "tan",
+      "translation": "古铜色"
+    },
+    {
+      "original": "olive",
+      "translation": "橄榄色"
+    },
+    {
+      "original": "dusky",
+      "translation": "黝黑"
+    },
+    {
+      "original": "dark",
+      "translation": "深色"
+    },
+    {
+      "original": "ebony",
+      "translation": "乌木色"
+    },
+    {
+      "original": "sable",
+      "translation": "乌黑色"
+    },
+    {
+      "original": "jet-black",
+      "translation": "漆黑色"
+    },
+    {
+      "original": "black",
+      "translation": "黑色"
+    },
+    {
+      "original": "dark green",
+      "translation": "深绿色"
+    },
+    {
+      "original": "dark yellow",
+      "translation": "深黄色"
+    },
+    {
+      "original": "dull pink",
+      "translation": "暗粉色"
+    },
+    {
+      "original": "pale pink",
+      "translation": "浅粉色"
+    },
+    {
+      "original": "navy blue",
+      "translation": "藏青色"
+    },
+    {
+      "original": "steel gray",
+      "translation": "钢灰色"
+    },
+    {
+      "original": "steel",
+      "translation": "钢铁色"
+    },
+    {
+      "original": "metal",
+      "translation": "金属色"
+    },
+    {
+      "original": "onyx",
+      "translation": "缟玛瑙黑"
+    },
+    {
+      "original": "cerulean",
+      "translation": "蔚蓝色"
+    },
+    {
+      "original": "sapphire",
+      "translation": "蓝宝石色"
+    },
+    {
+      "original": "caramel",
+      "translation": "焦糖色"
+    },
+    {
+      "original": "peach",
+      "translation": "桃色"
+    },
+    {
+      "original": "dark blue",
+      "translation": "深蓝色"
+    },
+    {
+      "original": "NOT SET",
+      "translation": "未设置"
+    },
+    {
+      "original": "amber",
+      "translation": "琥珀色"
+    },
+    {
+      "original": "blue",
+      "translation": "蓝色"
+    },
+    {
+      "original": "bright pink",
+      "translation": "亮粉色"
+    },
+    {
+      "original": "brown",
+      "translation": "棕色"
+    },
+    {
+      "original": "brown-pink",
+      "translation": "棕粉色"
+    },
+    {
+      "original": "bubblegum-pink",
+      "translation": "泡泡糖粉色"
+    },
+    {
+      "original": "chocolate",
+      "translation": "巧克力色"
+    },
+    {
+      "original": "dark brown",
+      "translation": "深棕色"
+    },
+    {
+      "original": "dark gray",
+      "translation": "深灰色"
+    },
+    {
+      "original": "dark pink",
+      "translation": "深粉色"
+    },
+    {
+      "original": "dark purple",
+      "translation": "深紫色"
+    },
+    {
+      "original": "dark red",
+      "translation": "暗红色"
+    },
+    {
+      "original": "dark-red",
+      "translation": "暗红色"
+    },
+    {
+      "original": "deep emerald",
+      "translation": "深翠绿色"
+    },
+    {
+      "original": "gold",
+      "translation": "金色"
+    },
+    {
+      "original": "gray",
+      "translation": "灰色"
+    },
+    {
+      "original": "green",
+      "translation": "绿色"
+    },
+    {
+      "original": "honey",
+      "translation": "蜂蜜色"
+    },
+    {
+      "original": "hot pink",
+      "translation": "艳粉色"
+    },
+    {
+      "original": "indigo",
+      "translation": "靛蓝色"
+    },
+    {
+      "original": "lavender",
+      "translation": "薰衣草色"
+    },
+    {
+      "original": "light blue",
+      "translation": "浅蓝色"
+    },
+    {
+      "original": "light brown",
+      "translation": "浅棕色"
+    },
+    {
+      "original": "light pink",
+      "translation": "浅粉色"
+    },
+    {
+      "original": "lilac",
+      "translation": "丁香紫"
+    },
+    {
+      "original": "maroon",
+      "translation": "栗红色"
+    },
+    {
+      "original": "obsidian",
+      "translation": "黑曜石色"
+    },
+    {
+      "original": "orange",
+      "translation": "橙色"
+    },
+    {
+      "original": "pale purple",
+      "translation": "淡紫色"
+    },
+    {
+      "original": "pink",
+      "translation": "粉色"
+    },
+    {
+      "original": "purple",
+      "translation": "紫色"
+    },
+    {
+      "original": "red",
+      "translation": "红色"
+    },
+    {
+      "original": "silver",
+      "translation": "银色"
+    },
+    {
+      "original": "transparent",
+      "translation": "透明"
+    },
+    {
+      "original": "violet",
+      "translation": "紫罗兰色"
+    },
+    {
+      "original": "white",
+      "translation": "白色"
+    },
+    {
+      "original": "yellow",
+      "translation": "黄色"
+    }
+  ],
+  "cnSkin": [
+    {
+      "original": "latex skin",
+      "translation": "乳胶皮肤"
+    },
+    {
+      "original": "gooey skin",
+      "translation": "胶质皮肤"
+    },
+    {
+      "original": "skin",
+      "translation": "皮肤"
+    },
+    {
+      "original": "fur",
+      "translation": "毛发"
+    },
+    {
+      "original": "scales",
+      "translation": "鳞片"
+    },
+    {
+      "original": "scale",
+      "translation": "鳞片"
+    },
+    {
+      "original": "feathers",
+      "translation": "羽毛"
+    },
+    {
+      "original": "feather",
+      "translation": "羽毛"
+    },
+    {
+      "original": "chitin",
+      "translation": "甲壳"
+    }
+  ],
+  "cnCup": [
+    {
+      "original": "big",
+      "translation": "大号"
+    },
+    {
+      "original": "large",
+      "translation": "大号"
+    },
+    {
+      "original": "huge",
+      "translation": "巨型"
+    },
+    {
+      "original": "massive",
+      "translation": "巨型"
+    }
+  ],
+  "cnItemRarity": [
+    {
+      "original": "Common",
+      "translation": "普通"
+    },
+    {
+      "original": "Rare",
+      "translation": "稀有"
+    },
+    {
+      "original": "Custom",
+      "translation": "定制"
+    }
+  ],
+  "cnStatLabel": [
+    {
+      "original": "LEVEL",
+      "translation": "等级"
+    },
+    {
+      "original": "XP",
+      "translation": "经验"
+    },
+    {
+      "original": "CREDITS",
+      "translation": "信用点"
+    },
+    {
+      "original": "DOGECOINS",
+      "translation": "狗狗币"
+    },
+    {
+      "original": "SHIELDS",
+      "translation": "护盾"
+    },
+    {
+      "original": "SHIELD",
+      "translation": "护盾"
+    },
+    {
+      "original": "HEALTH",
+      "translation": "生命"
+    },
+    {
+      "original": "HP",
+      "translation": "生命"
+    },
+    {
+      "original": "ARMOR",
+      "translation": "护甲"
+    },
+    {
+      "original": "LUST",
+      "translation": "欲望"
+    },
+    {
+      "original": "ENERGY",
+      "translation": "能量"
+    },
+    {
+      "original": "Physique",
+      "translation": "体质"
+    },
+    {
+      "original": "Reflexes",
+      "translation": "反应"
+    },
+    {
+      "original": "Aim",
+      "translation": "瞄准"
+    },
+    {
+      "original": "Intelligence",
+      "translation": "智力"
+    },
+    {
+      "original": "Willpower",
+      "translation": "意志力"
+    }
+  ],
+  "cnStatTooltip": [
+    {
+      "original": "raw",
+      "translation": "基础"
+    },
+    {
+      "original": "mod",
+      "translation": "修正"
+    },
+    {
+      "original": "min",
+      "translation": "最小"
+    },
+    {
+      "original": "cur",
+      "translation": "当前"
+    },
+    {
+      "original": "max",
+      "translation": "最大"
+    }
+  ],
+  "cnLightsState": [
+    {
+      "original": "Lights On",
+      "translation": "灯均开启"
+    },
+    {
+      "original": "Lights Off",
+      "translation": "灯均关闭"
+    }
+  ],
+  "cnRaceCute": [
+    {
+      "original": "furry",
+      "translation": "毛兽"
+    },
+    {
+      "original": "scaly",
+      "translation": "鳞族"
+    },
+    {
+      "original": "goo",
+      "translation": "胶质体"
+    },
+    {
+      "original": "sexdoll",
+      "translation": "性爱娃娃"
+    },
+    {
+      "original": "bull",
+      "translation": "公牛"
+    },
+    {
+      "original": "cow",
+      "translation": "母牛"
+    },
+    {
+      "original": "puppy",
+      "translation": "小狗"
+    },
+    {
+      "original": "bitch",
+      "translation": "母狗"
+    },
+    {
+      "original": "dog",
+      "translation": "狗"
+    },
+    {
+      "original": "fox",
+      "translation": "狐狸"
+    },
+    {
+      "original": "vixen",
+      "translation": "雌狐"
+    },
+    {
+      "original": "bun",
+      "translation": "小兔"
+    },
+    {
+      "original": "bunny",
+      "translation": "小兔"
+    },
+    {
+      "original": "rabbit",
+      "translation": "兔子"
+    },
+    {
+      "original": "wolf",
+      "translation": "狼"
+    },
+    {
+      "original": "kitty",
+      "translation": "小猫"
+    },
+    {
+      "original": "pussy",
+      "translation": "猫咪"
+    },
+    {
+      "original": "cat",
+      "translation": "猫"
+    },
+    {
+      "original": "bird",
+      "translation": "鸟"
+    },
+    {
+      "original": "lamb",
+      "translation": "小羊"
+    },
+    {
+      "original": "ram",
+      "translation": "公羊"
+    },
+    {
+      "original": "sheep",
+      "translation": "绵羊"
+    },
+    {
+      "original": "daisy",
+      "translation": "小雏菊"
+    },
+    {
+      "original": "plant",
+      "translation": "植物人"
+    },
+    {
+      "original": "flower",
+      "translation": "花朵"
+    },
+    {
+      "original": "panda",
+      "translation": "熊猫"
+    },
+    {
+      "original": "goblin",
+      "translation": "哥布林"
+    },
+    {
+      "original": "moth",
+      "translation": "飞蛾"
+    },
+    {
+      "original": "lizard",
+      "translation": "蜥蜴"
+    },
+    {
+      "original": "space heater",
+      "translation": "太空暖炉"
+    },
+    {
+      "original": "dino",
+      "translation": "恐龙"
+    },
+    {
+      "original": "scav",
+      "translation": "拾荒者"
+    },
+    {
+      "original": "kui-taur",
+      "translation": "奎坦牛兽"
+    },
+    {
+      "original": "korg-taur",
+      "translation": "科尔贡牛兽"
+    }
+  ],
+  "cnVirginityPart": [
+    {
+      "original": "anal",
+      "translation": "肛门"
+    },
+    {
+      "original": "vaginal",
+      "translation": "阴道"
+    },
+    {
+      "original": "cock",
+      "translation": "阴茎"
+    }
+  ],
+  "cnLocation": [
+    {
+      "original": "Kalas",
+      "translation": "卡拉斯"
+    },
+    {
+      "original": "Deep Space",
+      "translation": "深空"
+    },
+    {
+      "original": "Unknown",
+      "translation": "未知"
+    },
+    {
+      "original": "Captain’s Quarters",
+      "translation": "船长室"
+    },
+    {
+      "original": "Captain's Quarters",
+      "translation": "船长室"
+    },
+    {
+      "original": "Merchant’s Thoroughfare",
+      "translation": "商贸大道"
+    },
+    {
+      "original": "Merchant's Thoroughfare",
+      "translation": "商贸大道"
+    },
+    {
+      "original": "Merchant Deck",
+      "translation": "商贸甲板"
+    },
+    {
+      "original": "Jungle Edge",
+      "translation": "丛林边缘"
+    }
+  ]
+}

@@ -904,16 +904,16 @@
                           pc.changeLust(50),
                           processTime(10),
                           clearMenu());
-                        var e = "Do what she says.";
+                        var e = "照她说的做。";
                         (pc.analVirgin || (pc.vaginalVirgin && pc.hasVagina())
                           ? (e +=
-                              "摇动舌头总比把处子之身交给一个彻底的陌生人好...")
+                              "伸出舌头总比把处子之身交给一个完全陌生的人好...")
                           : (e +=
-                              " Better than" +
+                              "总比" +
                               (pc.hasVagina()
-                                ? " bearing her kids"
-                                : " being reamed") +
-                              "."),
+                                ? "为她生孩子好"
+                                : "被她狠狠操一顿好") +
+                              "。"),
                           addButton(
                             0,
                             "伸出舌头",
