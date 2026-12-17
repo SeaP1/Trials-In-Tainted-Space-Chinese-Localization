@@ -30571,6 +30571,10 @@
             pc.score("behemoth").score >= 5 &&
             !pc.hasPerk("Crystal Ridgeback") &&
             n.push("cwystalWidgebakk"),
+          pc.skinType === GLOBAL.SKIN_TYPE_SCALES &&
+            pc.score("behemoth").score >= 6 &&
+            !pc.hasPerk("Glossy Scales") &&
+            n.push("glossyScalesTF"),
           n.length > 0)
         ) {
           var u = RandomInCollection(n);
@@ -32610,6 +32614,27 @@
                   clearMenu(),
                   addButton(0, "继续", mainGameMenu));
               })();
+              break;
+            case "glossyScalesTF":
+              (clearOutput(),
+                author("Fenoxo"),
+                output(
+                  "眼角余光捕捉到一闪而过的亮光，但你转头寻找光源时，只看见自己身上的[pc.skinFurScales]在光下柔和地闪烁。它们一直这么亮吗？<i>这么光滑、这么好看吗？</i>你左转右转，摆出一个又一个姿势，欣赏光线在自己曲线间交织出的复杂光影。毫无疑问：<b>你现在拥有光泽鳞片了</b>。如此赏心悦目的身体会让敌人更难抵挡你的魅力——除非他们突然".concat(
+                    isSillyModeEnabled() ? "被口袋沙迷了眼" : "失明了",
+                    "。\n\n（<b>获得专长：光泽鳞片</b>——挑逗攻击获得+1光泽加成。）",
+                  ),
+                ),
+                pc.createPerk(
+                  "Glossy Scales",
+                  0,
+                  0,
+                  0,
+                  0,
+                  "挑逗攻击获得+1光泽加成。",
+                ),
+                pc.taint(3),
+                clearMenu(),
+                addButton(0, "下一步", mainGameMenu));
           }
         }),
         (0, Xh.V)(Xh._.BehemothCrystalCrumbles, function () {
@@ -40428,7 +40453,8 @@
           SC());
       }
       function SC() {
-        (clearMenu(),
+        (pc.resetDefaultGenitalia(),
+          clearMenu(),
           pc.hasCock()
             ? addButton(
                 0,
@@ -40784,9 +40810,10 @@
                           ),
                           t >= 0
                             ? output(
-                                "\n\n你现在兴奋得很，把第二大的肉棒引入她另一只乳房十分轻松。[pc.cockhead" +
-                                  t +
+                                "\n\n你现在兴奋得很，把第二大的肉棒引入她另一只乳房十分轻松。[pc.cockhead ".concat(
+                                  t,
                                   "]上满是先走液",
+                                ),
                               )
                             : output(
                                 "\n\n在如此兴奋的状态下，抽身再占据另一只乳房轻而易举。你的[pc.cockHead]上沾满了唾液和淫液",
@@ -51396,4 +51423,4 @@
     },
   },
 ]);
-//# sourceMappingURL=content_phaedra.90e3fef8.js.map
+//# sourceMappingURL=content_phaedra.a3aa0c2c.js.map

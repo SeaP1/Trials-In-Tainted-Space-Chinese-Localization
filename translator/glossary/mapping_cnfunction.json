@@ -1,5 +1,139 @@
 {
   "version": 2,
+  "cnGetCombatPronoun": {
+    "s": [
+      {
+        "original": "he",
+        "translation": "他"
+      },
+      {
+        "original": "she",
+        "translation": "她"
+      },
+      {
+        "original": "it",
+        "translation": "它"
+      },
+      {
+        "original": "they",
+        "translation": "他们"
+      },
+      {
+        "original": "you",
+        "translation": "你"
+      }
+    ],
+    "o": [
+      {
+        "original": "him",
+        "translation": "他"
+      },
+      {
+        "original": "her",
+        "translation": "她"
+      },
+      {
+        "original": "it",
+        "translation": "它"
+      },
+      {
+        "original": "them",
+        "translation": "他们"
+      },
+      {
+        "original": "you",
+        "translation": "你"
+      }
+    ],
+    "pa": [
+      {
+        "original": "his",
+        "translation": "他的"
+      },
+      {
+        "original": "her",
+        "translation": "她的"
+      },
+      {
+        "original": "its",
+        "translation": "它的"
+      },
+      {
+        "original": "their",
+        "translation": "他们的"
+      },
+      {
+        "original": "your",
+        "translation": "你的"
+      }
+    ],
+    "pp": [
+      {
+        "original": "his",
+        "translation": "他的"
+      },
+      {
+        "original": "hers",
+        "translation": "她的"
+      },
+      {
+        "original": "its",
+        "translation": "它的"
+      },
+      {
+        "original": "theirs",
+        "translation": "他们的"
+      },
+      {
+        "original": "yours",
+        "translation": "你的"
+      }
+    ],
+    "sl": [
+      {
+        "original": "himself",
+        "translation": "他自己"
+      },
+      {
+        "original": "herself",
+        "translation": "她自己"
+      },
+      {
+        "original": "itself",
+        "translation": "它自己"
+      },
+      {
+        "original": "themselves",
+        "translation": "他们自己"
+      },
+      {
+        "original": "yourself",
+        "translation": "你自己"
+      }
+    ],
+    "he is": [
+      {
+        "original": "he is",
+        "translation": "他是"
+      },
+      {
+        "original": "she is",
+        "translation": "她是"
+      },
+      {
+        "original": "it is",
+        "translation": "它是"
+      },
+      {
+        "original": "they are",
+        "translation": "他们是"
+      },
+      {
+        "original": "you are",
+        "translation": "你是"
+      }
+    ]
+  },
   "cnOccupation": [
     {
       "original": "Smuggler",
@@ -245,6 +379,16 @@
     }
   ],
   "functionMappings": {
+    "shopCreditName": [
+      {
+        "original": "Credits",
+        "translation": "信用点"
+      },
+      {
+        "original": "Dogecoins",
+        "translation": "狗狗币"
+      }
+    ],
     "fluidNoun": [
       {
         "original": "milk",
@@ -733,6 +877,216 @@
       {
         "original": "molasses-like",
         "translation": "糖蜜般的"
+      }
+    ],
+    "fluidFlavor": [
+      {
+        "original": "cream",
+        "translation": "奶油"
+      },
+      {
+        "original": "creamy",
+        "translation": "奶油般的"
+      },
+      {
+        "original": "delicious",
+        "translation": "美味的"
+      },
+      {
+        "original": "sweet",
+        "translation": "甜的"
+      },
+      {
+        "original": "salt",
+        "translation": "盐"
+      },
+      {
+        "original": "salty",
+        "translation": "咸的"
+      },
+      {
+        "original": "potent",
+        "translation": "浓烈的"
+      },
+      {
+        "original": "yummy",
+        "translation": "可口的"
+      },
+      {
+        "original": "tasty",
+        "translation": "美味的"
+      },
+      {
+        "original": "sugar",
+        "translation": "糖"
+      },
+      {
+        "original": "syrupy",
+        "translation": "糖浆般的"
+      },
+      {
+        "original": "sugary",
+        "translation": "甜腻的"
+      },
+      {
+        "original": "blandness",
+        "translation": "寡淡"
+      },
+      {
+        "original": "tasteless",
+        "translation": "无味的"
+      },
+      {
+        "original": "tang",
+        "translation": "酸味"
+      },
+      {
+        "original": "tangy",
+        "translation": "酸爽的"
+      },
+      {
+        "original": "flavorful",
+        "translation": "风味浓郁的"
+      },
+      {
+        "original": "salty-sweet",
+        "translation": "咸甜的"
+      },
+      {
+        "original": "chocolate",
+        "translation": "巧克力"
+      },
+      {
+        "original": "chocolatey",
+        "translation": "巧克力味的"
+      },
+      {
+        "original": "cocoa-flavored",
+        "translation": "可可味的"
+      },
+      {
+        "original": "rich",
+        "translation": "浓郁的"
+      },
+      {
+        "original": "strawberry",
+        "translation": "草莓"
+      },
+      {
+        "original": "strawberry-flavored",
+        "translation": "草莓味的"
+      },
+      {
+        "original": "fruity",
+        "translation": "果味的"
+      },
+      {
+        "original": "orange",
+        "translation": "橙子"
+      },
+      {
+        "original": "orange-flavored",
+        "translation": "橙子味的"
+      },
+      {
+        "original": "banana",
+        "translation": "香蕉"
+      },
+      {
+        "original": "banana-flavored",
+        "translation": "香蕉味的"
+      },
+      {
+        "original": "melon",
+        "translation": "甜瓜"
+      },
+      {
+        "original": "melon-flavored",
+        "translation": "甜瓜味的"
+      },
+      {
+        "original": "blueberry",
+        "translation": "蓝莓"
+      },
+      {
+        "original": "blueberry-flavored",
+        "translation": "蓝莓味的"
+      },
+      {
+        "original": "grape",
+        "translation": "葡萄"
+      },
+      {
+        "original": "grape-flavored",
+        "translation": "葡萄味的"
+      },
+      {
+        "original": "citrusy",
+        "translation": "柑橘味的"
+      },
+      {
+        "original": "metallic",
+        "translation": "金属味的"
+      },
+      {
+        "original": "intoxicating",
+        "translation": "醉人的"
+      },
+      {
+        "original": "vanilla",
+        "translation": "香草"
+      },
+      {
+        "original": "tart",
+        "translation": "酸涩的"
+      },
+      {
+        "original": "zesty",
+        "translation": "清新的"
+      },
+      {
+        "original": "pear",
+        "translation": "梨"
+      },
+      {
+        "original": "pear-flavored",
+        "translation": "梨味的"
+      },
+      {
+        "original": "apple",
+        "translation": "苹果"
+      },
+      {
+        "original": "apple-flavored",
+        "translation": "苹果味的"
+      },
+      {
+        "original": "savory",
+        "translation": "鲜香的"
+      },
+      {
+        "original": "peppermint",
+        "translation": "薄荷"
+      },
+      {
+        "original": "minty",
+        "translation": "薄荷味的"
+      },
+      {
+        "original": "fresh",
+        "translation": "清新的"
+      },
+      {
+        "original": "minty-sweet",
+        "translation": "薄荷甜味的"
+      },
+      {
+        "original": "saccharine",
+        "translation": "甜得发腻的"
+      },
+      {
+        "original": "bland",
+        "translation": "寡淡的"
       }
     ]
   },
@@ -4242,6 +4596,494 @@
         "original": "cunts",
         "translation": "阴穴"
       }
+    ],
+    "legDescript": [
+      {
+        "original": "graceful",
+        "translation": "优雅的"
+      },
+      {
+        "original": "raptor",
+        "translation": "猛禽般的"
+      },
+      {
+        "original": "sensual",
+        "translation": "性感的"
+      },
+      {
+        "original": "alluring",
+        "translation": "迷人的"
+      },
+      {
+        "original": "seductive",
+        "translation": "诱人的"
+      },
+      {
+        "original": "hooved",
+        "translation": "有蹄的"
+      },
+      {
+        "original": "lithe",
+        "translation": "轻盈的"
+      },
+      {
+        "original": "agile",
+        "translation": "灵活的"
+      },
+      {
+        "original": "frog",
+        "translation": "蛙形的"
+      },
+      {
+        "original": "amphibious",
+        "translation": "两栖的"
+      },
+      {
+        "original": "simiiforme",
+        "translation": "类猿的"
+      },
+      {
+        "original": "svelte",
+        "translation": "苗条的"
+      },
+      {
+        "original": "mousey",
+        "translation": "鼠形的"
+      },
+      {
+        "original": "limber",
+        "translation": "柔韧的"
+      },
+      {
+        "original": "mostly humanoid",
+        "translation": "大致类人的"
+      },
+      {
+        "original": "gilded",
+        "translation": "镀金的"
+      },
+      {
+        "original": "plated",
+        "translation": "覆甲的"
+      },
+      {
+        "original": "hyena",
+        "translation": "鬣狗般的"
+      },
+      {
+        "original": "hyaenidae",
+        "translation": "鬣狗科的"
+      },
+      {
+        "original": "elegant",
+        "translation": "优美的"
+      },
+      {
+        "original": "delicate",
+        "translation": "纤细的"
+      },
+      {
+        "original": "fearsome",
+        "translation": "可怖的"
+      },
+      {
+        "original": "formidable",
+        "translation": "强健的"
+      },
+      {
+        "original": "numerous",
+        "translation": "众多的"
+      },
+      {
+        "original": "amorphous",
+        "translation": "无定形的"
+      },
+      {
+        "original": "ever-changing",
+        "translation": "不断变形的"
+      },
+      {
+        "original": "prehensile",
+        "translation": "可抓握的"
+      },
+      {
+        "original": "feathered",
+        "translation": "覆羽的"
+      },
+      {
+        "original": "feathery",
+        "translation": "羽毛般的"
+      },
+      {
+        "original": "sticky",
+        "translation": "黏性的"
+      },
+      {
+        "original": "leg",
+        "translation": "腿"
+      },
+      {
+        "original": "legs",
+        "translation": "腿"
+      }
+    ],
+    "tongueDescript": [
+      {
+        "original": "tongue",
+        "translation": "舌头"
+      },
+      {
+        "original": "proboscis",
+        "translation": "吻管"
+      },
+      {
+        "original": "bat-tongue",
+        "translation": "蝙蝠舌"
+      },
+      {
+        "original": "tube-like",
+        "translation": "管状的"
+      },
+      {
+        "original": "lengthy",
+        "translation": "修长的"
+      },
+      {
+        "original": "long",
+        "translation": "长的"
+      },
+      {
+        "original": "large",
+        "translation": "大的"
+      },
+      {
+        "original": "sizeable",
+        "translation": "相当大的"
+      },
+      {
+        "original": "extendable",
+        "translation": "可伸长的"
+      },
+      {
+        "original": "four-foot long",
+        "translation": "四英尺长的"
+      },
+      {
+        "original": "foot-long",
+        "translation": "一英尺长的"
+      },
+      {
+        "original": "two-foot long",
+        "translation": "两英尺长的"
+      },
+      {
+        "original": "nearly foot-long",
+        "translation": "近一英尺长的"
+      },
+      {
+        "original": "tapered",
+        "translation": "渐细的"
+      },
+      {
+        "original": "smooth",
+        "translation": "光滑的"
+      },
+      {
+        "original": "textured",
+        "translation": "带纹理的"
+      },
+      {
+        "original": "sticky",
+        "translation": "黏性的"
+      },
+      {
+        "original": "squishy",
+        "translation": "柔软的"
+      },
+      {
+        "original": "lubricated",
+        "translation": "润滑的"
+      },
+      {
+        "original": "wet",
+        "translation": "湿润的"
+      },
+      {
+        "original": "slippery",
+        "translation": "滑溜的"
+      },
+      {
+        "original": "slimy",
+        "translation": "黏滑的"
+      },
+      {
+        "original": "slick",
+        "translation": "滑润的"
+      },
+      {
+        "original": "gooey",
+        "translation": "黏糊糊的"
+      },
+      {
+        "original": "prehensile",
+        "translation": "可卷握的"
+      },
+      {
+        "original": "terran",
+        "translation": "地球人的"
+      },
+      {
+        "original": "humanoid",
+        "translation": "类人形的"
+      },
+      {
+        "original": "bovine",
+        "translation": "牛族"
+      },
+      {
+        "original": "arachnid",
+        "translation": "蛛形的"
+      },
+      {
+        "original": "drider",
+        "translation": "蛛化人"
+      },
+      {
+        "original": "lapine",
+        "translation": "兔形的"
+      },
+      {
+        "original": "naga",
+        "translation": "蛇身族"
+      },
+      {
+        "original": "frog",
+        "translation": "蛙形的"
+      },
+      {
+        "original": "human masked",
+        "translation": "戴人类面具的"
+      },
+      {
+        "original": "mouse",
+        "translation": "鼠族"
+      },
+      {
+        "original": "mouseman",
+        "translation": "鼠人式的"
+      },
+      {
+        "original": "dove",
+        "translation": "鸽形的"
+      },
+      {
+        "original": "floppy dog",
+        "translation": "垂耳犬形的"
+      },
+      {
+        "original": "dryad",
+        "translation": "树精"
+      },
+      {
+        "original": "dragonfly",
+        "translation": "蜻蜓形的"
+      },
+      {
+        "original": "mlp",
+        "translation": "小马形的"
+      },
+      {
+        "original": "cunt snake",
+        "translation": "阴穴蛇"
+      },
+      {
+        "original": "venus pitcher",
+        "translation": "维纳斯猪笼草"
+      },
+      {
+        "original": "succubus",
+        "translation": "魅魔式的"
+      },
+      {
+        "original": "small bee",
+        "translation": "小蜜蜂形的"
+      },
+      {
+        "original": "small demonic",
+        "translation": "小恶魔形的"
+      },
+      {
+        "original": "small draconic",
+        "translation": "小龙形的"
+      },
+      {
+        "original": "naleen face",
+        "translation": "纳琳脸型的"
+      },
+      {
+        "original": "panda",
+        "translation": "熊猫族"
+      },
+      {
+        "original": "lapinara",
+        "translation": "拉皮纳拉"
+      },
+      {
+        "original": "badger",
+        "translation": "獾族"
+      },
+      {
+        "original": "vanae maiden",
+        "translation": "瓦奈少女"
+      },
+      {
+        "original": "vanae huntress",
+        "translation": "瓦奈女猎手"
+      },
+      {
+        "original": "cockvine",
+        "translation": "肉棒藤"
+      },
+      {
+        "original": "ovir",
+        "translation": "奥维尔"
+      },
+      {
+        "original": "sylvan",
+        "translation": "林地精灵式的"
+      },
+      {
+        "original": "dark sylvan",
+        "translation": "暗色林地精灵式的"
+      },
+      {
+        "original": "myr",
+        "translation": "米尔"
+      },
+      {
+        "original": "rhino",
+        "translation": "犀牛形的"
+      },
+      {
+        "original": "narwhal",
+        "translation": "独角鲸形的"
+      },
+      {
+        "original": "hradian",
+        "translation": "赫拉迪安式的"
+      },
+      {
+        "original": "water queen",
+        "translation": "水之女王式的"
+      },
+      {
+        "original": "bothrioc",
+        "translation": "博斯里奥克"
+      },
+      {
+        "original": "milodan",
+        "translation": "米洛丹"
+      },
+      {
+        "original": "worg",
+        "translation": "座狼形的"
+      },
+      {
+        "original": "quad lapine",
+        "translation": "四足兔形的"
+      },
+      {
+        "original": "lupine",
+        "translation": "狼族"
+      },
+      {
+        "original": "sheep",
+        "translation": "绵羊族"
+      },
+      {
+        "original": "lesser panda",
+        "translation": "小熊猫族"
+      },
+      {
+        "original": "rahn",
+        "translation": "拉恩"
+      },
+      {
+        "original": "thraggen",
+        "translation": "特拉根"
+      },
+      {
+        "original": "adremmalex",
+        "translation": "阿德雷玛莱克斯"
+      },
+      {
+        "original": "frostwyrm",
+        "translation": "霜龙"
+      },
+      {
+        "original": "sand worm",
+        "translation": "沙虫"
+      },
+      {
+        "original": "butt bug",
+        "translation": "屁股虫"
+      },
+      {
+        "original": "janeria",
+        "translation": "贾内利亚"
+      },
+      {
+        "original": "roehm",
+        "translation": "罗姆"
+      },
+      {
+        "original": "xhelarfog",
+        "translation": "泽拉福格"
+      },
+      {
+        "original": "hyena",
+        "translation": "鬣狗族"
+      },
+      {
+        "original": "zaika",
+        "translation": "扎伊卡"
+      },
+      {
+        "original": "cundarian",
+        "translation": "昆达里安"
+      },
+      {
+        "original": "sionach",
+        "translation": "希奥纳克"
+      },
+      {
+        "original": "radglow",
+        "translation": "辐光怪"
+      },
+      {
+        "original": "divrani",
+        "translation": "迪夫拉尼式的"
+      },
+      {
+        "original": "shalinae",
+        "translation": "沙林纳"
+      },
+      {
+        "original": "small bat",
+        "translation": "小蝙蝠形的"
+      },
+      {
+        "original": "bat",
+        "translation": "蝙蝠形的"
+      },
+      {
+        "original": "beetle",
+        "translation": "甲虫形的"
+      },
+      {
+        "original": "mantis",
+        "translation": "螳螂形的"
+      }
     ]
   },
   "placeholderDescriptors": {
@@ -4326,7 +5168,10 @@
     "groin": "crotchDescript",
     "genitals": "crotchDescript",
     "cunt": "vaginaDescript",
-    "cunts": "vaginaDescript"
+    "cunts": "vaginaDescript",
+    "leg": "legDescript",
+    "legs": "legDescript",
+    "legOrLegs": "legDescript"
   },
   "descriptorComponents": [
     {
@@ -9310,6 +10155,468 @@
     {
       "original": "Jungle Edge",
       "translation": "丛林边缘"
+    }
+  ],
+  "cnItemFlagName": [
+    {
+      "original": "Nothing",
+      "translation": "无"
+    },
+    {
+      "original": "Penetrating",
+      "translation": "穿透"
+    },
+    {
+      "original": "Ablative",
+      "translation": "削蚀型"
+    },
+    {
+      "original": "Plated",
+      "translation": "装甲板型"
+    },
+    {
+      "original": "Crushing",
+      "translation": "碾压"
+    },
+    {
+      "original": "Bullet",
+      "translation": "子弹"
+    },
+    {
+      "original": "Laser",
+      "translation": "激光"
+    },
+    {
+      "original": "Mirrored",
+      "translation": "镜面型"
+    },
+    {
+      "original": "Crystal",
+      "translation": "晶体型"
+    },
+    {
+      "original": "Psionic",
+      "translation": "灵能"
+    },
+    {
+      "original": "Nullifying",
+      "translation": "灵能抑制"
+    },
+    {
+      "original": "Amplifying",
+      "translation": "灵能增强"
+    },
+    {
+      "original": "Explosive",
+      "translation": "爆炸"
+    },
+    {
+      "original": "Energy Weaponry",
+      "translation": "能量武器"
+    },
+    {
+      "original": "Grounded",
+      "translation": "接地型"
+    },
+    {
+      "original": "Shield Bypass",
+      "translation": "护盾穿透"
+    },
+    {
+      "original": "Targets Shield",
+      "translation": "仅对护盾"
+    },
+    {
+      "original": "Easy",
+      "translation": "简单模式"
+    },
+    {
+      "original": "Burn DoT Chance",
+      "translation": "持续灼烧概率"
+    },
+    {
+      "original": "Draining",
+      "translation": "护盾吸取"
+    },
+    {
+      "original": "Greater Draining",
+      "translation": "强效护盾吸取"
+    },
+    {
+      "original": "Vampiric",
+      "translation": "生命吸取"
+    },
+    {
+      "original": "Greater Vampiric",
+      "translation": "强效生命吸取"
+    },
+    {
+      "original": "Crystal Goo Armor",
+      "translation": "晶体胶质护甲"
+    },
+    {
+      "original": "Sydian Armor",
+      "translation": "西迪安护甲"
+    },
+    {
+      "original": "Stun Chance",
+      "translation": "昏迷概率"
+    },
+    {
+      "original": "Cannot Crit",
+      "translation": "无法暴击"
+    },
+    {
+      "original": "Bothrioc Armor",
+      "translation": "博斯里奥克护甲"
+    },
+    {
+      "original": "Trip Chance",
+      "translation": "绊倒概率"
+    },
+    {
+      "original": "Stagger Chance",
+      "translation": "失衡概率"
+    },
+    {
+      "original": "Freeze Chance",
+      "translation": "冻结概率"
+    },
+    {
+      "original": "Blind Chance",
+      "translation": "致盲概率"
+    }
+  ],
+  "cnItemType": [
+    {
+      "original": "Pill",
+      "translation": "药丸"
+    },
+    {
+      "original": "Food",
+      "translation": "食物"
+    },
+    {
+      "original": "Potion",
+      "translation": "药剂"
+    },
+    {
+      "original": "Melee Weapon",
+      "translation": "近战武器"
+    },
+    {
+      "original": "Ranged Weapon",
+      "translation": "远程武器"
+    },
+    {
+      "original": "Armor",
+      "translation": "护甲"
+    },
+    {
+      "original": "Shield",
+      "translation": "护盾"
+    },
+    {
+      "original": "Upper Undergarment",
+      "translation": "上身内衣"
+    },
+    {
+      "original": "Lower Undergarment",
+      "translation": "下身内衣"
+    },
+    {
+      "original": "Accessory",
+      "translation": "饰品"
+    },
+    {
+      "original": "Drug",
+      "translation": "药物"
+    },
+    {
+      "original": "Clothing",
+      "translation": "服装"
+    },
+    {
+      "original": "All",
+      "translation": "全部"
+    },
+    {
+      "original": "Gadget",
+      "translation": "装置"
+    },
+    {
+      "original": "Explosive",
+      "translation": "爆炸物"
+    },
+    {
+      "original": "Quest Item",
+      "translation": "任务物品"
+    },
+    {
+      "original": "Gem",
+      "translation": "宝石"
+    },
+    {
+      "original": "Sex Toy",
+      "translation": "性玩具"
+    },
+    {
+      "original": "Piercing",
+      "translation": "穿刺饰品"
+    },
+    {
+      "original": "Cockwear",
+      "translation": "阴茎饰品"
+    },
+    {
+      "original": "Tent",
+      "translation": "帐篷"
+    },
+    {
+      "original": "Combat Implant",
+      "translation": "战斗植入体"
+    },
+    {
+      "original": "Utility Implant",
+      "translation": "功能植入体"
+    },
+    {
+      "original": "Decoration",
+      "translation": "装饰品"
+    },
+    {
+      "original": "Salvage",
+      "translation": "打捞物"
+    }
+  ],
+  "cnInsecticiderFlavor": [
+    {
+      "original": "Basic Bug",
+      "translation": "基础虫型"
+    },
+    {
+      "original": "Beetle Boost",
+      "translation": "甲虫强化"
+    },
+    {
+      "original": "Dragonfly Delight",
+      "translation": "蜻蜓之悦"
+    },
+    {
+      "original": "Mantis-Morpher",
+      "translation": "螳螂塑形"
+    }
+  ],
+  "cnColoration": [
+    {
+      "original": "chameleon tech",
+      "translation": "变色科技"
+    },
+    {
+      "original": "transparent",
+      "translation": "透明"
+    }
+  ],
+  "cnShipAttackVerb": [
+    {
+      "original": "whip",
+      "translation": "挥鞭"
+    },
+    {
+      "original": "lash",
+      "translation": "抽击"
+    },
+    {
+      "original": "shoot",
+      "translation": "开火"
+    },
+    {
+      "original": "slash",
+      "translation": "劈砍"
+    },
+    {
+      "original": "swing",
+      "translation": "挥击"
+    },
+    {
+      "original": "slap",
+      "translation": "拍击"
+    },
+    {
+      "original": "swipes",
+      "translation": "挥击"
+    },
+    {
+      "original": "punch",
+      "translation": "出拳"
+    },
+    {
+      "original": "knee",
+      "translation": "膝击"
+    },
+    {
+      "original": "laser",
+      "translation": "发射激光"
+    },
+    {
+      "original": "smash",
+      "translation": "猛击"
+    },
+    {
+      "original": "claw",
+      "translation": "爪击"
+    },
+    {
+      "original": "swings",
+      "translation": "挥击"
+    },
+    {
+      "original": "launch",
+      "translation": "发射"
+    },
+    {
+      "original": "kick",
+      "translation": "踢击"
+    },
+    {
+      "original": "bite",
+      "translation": "咬击"
+    },
+    {
+      "original": "dart",
+      "translation": "掷镖"
+    },
+    {
+      "original": "drill",
+      "translation": "钻击"
+    },
+    {
+      "original": "strike",
+      "translation": "打击"
+    },
+    {
+      "original": "stab",
+      "translation": "刺击"
+    },
+    {
+      "original": "smack",
+      "translation": "猛击"
+    },
+    {
+      "original": "swipe",
+      "translation": "挥击"
+    },
+    {
+      "original": "plasma",
+      "translation": "发射等离子束"
+    },
+    {
+      "original": "whack",
+      "translation": "猛击"
+    },
+    {
+      "original": "scratch",
+      "translation": "抓挠"
+    },
+    {
+      "original": "chitinous punch",
+      "translation": "甲壳拳击"
+    },
+    {
+      "original": "rocket",
+      "translation": "发射火箭"
+    },
+    {
+      "original": "ram",
+      "translation": "猛撞"
+    },
+    {
+      "original": "spit",
+      "translation": "喷射"
+    },
+    {
+      "original": "throw",
+      "translation": "投掷"
+    },
+    {
+      "original": "fire",
+      "translation": "开火"
+    },
+    {
+      "original": "shoots",
+      "translation": "开火"
+    },
+    {
+      "original": "stabs",
+      "translation": "刺击"
+    },
+    {
+      "original": "shock",
+      "translation": "电击"
+    },
+    {
+      "original": "spray",
+      "translation": "喷射"
+    },
+    {
+      "original": "blast",
+      "translation": "轰击"
+    },
+    {
+      "original": "pierce",
+      "translation": "穿刺"
+    },
+    {
+      "original": "hack",
+      "translation": "劈砍"
+    },
+    {
+      "original": "hit",
+      "translation": "击打"
+    },
+    {
+      "original": "slam",
+      "translation": "撞击"
+    },
+    {
+      "original": "beat",
+      "translation": "痛击"
+    },
+    {
+      "original": "chop",
+      "translation": "劈砍"
+    },
+    {
+      "original": "unleash",
+      "translation": "释放"
+    },
+    {
+      "original": "nourish",
+      "translation": "滋养"
+    },
+    {
+      "original": "glitch",
+      "translation": "发生故障"
+    },
+    {
+      "original": "psychokinetic swing",
+      "translation": "念动挥击"
+    },
+    {
+      "original": "gas",
+      "translation": "释放气体"
+    },
+    {
+      "original": "tentacle-slap",
+      "translation": "触手拍击"
+    },
+    {
+      "original": "thrust",
+      "translation": "突刺"
+    },
+    {
+      "original": "lunge",
+      "translation": "猛扑"
     }
   ]
 }

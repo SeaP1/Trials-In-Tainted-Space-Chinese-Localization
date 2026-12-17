@@ -46096,7 +46096,11 @@
                   "磨阴",
                   "你需要有阴道才能这么做。",
                 ),
-          addButton(14, "离开", Yo.V.genericVictory));
+          addButton(
+            14,
+            "离开",
+            inCombat() ? Yo.V.genericVictory : mainGameMenu,
+          ));
       }
       function ob() {
         (clearOutput(), Fw(!0));
@@ -127418,4 +127422,4 @@
     },
   },
 ]);
-//# sourceMappingURL=content_uveto.7aa7ba70.js.map
+//# sourceMappingURL=content_uveto.fd8db291.js.map

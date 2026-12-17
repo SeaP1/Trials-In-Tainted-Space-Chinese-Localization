@@ -35266,7 +35266,7 @@
                         ),
                         output(
                           "\n\n<i>“而且我了解你。了解得比你感到舒服的程度还要更深，" +
-                            pc.mf("英俊", "美丽") +
+                            pc.mf("英俊", "美人") +
                             "。你不是奴隶",
                         ),
                         pc.inventory.armor instanceof kt.x &&
@@ -35372,7 +35372,7 @@
                               ),
                               output(
                                 "\n\n<i>“又见面了，" +
-                                  pc.mf("英俊", "美丽") +
+                                  pc.mf("英俊", "美人") +
                                   "，”</i>米纽埃特娇声说道。你没有奋力挣脱；尽管她扣住你手腕的力道依旧强劲，但你使多少劲挣脱，她也只使多少劲制住你。<i>“像你这么俊俏的甜心，怎么会跑到这种破地方来？”</i>",
                               ),
                               output(
@@ -105982,4 +105982,4 @@
     },
   },
 ]);
-//# sourceMappingURL=content_zhengshi.af45f5da.js.map
+//# sourceMappingURL=content_zhengshi.a6609c82.js.map

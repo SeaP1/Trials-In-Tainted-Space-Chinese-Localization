@@ -2,364 +2,12 @@
   "Characters": {
     "Persistent Characters": [
       {
-        "original": "Dee",
-        "translation": "迪"
-      },
-      {
-        "original": "Captain Aulgharis",
-        "translation": "奥尔加里斯舰长"
-      },
-      {
-        "original": "Shar Lot Ebb",
-        "translation": "莎·洛特·埃布"
-      },
-      {
-        "original": "Doctor Souta Khan / Dr. Souta Khan",
-        "translation": "苏塔·汗博士"
-      },
-      {
-        "original": "Watson",
-        "translation": "沃森"
-      },
-      {
-        "original": "Blackstar",
-        "translation": "黑星"
-      },
-      {
-        "original": "Sherra",
-        "translation": "谢拉"
-      },
-      {
-        "original": "Shalena",
-        "translation": "莎莲娜"
-      },
-      {
-        "original": "Runi",
-        "translation": "露妮"
-      },
-      {
-        "original": "Nyssis",
-        "translation": "妮西丝"
-      },
-      {
-        "original": "Andy",
-        "translation": "安迪"
-      },
-      {
-        "original": "Garr",
-        "translation": "加尔"
-      },
-      {
-        "original": "Dian",
-        "translation": "迪安"
-      },
-      {
-        "original": "Dr. Bianca Ketria / Dr. Ketria",
-        "translation": "比安卡·凯特里娅医生 / 凯特里娅医生"
-      },
-      {
-        "original": "Mikhail",
-        "translation": "米哈伊尔"
-      },
-      {
-        "original": "Caleb",
-        "translation": "凯莱布"
-      },
-      {
-        "original": "Aiden",
-        "translation": "艾登"
-      },
-      {
-        "original": "Cecily",
-        "translation": "塞西莉"
-      },
-      {
-        "original": "Captain Galen",
-        "translation": "盖伦舰长"
-      },
-      {
-        "original": "Seresh",
-        "translation": "塞雷什"
-      },
-      {
-        "original": "Sterre Marik",
-        "translation": "斯特尔·马里克"
-      },
-      {
-        "original": "Sergeant Venna",
-        "translation": "维娜中士"
-      },
-      {
-        "original": "Strict-9",
-        "translation": "Strict-9"
-      },
-      {
-        "original": "Starchild",
-        "translation": "星之子"
-      },
-      {
-        "original": "Emily",
-        "translation": "艾米莉"
-      },
-      {
-        "original": "Dr. Hal Tucker",
-        "translation": "哈尔·塔克博士"
-      },
-      {
-        "original": "Hal Tucker",
-        "translation": "哈尔·塔克"
-      },
-      {
-        "original": "Fuka",
-        "translation": "芙卡"
-      },
-      {
-        "original": "Rorg",
-        "translation": "罗格"
-      },
-      {
-        "original": "Negi Korrin",
-        "translation": "内吉·科林"
-      },
-      {
-        "original": "Allison",
-        "translation": "艾莉森"
-      },
-      {
-        "original": "Al",
-        "translation": "艾尔"
-      },
-      {
-        "original": "Shoana",
-        "translation": "肖安娜"
-      },
-      {
-        "original": "Elzara Tassius",
-        "translation": "埃尔扎拉·塔西乌斯"
-      },
-      {
-        "original": "Elzara",
-        "translation": "埃尔扎拉"
-      },
-      {
-        "original": "Deek",
-        "translation": "迪克"
-      },
-      {
-        "original": "Hugh Colton",
-        "translation": "休·科尔顿"
-      },
-      {
-        "original": "Colt",
-        "translation": "科尔特"
-      },
-      {
-        "original": "Yondi",
-        "translation": "永迪"
-      },
-      {
-        "original": "Thrash",
-        "translation": "鞭笞"
-      },
-      {
-        "original": "Chell",
-        "translation": "切尔"
-      },
-      {
-        "original": "Bee",
-        "translation": "碧"
-      },
-      {
-        "original": "Moon Sprite",
-        "translation": "月精灵"
-      },
-      {
-        "original": "Ponciano",
-        "translation": "庞西亚诺"
-      },
-      {
-        "original": "Pony",
-        "translation": "波尼"
-      },
-      {
-        "original": "Elva",
-        "translation": "埃尔瓦"
-      },
-      {
-        "original": "Deenya",
-        "translation": "迪妮娅"
-      },
-      {
-        "original": "Leila Harper",
-        "translation": "莱拉·哈珀"
-      },
-      {
-        "original": "Reina",
-        "translation": "蕾娜"
-      },
-      {
-        "original": "Rella",
-        "translation": "蕾拉"
-      },
-      {
-        "original": "Gel Zon",
-        "translation": "杰尔·宗"
-      },
-      {
-        "original": "Nova",
-        "translation": "诺瓦"
-      },
-      {
-        "original": "Chydi",
-        "translation": "琪迪"
-      },
-      {
-        "original": "Kythi",
-        "translation": "凯西"
-      },
-      {
-        "original": "Doctor Jazzswell",
-        "translation": "贾兹斯韦尔博士"
-      },
-      {
-        "original": "Astrokat",
-        "translation": "星际猫"
-      },
-      {
-        "original": "Gnull",
-        "translation": "格努尔"
-      },
-      {
-        "original": "Gritswork",
-        "translation": "格里茨沃克"
-      },
-      {
-        "original": "Brett",
-        "translation": "布雷特"
-      },
-      {
-        "original": "Melly",
-        "translation": "梅莉"
-      },
-      {
-        "original": "Dorie",
-        "translation": "多莉"
-      },
-      {
-        "original": "Cog Empress",
-        "translation": "齿轮女皇"
-      },
-      {
-        "original": "Rhy’nor Sketheyth",
-        "translation": "莱诺尔·斯凯塞斯"
-      },
-      {
-        "original": "Admiral Fak’hardt",
-        "translation": "法克哈特上将"
-      },
-      {
-        "original": "Oht’ak",
-        "translation": "奥塔克"
-      },
-      {
-        "original": "Ahsha",
-        "translation": "阿莎"
-      },
-      {
-        "original": "Chuckie Sears",
-        "translation": "查基·西尔斯"
-      },
-      {
-        "original": "Chiaki Hinamori",
-        "translation": "日森千秋"
-      },
-      {
-        "original": "Tinhead",
-        "translation": "铁皮脑袋"
-      },
-      {
-        "original": "Vena",
-        "translation": "维娜"
-      },
-      {
-        "original": "Lini",
-        "translation": "莉妮"
-      },
-      {
-        "original": "Valens",
-        "translation": "瓦伦斯"
-      },
-      {
-        "original": "Tura",
-        "translation": "图拉"
-      },
-      {
-        "original": "Taoth",
-        "translation": "陶特"
-      },
-      {
-        "original": "Falia",
-        "translation": "法莉娅"
-      },
-      {
-        "original": "Milly Bayes",
-        "translation": "米莉·贝叶斯"
-      },
-      {
-        "original": "Prue",
-        "translation": "普鲁"
-      },
-      {
-        "original": "Kay",
-        "translation": "凯"
-      },
-      {
-        "original": "Coco",
-        "translation": "可可"
-      },
-      {
-        "original": "Jenny",
-        "translation": "珍妮"
-      },
-      {
-        "original": "Anayill Siltoya",
-        "translation": "阿纳伊尔·西尔托娅"
-      },
-      {
-        "original": "Leielor",
-        "translation": "莱伊洛尔"
-      },
-      {
-        "original": "Loraidice",
-        "translation": "洛莱戴斯"
-      },
-      {
-        "original": "Roeliel",
-        "translation": "罗艾莉尔"
-      },
-      {
-        "original": "Elieorl",
-        "translation": "艾莉奥尔"
-      },
-      {
-        "original": "Minuet",
-        "translation": "米纽埃特"
-      },
-      {
-        "original": "Jeiyt",
-        "translation": "杰伊特"
-      },
-      {
-        "original": "Ceraph",
-        "translation": "塞拉芙"
-      },
-      {
-        "original": "Lethice",
-        "translation": "莱蒂丝"
-      },
-      {
         "original": "Able",
         "translation": "艾布尔"
+      },
+      {
+        "original": "Adam Brooks",
+        "translation": "亚当·布鲁克斯"
       },
       {
         "original": "Addy",
@@ -368,6 +16,10 @@
       {
         "original": "Adelline",
         "translation": "阿德琳"
+      },
+      {
+        "original": "Admiral Fak’hardt",
+        "translation": "法克哈特上将"
       },
       {
         "original": "Advanced Herm Sexbot",
@@ -382,6 +34,10 @@
         "translation": "艾洛温"
       },
       {
+        "original": "Agent Gyn",
+        "translation": "金特工"
+      },
+      {
         "original": "Agner 'Frozen Wolf' Jessen",
         "translation": "阿格纳·‘冰原狼’·杰森"
       },
@@ -390,12 +46,33 @@
         "translation": "阿格罗什"
       },
       {
+        "original": "Ahsha",
+        "translation": "阿莎"
+      },
+      {
+        "original": "Aiden",
+        "translation": "艾登"
+      },
+      {
         "original": "Aina",
         "translation": "艾娜"
       },
       {
+        "original": "Aina Berkanis",
+        "translation": "艾娜·贝尔卡尼斯"
+      },
+      {
         "original": "Akane",
         "translation": "茜"
+      },
+      {
+        "original": "Al",
+        "translation": "艾尔"
+      },
+      {
+        "original": "Alan",
+        "translation": "艾伦",
+        "explain": ""
       },
       {
         "original": "Aldus",
@@ -410,8 +87,16 @@
         "translation": "亚历克斯（海滩冲浪店）"
       },
       {
+        "original": "Alexandra",
+        "translation": "亚历山德拉"
+      },
+      {
         "original": "Aliss",
         "translation": "阿莉丝"
+      },
+      {
+        "original": "Allison",
+        "translation": "艾莉森"
       },
       {
         "original": "Alphonse",
@@ -442,8 +127,20 @@
         "translation": "阿玛兰瑟"
       },
       {
+        "original": "Amaya",
+        "translation": "阿玛雅"
+      },
+      {
+        "original": "Ambassador Leithan",
+        "translation": "莱坦人大使"
+      },
+      {
         "original": "Amber",
         "translation": "安珀"
+      },
+      {
+        "original": "Amelia",
+        "translation": "阿米莉亚"
       },
       {
         "original": "Amma",
@@ -456,6 +153,18 @@
       {
         "original": "Anarrie Viirkan",
         "translation": "安娜莉·维尔坎"
+      },
+      {
+        "original": "Anayill Siltoya",
+        "translation": "阿纳伊尔·西尔托娅"
+      },
+      {
+        "original": "Andy",
+        "translation": "安迪"
+      },
+      {
+        "original": "Angel",
+        "translation": "安吉尔"
       },
       {
         "original": "Anilla",
@@ -482,7 +191,15 @@
         "translation": "安诺·多娜"
       },
       {
+        "original": "Antrias",
+        "translation": "安特里亚斯"
+      },
+      {
         "original": "Anyxine Rhenesunne",
+        "translation": "安妮克辛·雷内桑"
+      },
+      {
+        "original": "Anyxine Rhenesuune",
         "translation": "安妮克辛·雷内桑"
       },
       {
@@ -530,6 +247,10 @@
         "translation": "阿蒂"
       },
       {
+        "original": "Asa",
+        "translation": "阿萨"
+      },
+      {
         "original": "Asennia",
         "translation": "阿森妮娅"
       },
@@ -546,12 +267,20 @@
         "translation": "阿斯特拉"
       },
       {
+        "original": "Astrokat",
+        "translation": "星际猫"
+      },
+      {
         "original": "Atha",
         "translation": "阿莎"
       },
       {
         "original": "Athena",
         "translation": "雅典娜"
+      },
+      {
+        "original": "Attica",
+        "translation": "阿蒂卡"
       },
       {
         "original": "Attica & Teron",
@@ -578,8 +307,16 @@
         "translation": "阿兹拉"
       },
       {
+        "original": "B d’Alyso",
+        "translation": "B·达利索"
+      },
+      {
         "original": "Beatrice Reasner",
         "translation": "比阿特丽斯·里斯纳"
+      },
+      {
+        "original": "Bee",
+        "translation": "碧"
       },
       {
         "original": "Belker",
@@ -590,8 +327,16 @@
         "translation": "贝尔"
       },
       {
+        "original": "Ben",
+        "translation": "本"
+      },
+      {
         "original": "Ben-14",
         "translation": "本-14"
+      },
+      {
+        "original": "Benedict Ausar",
+        "translation": "本尼迪克特·奥萨"
       },
       {
         "original": "Ber’uun",
@@ -608,6 +353,10 @@
       {
         "original": "Bess-13",
         "translation": "贝丝-13"
+      },
+      {
+        "original": "Beth",
+        "translation": "贝丝"
       },
       {
         "original": "Bethany Carver",
@@ -646,12 +395,20 @@
         "translation": "比兹"
       },
       {
+        "original": "Blackstar",
+        "translation": "黑星"
+      },
+      {
         "original": "Blue",
         "translation": "小蓝"
       },
       {
         "original": "Blue Viper",
         "translation": "蓝蝰蛇"
+      },
+      {
+        "original": "Boshra",
+        "translation": "博什拉"
       },
       {
         "original": "Bran Flazingan",
@@ -664,6 +421,18 @@
       {
         "original": "Brandy",
         "translation": "布兰迪"
+      },
+      {
+        "original": "Breast",
+        "translation": "波霸"
+      },
+      {
+        "original": "Breast Boobily",
+        "translation": "波霸·波比莉"
+      },
+      {
+        "original": "Brett",
+        "translation": "布雷特"
       },
       {
         "original": "Briget",
@@ -698,8 +467,16 @@
         "translation": "拜伦·麦卡利斯特"
       },
       {
+        "original": "Caleb",
+        "translation": "凯莱布"
+      },
+      {
         "original": "Cameron",
         "translation": "卡梅伦"
+      },
+      {
+        "original": "Cameron Davis",
+        "translation": "卡梅伦·戴维斯"
       },
       {
         "original": "Canada",
@@ -708,6 +485,14 @@
       {
         "original": "Candy",
         "translation": "坎迪"
+      },
+      {
+        "original": "Captain Aulgharis",
+        "translation": "奥尔加里斯舰长"
+      },
+      {
+        "original": "Captain Galen",
+        "translation": "盖伦舰长"
       },
       {
         "original": "Captain Holmes",
@@ -738,8 +523,16 @@
         "translation": "卡梅莉塔"
       },
       {
+        "original": "Carmelita Montoya",
+        "translation": "卡梅莉塔·蒙托亚"
+      },
+      {
         "original": "Carrie",
         "translation": "凯莉"
+      },
+      {
+        "original": "Casey Lang / Doctor Lang",
+        "translation": "凯茜·朗 / 朗博士"
       },
       {
         "original": "Cass",
@@ -750,12 +543,20 @@
         "translation": "卡斯蒂安"
       },
       {
+        "original": "Cecily",
+        "translation": "塞西莉"
+      },
+      {
         "original": "Celina",
         "translation": "塞莉娜"
       },
       {
         "original": "Celise",
         "translation": "塞莉丝"
+      },
+      {
+        "original": "Ceraph",
+        "translation": "塞拉芙"
       },
       {
         "original": "Ceria",
@@ -778,24 +579,52 @@
         "translation": "乔敏"
       },
       {
+        "original": "Chell",
+        "translation": "切尔"
+      },
+      {
         "original": "Cheo",
         "translation": "切奥"
+      },
+      {
+        "original": "Cheret",
+        "translation": "谢雷"
       },
       {
         "original": "Cherry",
         "translation": "切莉"
       },
       {
+        "original": "Chestnut",
+        "translation": "栗子"
+      },
+      {
         "original": "Chia",
         "translation": "琪娅"
+      },
+      {
+        "original": "Chiaki",
+        "translation": "千秋"
+      },
+      {
+        "original": "Chiaki Hinamori",
+        "translation": "日森千秋"
       },
       {
         "original": "Chrissy",
         "translation": "克丽丝"
       },
       {
+        "original": "Chuckie Sears",
+        "translation": "查基·西尔斯"
+      },
+      {
         "original": "Chupacabro",
         "translation": "丘帕卡布罗"
+      },
+      {
+        "original": "Chydi",
+        "translation": "琪迪"
       },
       {
         "original": "Ciaran",
@@ -810,6 +639,18 @@
         "translation": "克莱安莎"
       },
       {
+        "original": "Cocksure",
+        "translation": "科克肖"
+      },
+      {
+        "original": "Coco",
+        "translation": "可可"
+      },
+      {
+        "original": "Cog Empress",
+        "translation": "齿轮女皇"
+      },
+      {
         "original": "Colenso",
         "translation": "科伦索"
       },
@@ -818,8 +659,20 @@
         "translation": "科利斯"
       },
       {
+        "original": "Colm",
+        "translation": "科尔姆"
+      },
+      {
+        "original": "Colt",
+        "translation": "科尔特"
+      },
+      {
         "original": "Commander Henderson",
         "translation": "亨德森指挥官"
+      },
+      {
+        "original": "Commander Lorna Grence",
+        "translation": "洛娜·格伦斯指挥官"
       },
       {
         "original": "Commander Schora",
@@ -842,12 +695,20 @@
         "translation": "疯卡尔"
       },
       {
+        "original": "Crocell Vepar",
+        "translation": "克罗塞尔·维帕"
+      },
+      {
         "original": "Cruff",
         "translation": "克拉夫"
       },
       {
         "original": "Crystal Goo Incubator",
         "translation": "水晶史莱姆孵化体"
+      },
+      {
+        "original": "Crystal Shopkeeper",
+        "translation": "晶体店主"
       },
       {
         "original": "Crystalline Shopkeeper",
@@ -862,8 +723,24 @@
         "translation": "辛西娅"
       },
       {
+        "original": "Dabbebieth",
+        "translation": "达贝比埃斯"
+      },
+      {
+        "original": "Dabebbieth",
+        "translation": "达贝比埃斯"
+      },
+      {
+        "original": "Dah’Nah’ys",
+        "translation": "达纳希斯"
+      },
+      {
         "original": "Dahlia",
         "translation": "达莉娅"
+      },
+      {
+        "original": "Dahnahys",
+        "translation": "达纳希斯"
       },
       {
         "original": "Dally",
@@ -878,6 +755,22 @@
         "translation": "戴恩"
       },
       {
+        "original": "Dee",
+        "translation": "迪"
+      },
+      {
+        "original": "Deek",
+        "translation": "迪克"
+      },
+      {
+        "original": "Deenya",
+        "translation": "迪妮娅"
+      },
+      {
+        "original": "Deesl",
+        "translation": "迪斯尔"
+      },
+      {
         "original": "Del",
         "translation": "黛尔"
       },
@@ -888,6 +781,14 @@
       {
         "original": "Demon Queen Syri",
         "translation": "恶魔女王希莉"
+      },
+      {
+        "original": "Dian",
+        "translation": "迪安"
+      },
+      {
+        "original": "Dian Zurovec",
+        "translation": "迪安·祖罗维克"
       },
       {
         "original": "Diana",
@@ -914,6 +815,10 @@
         "translation": "盖斯医生"
       },
       {
+        "original": "Doctor Jazzswell",
+        "translation": "贾兹斯韦尔博士"
+      },
+      {
         "original": "Doctor Lash",
         "translation": "拉什医生"
       },
@@ -926,12 +831,20 @@
         "translation": "波博士"
       },
       {
+        "original": "Doctor Souta Khan / Dr. Souta Khan",
+        "translation": "苏塔·汗博士"
+      },
+      {
         "original": "Doctor Valter Blanc",
         "translation": "瓦尔特·布兰克医生"
       },
       {
         "original": "Doll Maker",
         "translation": "人偶师"
+      },
+      {
+        "original": "Dorie",
+        "translation": "多莉"
       },
       {
         "original": "Dorna",
@@ -942,16 +855,40 @@
         "translation": "双生史莱姆"
       },
       {
+        "original": "Dr. Arno Kramer",
+        "translation": "阿诺·克雷默博士"
+      },
+      {
+        "original": "Dr. Bianca Ketria / Dr. Ketria",
+        "translation": "比安卡·凯特里娅医生 / 凯特里娅医生"
+      },
+      {
         "original": "Dr. Calnor",
         "translation": "卡尔诺博士"
+      },
+      {
+        "original": "Dr. Hal Tucker",
+        "translation": "哈尔·塔克博士"
+      },
+      {
+        "original": "Dr. Ketria",
+        "translation": "凯特里娅医生"
       },
       {
         "original": "Dr. Khan",
         "translation": "汗博士"
       },
       {
+        "original": "Dr. Lessau",
+        "translation": "莱索医生"
+      },
+      {
         "original": "Dr. Mairis",
         "translation": "迈里斯博士"
+      },
+      {
+        "original": "Dr. Ovvi",
+        "translation": "奥维医生"
       },
       {
         "original": "Dr. Teyaal",
@@ -966,6 +903,10 @@
         "translation": "德雷甘"
       },
       {
+        "original": "Dulcie",
+        "translation": "杜尔茜"
+      },
+      {
         "original": "Easter Jumper",
         "translation": "复活节跃兔"
       },
@@ -976,6 +917,10 @@
       {
         "original": "Edan",
         "translation": "伊丹"
+      },
+      {
+        "original": "Edotto",
+        "translation": "埃多托"
       },
       {
         "original": "Edrei",
@@ -1018,6 +963,14 @@
         "translation": "艾尔霍拉"
       },
       {
+        "original": "Elieorl",
+        "translation": "艾莉奥尔"
+      },
+      {
+        "original": "Elijah",
+        "translation": "伊莱贾"
+      },
+      {
         "original": "Elizienne",
         "translation": "艾丽茜恩"
       },
@@ -1034,8 +987,20 @@
         "translation": "埃洛伊丝"
       },
       {
+        "original": "Elva",
+        "translation": "埃尔瓦"
+      },
+      {
         "original": "Elystiel",
         "translation": "艾莉丝蒂尔"
+      },
+      {
+        "original": "Elzara",
+        "translation": "埃尔扎拉"
+      },
+      {
+        "original": "Elzara Tassius",
+        "translation": "埃尔扎拉·塔西乌斯"
       },
       {
         "original": "Embry",
@@ -1046,12 +1011,24 @@
         "translation": "埃梅瑟"
       },
       {
+        "original": "Emily",
+        "translation": "艾米莉"
+      },
+      {
         "original": "Emmy",
         "translation": "艾米"
       },
       {
+        "original": "Empress Yalla Araemika Elerra XVII",
+        "translation": "雅拉·阿雷米卡·埃莱拉十七世"
+      },
+      {
         "original": "Entara",
         "translation": "恩塔拉"
+      },
+      {
+        "original": "Erda",
+        "translation": "厄尔达"
       },
       {
         "original": "Erika",
@@ -1060,6 +1037,10 @@
       {
         "original": "Erra / Erra Aulgharis",
         "translation": "艾拉 / 艾拉·奥尔加里斯"
+      },
+      {
+        "original": "Eshe",
+        "translation": "埃谢"
       },
       {
         "original": "Estallia",
@@ -1078,12 +1059,28 @@
         "translation": "埃瑟尔"
       },
       {
+        "original": "Eunie",
+        "translation": "尤妮"
+      },
+      {
         "original": "Evening",
         "translation": "伊芙宁"
       },
       {
+        "original": "Evening Everly",
+        "translation": "伊芙宁·埃弗莉"
+      },
+      {
         "original": "Fadil",
         "translation": "法迪尔"
+      },
+      {
+        "original": "Falia",
+        "translation": "法莉娅"
+      },
+      {
+        "original": "Farine",
+        "translation": "法琳"
       },
       {
         "original": "Fazian",
@@ -1092,6 +1089,18 @@
       {
         "original": "Fei An Strozo",
         "translation": "费·安·斯特罗佐"
+      },
+      {
+        "original": "Fen",
+        "translation": "Fen"
+      },
+      {
+        "original": "Fenraus",
+        "translation": "芬劳斯"
+      },
+      {
+        "original": "Feren",
+        "translation": "费伦"
       },
       {
         "original": "FERRUS",
@@ -1112,6 +1121,10 @@
       {
         "original": "Fisianna",
         "translation": "菲西安娜"
+      },
+      {
+        "original": "Fisianna Luvalle",
+        "translation": "菲西安娜·卢瓦尔"
       },
       {
         "original": "Fix",
@@ -1146,6 +1159,10 @@
         "translation": "弗罗斯蒂"
       },
       {
+        "original": "Fuka",
+        "translation": "芙卡"
+      },
+      {
         "original": "Fyn",
         "translation": "芬"
       },
@@ -1162,12 +1179,20 @@
         "translation": "加莉娜"
       },
       {
+        "original": "Garr",
+        "translation": "加尔"
+      },
+      {
         "original": "GASMASK",
         "translation": "防毒面具号"
       },
       {
         "original": "Gayll",
         "translation": "盖尔"
+      },
+      {
+        "original": "Gel Zon",
+        "translation": "杰尔·宗"
       },
       {
         "original": "Gene",
@@ -1182,6 +1207,10 @@
         "translation": "吉娅拉"
       },
       {
+        "original": "Giallo",
+        "translation": "贾洛"
+      },
+      {
         "original": "Gianna",
         "translation": "吉安娜"
       },
@@ -1190,8 +1219,16 @@
         "translation": "吉尔"
       },
       {
+        "original": "Ginny",
+        "translation": "金妮"
+      },
+      {
         "original": "Gisara",
         "translation": "吉萨拉"
+      },
+      {
+        "original": "Gnull",
+        "translation": "格努尔"
       },
       {
         "original": "Godi",
@@ -1214,6 +1251,18 @@
         "translation": "小绿"
       },
       {
+        "original": "Grettin ans Loderre",
+        "translation": "格雷廷·安斯·洛德雷"
+      },
+      {
+        "original": "Grimald",
+        "translation": "格里马尔德"
+      },
+      {
+        "original": "Gritswork",
+        "translation": "格里茨沃克"
+      },
+      {
         "original": "GT",
         "translation": "GT"
       },
@@ -1224,6 +1273,18 @@
       {
         "original": "Gwon",
         "translation": "格温"
+      },
+      {
+        "original": "Gyn",
+        "translation": "金"
+      },
+      {
+        "original": "Gyrich",
+        "translation": "吉里奇"
+      },
+      {
+        "original": "Hal Tucker",
+        "translation": "哈尔·塔克"
       },
       {
         "original": "Haley",
@@ -1242,8 +1303,16 @@
         "translation": "汉诺韦"
       },
       {
+        "original": "Harper",
+        "translation": "哈珀"
+      },
+      {
         "original": "Harru",
         "translation": "哈鲁"
+      },
+      {
+        "original": "Heckel",
+        "translation": "赫克尔"
       },
       {
         "original": "Heidrun",
@@ -1252,6 +1321,10 @@
       {
         "original": "Hélla",
         "translation": "赫拉"
+      },
+      {
+        "original": "Hendon Schulz",
+        "translation": "亨登·舒尔茨"
       },
       {
         "original": "Henrietta",
@@ -1310,6 +1383,14 @@
         "translation": "豪因"
       },
       {
+        "original": "Hrradurwarr gon-Steef",
+        "translation": "赫拉杜瓦尔·贡-斯蒂夫"
+      },
+      {
+        "original": "Hugh Colton",
+        "translation": "休·科尔顿"
+      },
+      {
         "original": "Hureya",
         "translation": "胡蕾娅"
       },
@@ -1324,10 +1405,6 @@
       {
         "original": "Ilaria",
         "translation": "伊拉莉娅"
-      },
-      {
-        "original": "Lari",
-        "translation": "拉莉"
       },
       {
         "original": "Iliziene",
@@ -1360,6 +1437,10 @@
       {
         "original": "Ironwall",
         "translation": "铁壁"
+      },
+      {
+        "original": "Issett",
+        "translation": "伊塞特"
       },
       {
         "original": "Ithzan",
@@ -1406,12 +1487,24 @@
         "translation": "贾斯瓦拉"
       },
       {
+        "original": "Jeiyt",
+        "translation": "杰伊特"
+      },
+      {
         "original": "Jell",
         "translation": "杰尔"
       },
       {
         "original": "Jenkins",
         "translation": "詹金斯"
+      },
+      {
+        "original": "Jenny",
+        "translation": "珍妮"
+      },
+      {
+        "original": "Jenta",
+        "translation": "延塔"
       },
       {
         "original": "Jerome",
@@ -1428,6 +1521,10 @@
       {
         "original": "Jesse Lyon-Bowner",
         "translation": "杰西·莱昂-鲍纳"
+      },
+      {
+        "original": "Jezebel",
+        "translation": "耶洗别"
       },
       {
         "original": "Jezzy",
@@ -1464,6 +1561,10 @@
       {
         "original": "Jurraya",
         "translation": "朱拉雅"
+      },
+      {
+        "original": "K’ohel Amubes",
+        "translation": "科赫尔·阿穆贝斯"
       },
       {
         "original": "Kaede",
@@ -1514,10 +1615,6 @@
         "translation": "凯斯·博基尔"
       },
       {
-        "original": "Krymhilde",
-        "translation": "克里姆希尔德"
-      },
-      {
         "original": "Kaska",
         "translation": "卡斯卡"
       },
@@ -1534,6 +1631,10 @@
         "translation": "卡托姆·奥斯古德"
       },
       {
+        "original": "Kay",
+        "translation": "凯"
+      },
+      {
         "original": "Kayla",
         "translation": "凯拉"
       },
@@ -1542,8 +1643,16 @@
         "translation": "卡兹拉与洛尔"
       },
       {
+        "original": "Kellah",
+        "translation": "凯拉"
+      },
+      {
         "original": "Kelly",
         "translation": "凯莉"
+      },
+      {
+        "original": "Kelly Epona",
+        "translation": "凯莉·埃波娜"
       },
       {
         "original": "Kenka",
@@ -1598,6 +1707,10 @@
         "translation": "克里姆"
       },
       {
+        "original": "Krymhilde",
+        "translation": "克里姆希尔德"
+      },
+      {
         "original": "Kryz",
         "translation": "克瑞兹"
       },
@@ -1610,8 +1723,24 @@
         "translation": "凯里斯"
       },
       {
+        "original": "Kythi",
+        "translation": "凯西"
+      },
+      {
+        "original": "Ladron Ganre",
+        "translation": "拉德隆·甘雷"
+      },
+      {
+        "original": "Lah",
+        "translation": "拉"
+      },
+      {
         "original": "Laklan",
         "translation": "拉克兰"
+      },
+      {
+        "original": "Lana",
+        "translation": "拉娜"
       },
       {
         "original": "Land Railer",
@@ -1620,6 +1749,10 @@
       {
         "original": "Lane",
         "translation": "莱恩"
+      },
+      {
+        "original": "Lari",
+        "translation": "拉莉"
       },
       {
         "original": "LDC",
@@ -1634,12 +1767,24 @@
         "translation": "李"
       },
       {
+        "original": "Leielor",
+        "translation": "莱伊洛尔"
+      },
+      {
+        "original": "Leila Harper",
+        "translation": "莱拉·哈珀"
+      },
+      {
         "original": "Leitha",
         "translation": "莱萨"
       },
       {
         "original": "Lerris",
         "translation": "莱里斯"
+      },
+      {
+        "original": "Lethice",
+        "translation": "莱蒂丝"
       },
       {
         "original": "Liamme",
@@ -1658,8 +1803,20 @@
         "translation": "莉莉安娜·阿莱兹拉"
       },
       {
+        "original": "Lily Flowwie",
+        "translation": "莉莉花花"
+      },
+      {
         "original": "Linera Gerie",
         "translation": "莉内拉·杰莉"
+      },
+      {
+        "original": "Lini",
+        "translation": "莉妮"
+      },
+      {
+        "original": "Lino",
+        "translation": "利诺"
       },
       {
         "original": "Linxx",
@@ -1690,6 +1847,10 @@
         "translation": "洛佩"
       },
       {
+        "original": "Loraidice",
+        "translation": "洛莱戴斯"
+      },
+      {
         "original": "Lorelei",
         "translation": "洛蕾莱"
       },
@@ -1712,6 +1873,14 @@
       {
         "original": "Lund",
         "translation": "伦德"
+      },
+      {
+        "original": "Lusina",
+        "translation": "卢西娜"
+      },
+      {
+        "original": "Lynnette",
+        "translation": "琳内特"
       },
       {
         "original": "Lyon-Bowner",
@@ -1738,8 +1907,16 @@
         "translation": "玛布斯"
       },
       {
+        "original": "Mace",
+        "translation": "梅斯"
+      },
+      {
         "original": "Madame Brillig",
         "translation": "布里利格夫人"
+      },
+      {
+        "original": "Madame Many",
+        "translation": "万千夫人"
       },
       {
         "original": "Mags",
@@ -1756,6 +1933,10 @@
       {
         "original": "Malai",
         "translation": "玛莱"
+      },
+      {
+        "original": "Maria Snyder",
+        "translation": "玛丽亚·斯奈德"
       },
       {
         "original": "Marik",
@@ -1794,6 +1975,10 @@
         "translation": "梅尔·伊索尔特"
       },
       {
+        "original": "Melly",
+        "translation": "梅莉"
+      },
+      {
         "original": "Merchant Queen",
         "translation": "商人女王"
       },
@@ -1814,6 +1999,10 @@
         "translation": "米卡"
       },
       {
+        "original": "Mikhail",
+        "translation": "米哈伊尔"
+      },
+      {
         "original": "Miko",
         "translation": "美子"
       },
@@ -1828,6 +2017,14 @@
       {
         "original": "Milly",
         "translation": "米莉"
+      },
+      {
+        "original": "Milly Bayes",
+        "translation": "米莉·贝叶斯"
+      },
+      {
+        "original": "Minuet",
+        "translation": "米纽埃特"
       },
       {
         "original": "Mirase",
@@ -1862,8 +2059,16 @@
         "translation": "莫妮卡"
       },
       {
+        "original": "Moon Sprite",
+        "translation": "月精灵"
+      },
+      {
         "original": "Ms. Kittie",
         "translation": "基蒂女士"
+      },
+      {
+        "original": "Muro",
+        "translation": "穆罗"
       },
       {
         "original": "Myr Infected Queen",
@@ -1882,12 +2087,12 @@
         "translation": "米萨"
       },
       {
-        "original": "Naleen Brothers",
-        "translation": "纳林兄弟"
-      },
-      {
         "original": "Nahri",
         "translation": "纳赫里"
+      },
+      {
+        "original": "Naleen Brothers",
+        "translation": "纳林兄弟"
       },
       {
         "original": "Nalu",
@@ -1922,6 +2127,10 @@
         "translation": "奈娜"
       },
       {
+        "original": "Negi Korrin",
+        "translation": "内吉·科林"
+      },
+      {
         "original": "Nehzara",
         "translation": "内扎拉"
       },
@@ -1942,12 +2151,20 @@
         "translation": "内芙莉"
       },
       {
+        "original": "Nevrie Redarra",
+        "translation": "内芙莉·雷达拉"
+      },
+      {
         "original": "Nico",
         "translation": "尼科"
       },
       {
         "original": "Niddhy",
         "translation": "妮蒂"
+      },
+      {
+        "original": "Nikky",
+        "translation": "尼基"
       },
       {
         "original": "Nimue",
@@ -1970,8 +2187,28 @@
         "translation": "尼瓦斯·奥克索内夫"
       },
       {
+        "original": "Nova",
+        "translation": "诺瓦"
+      },
+      {
+        "original": "Nua Spreadsalot",
+        "translation": "努阿·扩穴无双"
+      },
+      {
         "original": "Nuka Raider",
         "translation": "努卡掠夺者"
+      },
+      {
+        "original": "Nurse Amanda Carter",
+        "translation": "阿曼达·卡特护士"
+      },
+      {
+        "original": "Nurse Cookie / Cookie",
+        "translation": "曲奇护士 / 曲奇"
+      },
+      {
+        "original": "Nusha",
+        "translation": "努莎"
       },
       {
         "original": "Nykke",
@@ -1990,12 +2227,24 @@
         "translation": "尼瑞安公主"
       },
       {
+        "original": "Nyssis",
+        "translation": "妮西丝"
+      },
+      {
         "original": "Ogram",
         "translation": "奥格拉姆"
       },
       {
         "original": "Ohrskun",
         "translation": "奥尔斯昆"
+      },
+      {
+        "original": "Oht’ak",
+        "translation": "奥塔克"
+      },
+      {
+        "original": "Olivia Greene",
+        "translation": "奥莉维亚·格林"
       },
       {
         "original": "Olympia",
@@ -2006,6 +2255,10 @@
         "translation": "昂苏拉"
       },
       {
+        "original": "Opal",
+        "translation": "欧珀"
+      },
+      {
         "original": "Ophia",
         "translation": "欧菲娅"
       },
@@ -2014,8 +2267,16 @@
         "translation": "奥里克斯"
       },
       {
+        "original": "Orvil",
+        "translation": "奥维尔"
+      },
+      {
         "original": "Overqueen",
         "translation": "至高女王"
+      },
+      {
+        "original": "Overqueen Ysolte",
+        "translation": "至高女王伊索尔特"
       },
       {
         "original": "Overseer Maike",
@@ -2032,6 +2293,14 @@
       {
         "original": "Paulette",
         "translation": "波莱特"
+      },
+      {
+        "original": "Paullie",
+        "translation": "波莉"
+      },
+      {
+        "original": "Paullie Pally",
+        "translation": "波莉好伙伴"
       },
       {
         "original": "Penny",
@@ -2066,12 +2335,24 @@
         "translation": "海盗佣兵"
       },
       {
+        "original": "Ponciano",
+        "translation": "庞西亚诺"
+      },
+      {
+        "original": "Pony",
+        "translation": "波尼"
+      },
+      {
         "original": "Prai Ellit",
         "translation": "普莱·埃利特"
       },
       {
         "original": "President Zemmran",
         "translation": "泽姆兰总裁"
+      },
+      {
+        "original": "Prue",
+        "translation": "普鲁"
       },
       {
         "original": "Pump-king",
@@ -2094,8 +2375,16 @@
         "translation": "奎尔"
       },
       {
+        "original": "Queen Fuzzlebottom",
+        "translation": "毛绒臀女王"
+      },
+      {
         "original": "Queen of the Deep",
         "translation": "深海女王"
+      },
+      {
+        "original": "Queen of the Deep Lake",
+        "translation": "深湖女王"
       },
       {
         "original": "Queen Taivra",
@@ -2116,6 +2405,10 @@
       {
         "original": "Quinn",
         "translation": "奎因"
+      },
+      {
+        "original": "R.K. Lah",
+        "translation": "RK·拉"
       },
       {
         "original": "Radium Lily",
@@ -2158,12 +2451,32 @@
         "translation": "蕾娅"
       },
       {
+        "original": "Reathe",
+        "translation": "瑞丝"
+      },
+      {
         "original": "Redd",
         "translation": "雷德"
       },
       {
         "original": "Regina Kasmiran",
         "translation": "蕾吉娜·卡斯米兰"
+      },
+      {
+        "original": "Reina",
+        "translation": "蕾娜"
+      },
+      {
+        "original": "Relioel",
+        "translation": "雷利奥尔"
+      },
+      {
+        "original": "Rella",
+        "translation": "蕾拉"
+      },
+      {
+        "original": "Relly",
+        "translation": "雷利"
       },
       {
         "original": "Remi-Kellen Lah",
@@ -2180,6 +2493,14 @@
       {
         "original": "Rhenesuune",
         "translation": "雷内桑"
+      },
+      {
+        "original": "Rhy’nor Sketheyth",
+        "translation": "莱诺尔·斯凯塞斯"
+      },
+      {
+        "original": "Rick",
+        "translation": "里克"
       },
       {
         "original": "Right",
@@ -2214,20 +2535,40 @@
         "translation": "RK·拉"
       },
       {
-        "original": "R.K. Lah",
-        "translation": "RK·拉"
+        "original": "Roddy",
+        "translation": "罗迪"
+      },
+      {
+        "original": "Roeliel",
+        "translation": "罗艾莉尔"
+      },
+      {
+        "original": "Roll Fizzlebeef",
+        "translation": "罗尔·菲泽尔比夫"
       },
       {
         "original": "Roo",
         "translation": "露"
       },
       {
+        "original": "Rorg",
+        "translation": "罗格"
+      },
+      {
         "original": "Rosha",
         "translation": "罗莎"
       },
       {
+        "original": "Roxanne",
+        "translation": "罗克珊"
+      },
+      {
         "original": "Roxy",
         "translation": "罗克茜"
+      },
+      {
+        "original": "Roxy Aiken",
+        "translation": "罗克茜·艾肯"
       },
       {
         "original": "Roy",
@@ -2242,8 +2583,20 @@
         "translation": "鲁米"
       },
       {
+        "original": "Runi",
+        "translation": "露妮"
+      },
+      {
         "original": "Rusher",
         "translation": "冲袭者"
+      },
+      {
+        "original": "Sabbidoo",
+        "translation": "萨比嘟"
+      },
+      {
+        "original": "Sabbiedoo",
+        "translation": "萨比嘟"
       },
       {
         "original": "Sabrae",
@@ -2278,12 +2631,20 @@
         "translation": "萨穆伦丝·泰拉索"
       },
       {
+        "original": "Sand Mother",
+        "translation": "沙之母"
+      },
+      {
         "original": "Sannomus",
         "translation": "萨诺姆斯"
       },
       {
         "original": "Sannomus Erin",
         "translation": "萨诺姆斯·艾琳"
+      },
+      {
+        "original": "Sanura",
+        "translation": "萨努拉"
       },
       {
         "original": "Sarrin",
@@ -2304,6 +2665,14 @@
       {
         "original": "Schraesta",
         "translation": "施雷斯塔"
+      },
+      {
+        "original": "Sci'Koh",
+        "translation": "赛·科"
+      },
+      {
+        "original": "Sci’Koh",
+        "translation": "赛·科"
       },
       {
         "original": "Scout",
@@ -2342,8 +2711,32 @@
         "translation": "塞拉"
       },
       {
+        "original": "Seresh",
+        "translation": "塞雷什"
+      },
+      {
+        "original": "Sergeant Venna",
+        "translation": "维娜中士"
+      },
+      {
         "original": "Shade",
         "translation": "暗影"
+      },
+      {
+        "original": "Shaia",
+        "translation": "莎娅"
+      },
+      {
+        "original": "Shalena",
+        "translation": "莎莲娜"
+      },
+      {
+        "original": "Shams",
+        "translation": "莎姆斯"
+      },
+      {
+        "original": "Shar Lot Ebb",
+        "translation": "莎·洛特·埃布"
       },
       {
         "original": "Sharon",
@@ -2362,6 +2755,10 @@
         "translation": "谢普·达诺克"
       },
       {
+        "original": "Sherra",
+        "translation": "谢拉"
+      },
+      {
         "original": "Sherry",
         "translation": "雪莉"
       },
@@ -2370,16 +2767,32 @@
         "translation": "希娅蕾"
       },
       {
+        "original": "Shierra",
+        "translation": "希耶拉"
+      },
+      {
         "original": "Shizuya",
         "translation": "静夜"
+      },
+      {
+        "original": "Shoana",
+        "translation": "肖安娜"
       },
       {
         "original": "Shock Hopper",
         "translation": "电击跳虫"
       },
       {
+        "original": "Shou",
+        "translation": "绍"
+      },
+      {
         "original": "Shourya Mokuzai",
         "translation": "绍里亚·莫库扎伊"
+      },
+      {
+        "original": "Siam",
+        "translation": "西娅姆"
       },
       {
         "original": "Sieg",
@@ -2390,12 +2803,24 @@
         "translation": "齐格伍尔夫"
       },
       {
+        "original": "Simone",
+        "translation": "西蒙娜"
+      },
+      {
         "original": "Siobhan",
         "translation": "西沃恩"
       },
       {
-        "original": "Simone",
-        "translation": "西蒙娜"
+        "original": "Sister Bambi",
+        "translation": "班比修女"
+      },
+      {
+        "original": "Sister Serena",
+        "translation": "塞蕾娜修女"
+      },
+      {
+        "original": "Skaddy",
+        "translation": "斯卡迪"
       },
       {
         "original": "Sloan",
@@ -2406,12 +2831,12 @@
         "translation": "索福拉"
       },
       {
-        "original": "Spidey",
-        "translation": "小蜘蛛"
-      },
-      {
         "original": "Spanner",
         "translation": "扳手"
+      },
+      {
+        "original": "Spidey",
+        "translation": "小蜘蛛"
       },
       {
         "original": "Sprat",
@@ -2426,6 +2851,10 @@
         "translation": "星蝰驾驶员"
       },
       {
+        "original": "Starchild",
+        "translation": "星之子"
+      },
+      {
         "original": "Stella",
         "translation": "斯特拉"
       },
@@ -2438,12 +2867,24 @@
         "translation": "斯蒂芬·厄森"
       },
       {
+        "original": "Sterre Marik",
+        "translation": "斯特尔·马里克"
+      },
+      {
         "original": "Storm Lancer",
         "translation": "风暴枪骑兵"
       },
       {
+        "original": "Strict-9",
+        "translation": "Strict-9"
+      },
+      {
         "original": "Sunmi",
         "translation": "善美"
+      },
+      {
+        "original": "Suze Ngoni",
+        "translation": "苏兹·恩戈尼"
       },
       {
         "original": "Suzeraigne Ngoni",
@@ -2452,6 +2893,10 @@
       {
         "original": "Sydian Matriarch",
         "translation": "西迪安女族长"
+      },
+      {
+        "original": "Sydney",
+        "translation": "悉尼"
       },
       {
         "original": "Sylvie",
@@ -2506,12 +2951,24 @@
         "translation": "坦克·坎农"
       },
       {
+        "original": "Taoth",
+        "translation": "陶特"
+      },
+      {
         "original": "Tara",
         "translation": "塔拉"
       },
       {
+        "original": "Tara Lockhard",
+        "translation": "塔拉·洛克哈德"
+      },
+      {
         "original": "Tarik",
         "translation": "塔里克"
+      },
+      {
+        "original": "Tarin",
+        "translation": "塔琳"
       },
       {
         "original": "Taror",
@@ -2566,6 +3023,10 @@
         "translation": "托特"
       },
       {
+        "original": "Thrash",
+        "translation": "鞭笞"
+      },
+      {
         "original": "Three-Dee",
         "translation": "三迪"
       },
@@ -2594,6 +3055,10 @@
         "translation": "蒂卡"
       },
       {
+        "original": "Tinhead",
+        "translation": "铁皮脑袋"
+      },
+      {
         "original": "Titania Fucklaw",
         "translation": "泰坦妮娅·法克洛"
       },
@@ -2606,12 +3071,28 @@
         "translation": "特拉科"
       },
       {
+        "original": "Tonn",
+        "translation": "托恩"
+      },
+      {
         "original": "Torra",
         "translation": "托拉"
       },
       {
         "original": "Traven",
         "translation": "特拉文"
+      },
+      {
+        "original": "Traven Reasner",
+        "translation": "特拉文·里斯纳"
+      },
+      {
+        "original": "Trey",
+        "translation": "特雷"
+      },
+      {
+        "original": "Tura",
+        "translation": "图拉"
       },
       {
         "original": "Turner",
@@ -2646,6 +3127,10 @@
         "translation": "乌莎米·奈卡尔"
       },
       {
+        "original": "Uther",
+        "translation": "乌瑟尔"
+      },
+      {
         "original": "Vaande",
         "translation": "凡德"
       },
@@ -2654,8 +3139,16 @@
         "translation": "万恩"
       },
       {
+        "original": "Valchenza Ulistaara Deduun",
+        "translation": "瓦尔琴扎·乌莉丝塔拉·德杜恩"
+      },
+      {
         "original": "Valden",
         "translation": "瓦尔登"
+      },
+      {
+        "original": "Valens",
+        "translation": "瓦伦斯"
       },
       {
         "original": "Vanesse",
@@ -2676,6 +3169,10 @@
       {
         "original": "Velta",
         "translation": "维尔塔"
+      },
+      {
+        "original": "Vena",
+        "translation": "维娜"
       },
       {
         "original": "Vermillion",
@@ -2706,6 +3203,14 @@
         "translation": "维多利亚·莫罗"
       },
       {
+        "original": "Victye",
+        "translation": "维克蒂"
+      },
+      {
+        "original": "Virtual Linny",
+        "translation": "虚拟琳妮"
+      },
+      {
         "original": "Vivi",
         "translation": "薇薇"
       },
@@ -2718,12 +3223,20 @@
         "translation": "沃尔里克斯"
       },
       {
+        "original": "Walnut",
+        "translation": "核桃"
+      },
+      {
         "original": "Walnut and Chestnut",
         "translation": "核桃与栗子"
       },
       {
         "original": "Walt",
         "translation": "沃尔特"
+      },
+      {
+        "original": "Watson",
+        "translation": "沃森"
       },
       {
         "original": "Wetra Hound",
@@ -2736,6 +3249,14 @@
       {
         "original": "Whimsey",
         "translation": "惠姆茜"
+      },
+      {
+        "original": "William B. Brannagan",
+        "translation": "威廉·B·布兰纳根"
+      },
+      {
+        "original": "Willow",
+        "translation": "威洛"
       },
       {
         "original": "Winston",
@@ -2754,8 +3275,16 @@
         "translation": "欣怡"
       },
       {
+        "original": "XO-Gyn",
+        "translation": "XO-金"
+      },
+      {
         "original": "Xotchi",
         "translation": "索奇"
+      },
+      {
+        "original": "Xotchi Tzall",
+        "translation": "索奇·扎尔"
       },
       {
         "original": "Yammi",
@@ -2774,12 +3303,28 @@
         "translation": "雅拉斯塔"
       },
       {
+        "original": "Yenn",
+        "translation": "延恩"
+      },
+      {
         "original": "Yiviri",
         "translation": "伊维里"
       },
       {
+        "original": "Ymgir",
+        "translation": "伊姆吉尔"
+      },
+      {
         "original": "Yoma",
         "translation": "尤玛"
+      },
+      {
+        "original": "Yondi",
+        "translation": "永迪"
+      },
+      {
+        "original": "Yvonne",
+        "translation": "伊冯"
       },
       {
         "original": "Yzi",
@@ -2792,6 +3337,10 @@
       {
         "original": "Zalinda",
         "translation": "扎琳达"
+      },
+      {
+        "original": "Zane",
+        "translation": "赞恩"
       },
       {
         "original": "Zarduk & Yuri",
@@ -2824,531 +3373,6 @@
       {
         "original": "Zo’dee",
         "translation": "佐迪"
-      },
-      {
-        "original": "Sanura",
-        "translation": "萨努拉"
-      },
-      {
-        "original": "Sand Mother",
-        "translation": "沙之母"
-      },
-      {
-        "original": "Yvonne",
-        "translation": "伊冯"
-      },
-      {
-        "original": "Lynnette",
-        "translation": "琳内特"
-      },
-      {
-        "original": "Roxanne",
-        "translation": "罗克珊"
-      },
-      {
-        "original": "Elijah",
-        "translation": "伊莱贾"
-      },
-      {
-        "original": "Dabbebieth",
-        "translation": "达贝比埃斯"
-      },
-      {
-        "original": "Dabebbieth",
-        "translation": "达贝比埃斯"
-      },
-      {
-        "original": "Heckel",
-        "translation": "赫克尔"
-      },
-      {
-        "original": "Jezebel",
-        "translation": "耶洗别"
-      },
-      {
-        "original": "Relly",
-        "translation": "雷利"
-      },
-      {
-        "original": "Ladron Ganre",
-        "translation": "拉德隆·甘雷"
-      },
-      {
-        "original": "Empress Yalla Araemika Elerra XVII",
-        "translation": "雅拉·阿雷米卡·埃莱拉十七世"
-      },
-      {
-        "original": "Grettin ans Loderre",
-        "translation": "格雷廷·安斯·洛德雷"
-      },
-      {
-        "original": "Hendon Schulz",
-        "translation": "亨登·舒尔茨"
-      },
-      {
-        "original": "Opal",
-        "translation": "欧珀"
-      },
-      {
-        "original": "Lusina",
-        "translation": "卢西娜"
-      },
-      {
-        "original": "Shams",
-        "translation": "莎姆斯"
-      },
-      {
-        "original": "Yenn",
-        "translation": "延恩"
-      },
-      {
-        "original": "Eshe",
-        "translation": "埃谢"
-      },
-      {
-        "original": "Amaya",
-        "translation": "阿玛雅"
-      },
-      {
-        "original": "Feren",
-        "translation": "费伦"
-      },
-      {
-        "original": "Shaia",
-        "translation": "莎娅"
-      },
-      {
-        "original": "Tarin",
-        "translation": "塔琳"
-      },
-      {
-        "original": "Dr. Ketria",
-        "translation": "凯特里娅医生"
-      },
-      {
-        "original": "Dian Zurovec",
-        "translation": "迪安·祖罗维克"
-      },
-      {
-        "original": "Sister Bambi",
-        "translation": "班比修女"
-      },
-      {
-        "original": "Sister Serena",
-        "translation": "塞蕾娜修女"
-      },
-      {
-        "original": "Victye",
-        "translation": "维克蒂"
-      },
-      {
-        "original": "Evening Everly",
-        "translation": "伊芙宁·埃弗莉"
-      },
-      {
-        "original": "Fisianna Luvalle",
-        "translation": "菲西安娜·卢瓦尔"
-      },
-      {
-        "original": "Giallo",
-        "translation": "贾洛"
-      },
-      {
-        "original": "Gyn",
-        "translation": "金"
-      },
-      {
-        "original": "XO-Gyn",
-        "translation": "XO-金"
-      },
-      {
-        "original": "Agent Gyn",
-        "translation": "金特工"
-      },
-      {
-        "original": "Ginny",
-        "translation": "金妮"
-      },
-      {
-        "original": "Boshra",
-        "translation": "博什拉"
-      },
-      {
-        "original": "Breast Boobily",
-        "translation": "波霸·波比莉"
-      },
-      {
-        "original": "Crystal Shopkeeper",
-        "translation": "晶体店主"
-      },
-      {
-        "original": "Overqueen Ysolte",
-        "translation": "至高女王伊索尔特"
-      },
-      {
-        "original": "Dr. Lessau",
-        "translation": "莱索医生"
-      },
-      {
-        "original": "Dr. Ovvi",
-        "translation": "奥维医生"
-      },
-      {
-        "original": "Fenraus",
-        "translation": "芬劳斯"
-      },
-      {
-        "original": "Harper",
-        "translation": "哈珀"
-      },
-      {
-        "original": "Alexandra",
-        "translation": "亚历山德拉"
-      },
-      {
-        "original": "Antrias",
-        "translation": "安特里亚斯"
-      },
-      {
-        "original": "Attica",
-        "translation": "阿蒂卡"
-      },
-      {
-        "original": "Shierra",
-        "translation": "希耶拉"
-      },
-      {
-        "original": "Farine",
-        "translation": "法琳"
-      },
-      {
-        "original": "Ben",
-        "translation": "本"
-      },
-      {
-        "original": "Beth",
-        "translation": "贝丝"
-      },
-      {
-        "original": "Deesl",
-        "translation": "迪斯尔"
-      },
-      {
-        "original": "Angel",
-        "translation": "安吉尔"
-      },
-      {
-        "original": "Reathe",
-        "translation": "瑞丝"
-      },
-      {
-        "original": "Queen Fuzzlebottom",
-        "translation": "毛绒臀女王"
-      },
-      {
-        "original": "Ambassador Leithan",
-        "translation": "莱坦人大使"
-      },
-      {
-        "original": "Chiaki",
-        "translation": "千秋"
-      },
-      {
-        "original": "Dahnahys",
-        "translation": "达纳希斯"
-      },
-      {
-        "original": "Kellah",
-        "translation": "凯拉"
-      },
-      {
-        "original": "Lino",
-        "translation": "利诺"
-      },
-      {
-        "original": "Sci’Koh",
-        "translation": "赛·科"
-      },
-      {
-        "original": "Sci'Koh",
-        "translation": "赛·科"
-      },
-      {
-        "original": "Shou",
-        "translation": "绍"
-      },
-      {
-        "original": "Virtual Linny",
-        "translation": "虚拟琳妮"
-      },
-      {
-        "original": "Lana",
-        "translation": "拉娜"
-      },
-      {
-        "original": "Amelia",
-        "translation": "阿米莉亚"
-      },
-      {
-        "original": "Colm",
-        "translation": "科尔姆"
-      },
-      {
-        "original": "Sydney",
-        "translation": "悉尼"
-      },
-      {
-        "original": "Xotchi Tzall",
-        "translation": "索奇·扎尔"
-      },
-      {
-        "original": "Anyxine Rhenesuune",
-        "translation": "安妮克辛·雷内桑"
-      },
-      {
-        "original": "Traven Reasner",
-        "translation": "特拉文·里斯纳"
-      },
-      {
-        "original": "Edotto",
-        "translation": "埃多托"
-      },
-      {
-        "original": "Issett",
-        "translation": "伊塞特"
-      },
-      {
-        "original": "Willow",
-        "translation": "威洛"
-      },
-      {
-        "original": "Nusha",
-        "translation": "努莎"
-      },
-      {
-        "original": "Walnut",
-        "translation": "核桃"
-      },
-      {
-        "original": "Chestnut",
-        "translation": "栗子"
-      },
-      {
-        "original": "Queen of the Deep Lake",
-        "translation": "深湖女王"
-      },
-      {
-        "original": "Lah",
-        "translation": "拉"
-      },
-      {
-        "original": "William B. Brannagan",
-        "translation": "威廉·B·布兰纳根"
-      },
-      {
-        "original": "Benedict Ausar",
-        "translation": "本尼迪克特·奥萨"
-      },
-      {
-        "original": "Commander Lorna Grence",
-        "translation": "洛娜·格伦斯指挥官"
-      },
-      {
-        "original": "B d’Alyso",
-        "translation": "B·达利索"
-      },
-      {
-        "original": "Nurse Amanda Carter",
-        "translation": "阿曼达·卡特护士"
-      },
-      {
-        "original": "Aina Berkanis",
-        "translation": "艾娜·贝尔卡尼斯"
-      },
-      {
-        "original": "Roxy Aiken",
-        "translation": "罗克茜·艾肯"
-      },
-      {
-        "original": "Crocell Vepar",
-        "translation": "克罗塞尔·维帕"
-      },
-      {
-        "original": "Suze Ngoni",
-        "translation": "苏兹·恩戈尼"
-      },
-      {
-        "original": "Kelly Epona",
-        "translation": "凯莉·埃波娜"
-      },
-      {
-        "original": "Nevrie Redarra",
-        "translation": "内芙莉·雷达拉"
-      },
-      {
-        "original": "Tara Lockhard",
-        "translation": "塔拉·洛克哈德"
-      },
-      {
-        "original": "Maria Snyder",
-        "translation": "玛丽亚·斯奈德"
-      },
-      {
-        "original": "Dr. Arno Kramer",
-        "translation": "阿诺·克雷默博士"
-      },
-      {
-        "original": "Jenta",
-        "translation": "延塔"
-      },
-      {
-        "original": "Madame Many",
-        "translation": "万千夫人"
-      },
-      {
-        "original": "Ymgir",
-        "translation": "伊姆吉尔"
-      },
-      {
-        "original": "Casey Lang / Doctor Lang",
-        "translation": "凯茜·朗 / 朗博士"
-      },
-      {
-        "original": "Adam Brooks",
-        "translation": "亚当·布鲁克斯"
-      },
-      {
-        "original": "Cameron Davis",
-        "translation": "卡梅伦·戴维斯"
-      },
-      {
-        "original": "Olivia Greene",
-        "translation": "奥莉维亚·格林"
-      },
-      {
-        "original": "Grimald",
-        "translation": "格里马尔德"
-      },
-      {
-        "original": "Erda",
-        "translation": "厄尔达"
-      },
-      {
-        "original": "Orvil",
-        "translation": "奥维尔"
-      },
-      {
-        "original": "Uther",
-        "translation": "乌瑟尔"
-      },
-      {
-        "original": "Cocksure",
-        "translation": "科克肖"
-      },
-      {
-        "original": "Breast",
-        "translation": "波霸"
-      },
-      {
-        "original": "Mace",
-        "translation": "梅斯"
-      },
-      {
-        "original": "Carmelita Montoya",
-        "translation": "卡梅莉塔·蒙托亚"
-      },
-      {
-        "original": "Nurse Cookie / Cookie",
-        "translation": "曲奇护士 / 曲奇"
-      },
-      {
-        "original": "Dah’Nah’ys",
-        "translation": "达纳希斯"
-      },
-      {
-        "original": "Siam",
-        "translation": "西娅姆"
-      },
-      {
-        "original": "Muro",
-        "translation": "穆罗"
-      },
-      {
-        "original": "Nua Spreadsalot",
-        "translation": "努阿·扩穴无双"
-      },
-      {
-        "original": "Gyrich",
-        "translation": "吉里奇"
-      },
-      {
-        "original": "Asa",
-        "translation": "阿萨"
-      },
-      {
-        "original": "Tonn",
-        "translation": "托恩"
-      },
-      {
-        "original": "Valchenza Ulistaara Deduun",
-        "translation": "瓦尔琴扎·乌莉丝塔拉·德杜恩"
-      },
-      {
-        "original": "Roll Fizzlebeef",
-        "translation": "罗尔·菲泽尔比夫"
-      },
-      {
-        "original": "Trey",
-        "translation": "特雷"
-      },
-      {
-        "original": "Zane",
-        "translation": "赞恩"
-      },
-      {
-        "original": "Rick",
-        "translation": "里克"
-      },
-      {
-        "original": "Hrradurwarr gon-Steef",
-        "translation": "赫拉杜瓦尔·贡-斯蒂夫"
-      },
-      {
-        "original": "Fen",
-        "translation": "Fen"
-      },
-      {
-        "original": "K’ohel Amubes",
-        "translation": "科赫尔·阿穆贝斯"
-      },
-      {
-        "original": "Dulcie",
-        "translation": "杜尔茜"
-      },
-      {
-        "original": "Roddy",
-        "translation": "罗迪"
-      },
-      {
-        "original": "Cheret",
-        "translation": "谢雷"
-      },
-      {
-        "original": "Eunie",
-        "translation": "尤妮"
-      },
-      {
-        "original": "Skaddy",
-        "translation": "斯卡迪"
-      },
-      {
-        "original": "Nikky",
-        "translation": "尼基"
-      },
-      {
-        "original": "Alan",
-        "translation": "艾伦",
-        "explain": ""
       }
     ],
     "Generic Characters": [
@@ -8230,6 +8254,10 @@
           "translation": "诱唇膏"
         },
         {
+          "original": "Loss Lichen",
+          "translation": "瘦身地衣"
+        },
+        {
           "original": "loss-lichen",
           "translation": "瘦身地衣"
         },
@@ -8612,6 +8640,22 @@
         {
           "original": "Insecticider",
           "translation": "虫化苹果酒"
+        },
+        {
+          "original": "Basic Bug Insecticider",
+          "translation": "基础虫型虫化苹果酒"
+        },
+        {
+          "original": "Beetle Boost Insecticider",
+          "translation": "甲虫强化虫化苹果酒"
+        },
+        {
+          "original": "Dragonfly Delight Insecticider",
+          "translation": "蜻蜓之悦虫化苹果酒"
+        },
+        {
+          "original": "Mantis-Morpher Insecticider",
+          "translation": "螳螂塑形虫化苹果酒"
         }
       ],
       "Restorative Item": [
@@ -8984,6 +9028,10 @@
           "translation": "仿生穴（塔玛妮）"
         },
         {
+          "original": "Bitch-Breaker 9000",
+          "translation": "荡妇调教者9000"
+        },
+        {
           "original": "Bubble Buddy",
           "translation": "泡泡伙伴"
         },
@@ -8998,6 +9046,10 @@
         {
           "original": "Deluxe terran dildo",
           "translation": "豪华人类假阳具"
+        },
+        {
+          "original": "Dhaalian Domitor",
+          "translation": "达尔支配者"
         },
         {
           "original": "Dildo Named 'Exgartuan'",
@@ -9022,6 +9074,10 @@
         {
           "original": "Hardlight Dildo",
           "translation": "硬光假阳具"
+        },
+        {
+          "original": "Hipdustinator",
+          "translation": "臀部掸尘器"
         },
         {
           "original": "HL Dildo",
@@ -9064,6 +9120,10 @@
           "translation": "凸点先生"
         },
         {
+          "original": "Mr. Cuddlydoo",
+          "translation": "抱抱先生"
+        },
+        {
           "original": "Mr. Floppycock",
           "translation": "软屌先生"
         },
@@ -9078,6 +9138,10 @@
         {
           "original": "Puppy-Kitten",
           "translation": "小狗小猫"
+        },
+        {
+          "original": "Puppy-Kitten Dildo",
+          "translation": "小狗小猫假阳具"
         },
         {
           "original": "Savicite Dildo",
@@ -9102,18 +9166,6 @@
         {
           "original": "Terran Dildo",
           "translation": "人类假阳具"
-        },
-        {
-          "original": "Puppy-Kitten Dildo",
-          "translation": "小狗小猫假阳具"
-        },
-        {
-          "original": "Bitch-Breaker 9000",
-          "translation": "荡妇调教者9000"
-        },
-        {
-          "original": "Mr. Cuddlydoo",
-          "translation": "抱抱先生"
         }
       ],
       "Miscellaneous Item": [
@@ -10023,7 +10075,7 @@
       "Unique Item": [
         {
           "original": "Land Railer",
-          "translation": "陆行碾压者"
+          "translation": "陆地碾压者"
         },
         {
           "original": "Aegis Light Machinegun",
@@ -12633,6 +12685,10 @@
         "translation": "巨人杀手"
       },
       {
+        "original": "Glossy Scales",
+        "translation": "光泽鳞片"
+      },
+      {
         "original": "Gravidic Disruptor",
         "translation": "重力干扰器"
       },
@@ -12703,6 +12759,10 @@
       {
         "original": "Hung",
         "translation": "巨根"
+      },
+      {
+        "original": "Hypercock Dock",
+        "translation": "巨鸡巴对接"
       },
       {
         "original": "Hypermilky",
@@ -12953,6 +13013,10 @@
         "translation": "灵能调谐活力"
       },
       {
+        "original": "Pussy Pump",
+        "translation": "小穴泵"
+      },
+      {
         "original": "Quickdraw",
         "translation": "快速拔枪"
       },
@@ -13081,6 +13145,10 @@
         "translation": "静电打击"
       },
       {
+        "original": "STD Immune",
+        "translation": "性病免疫"
+      },
+      {
         "original": "Stealth Field Generator",
         "translation": "隐形场发生器"
       },
@@ -13091,10 +13159,6 @@
       {
         "original": "Sterile",
         "translation": "绝育"
-      },
-      {
-        "original": "STD Immune",
-        "translation": "性病免疫"
       },
       {
         "original": "Sturm And Drang",
@@ -13219,14 +13283,6 @@
       {
         "original": "Zaika Inflation",
         "translation": "扎伊卡膨胀"
-      },
-      {
-        "original": "Hypercock Dock",
-        "translation": "巨鸡巴对接"
-      },
-      {
-        "original": "Pussy Pump",
-        "translation": "小穴泵"
       }
     ],
     "Pregnancy": [
@@ -15548,14 +15604,6 @@
     "Organizations": {
       "Corporations": [
         {
-          "original": "FenCo",
-          "translation": "芬科公司"
-        },
-        {
-          "original": "Fenrir Robotics",
-          "translation": "芬里尔机器人公司"
-        },
-        {
           "original": "Aegis",
           "translation": "神盾"
         },
@@ -15574,6 +15622,10 @@
         {
           "original": "ApoSynthesis",
           "translation": "阿波合成"
+        },
+        {
+          "original": "Baryonical Ltd",
+          "translation": "重子有限公司"
         },
         {
           "original": "Bell-Isle/Grunmann",
@@ -15596,8 +15648,40 @@
           "translation": "卡斯科技"
         },
         {
+          "original": "Champeon",
+          "translation": "Champeon"
+        },
+        {
           "original": "Envyoidics",
           "translation": "恩维奥迪克斯"
+        },
+        {
+          "original": "FenCo",
+          "translation": "芬科公司"
+        },
+        {
+          "original": "Fenrir Robotics",
+          "translation": "芬里尔机器人公司"
+        },
+        {
+          "original": "GabMart Threadz",
+          "translation": "加布玛特服饰"
+        },
+        {
+          "original": "GalacNet",
+          "translation": "GalacNet"
+        },
+        {
+          "original": "Girderbeam Technologies Ltd.",
+          "translation": "大梁科技有限公司"
+        },
+        {
+          "original": "Gyre Grand Camarilla",
+          "translation": "旋环大卡玛利拉"
+        },
+        {
+          "original": "Holliday Innovations",
+          "translation": "霍利迪创新公司"
         },
         {
           "original": "Humphard Incorporated",
@@ -15632,6 +15716,18 @@
           "translation": "马克斯公司"
         },
         {
+          "original": "Maxcorps",
+          "translation": "马克斯企业"
+        },
+        {
+          "original": "Naughty Wyvern",
+          "translation": "顽皮飞龙"
+        },
+        {
+          "original": "Ovvi Industries",
+          "translation": "奥维工业"
+        },
+        {
           "original": "Paragon",
           "translation": "典范公司"
         },
@@ -15642,6 +15738,10 @@
         {
           "original": "Phaedran Railway Corporation",
           "translation": "菲德拉铁路公司"
+        },
+        {
+          "original": "Power of MechMercs™",
+          "translation": "机械佣兵之力™"
         },
         {
           "original": "Pyrite",
@@ -15672,8 +15772,16 @@
           "translation": "空间站切割与载具打捞股份有限公司"
         },
         {
+          "original": "SagiTom",
+          "translation": "萨吉托姆"
+        },
+        {
           "original": "Snugglé",
           "translation": "舒适乐"
+        },
+        {
+          "original": "Spinarran Silk & Steel",
+          "translation": "斯皮纳兰丝绸与钢铁"
         },
         {
           "original": "Steele BioMed",
@@ -15722,50 +15830,6 @@
         {
           "original": "Xenogen Biotech",
           "translation": "异源生物科技"
-        },
-        {
-          "original": "Naughty Wyvern",
-          "translation": "顽皮飞龙"
-        },
-        {
-          "original": "Gyre Grand Camarilla",
-          "translation": "旋环大卡玛利拉"
-        },
-        {
-          "original": "SagiTom",
-          "translation": "萨吉托姆"
-        },
-        {
-          "original": "Spinarran Silk & Steel",
-          "translation": "斯皮纳兰丝绸与钢铁"
-        },
-        {
-          "original": "Baryonical Ltd",
-          "translation": "重子有限公司"
-        },
-        {
-          "original": "Power of MechMercs™",
-          "translation": "机械佣兵之力™"
-        },
-        {
-          "original": "GalacNet",
-          "translation": "GalacNet"
-        },
-        {
-          "original": "Champeon",
-          "translation": "Champeon"
-        },
-        {
-          "original": "Girderbeam Technologies Ltd.",
-          "translation": "大梁科技有限公司"
-        },
-        {
-          "original": "Holliday Innovations",
-          "translation": "霍利迪创新公司"
-        },
-        {
-          "original": "Maxcorps",
-          "translation": "马克斯企业"
         }
       ],
       "Factions": [
@@ -16101,24 +16165,12 @@
     },
     "Technologies": [
       {
-        "original": "chymical / chymerist",
-        "translation": "化学物质 / 化学家"
-      },
-      {
-        "original": "Geoffries tube / Geoffries tubes",
-        "translation": "杰弗里斯应急管道"
-      },
-      {
-        "original": "QuanComms",
-        "translation": "量子通讯"
-      },
-      {
-        "original": "Dong Drainer",
-        "translation": "肉棒榨汁器"
-      },
-      {
         "original": "A.B.Curse",
         "translation": "A.B.Curse"
+      },
+      {
+        "original": "Advanced Intelligences Mechanisation",
+        "translation": "高级智能机械化区"
       },
       {
         "original": "anti-agathics",
@@ -16141,20 +16193,12 @@
         "translation": "布伦德尔限制"
       },
       {
-        "original": "Gabscript",
-        "translation": "加比脚本"
-      },
-      {
-        "original": "Gemu",
-        "translation": "格姆"
-      },
-      {
-        "original": "Grim-R",
-        "translation": "魔典-R"
-      },
-      {
         "original": "chameleon silk",
         "translation": "变色龙丝绸"
+      },
+      {
+        "original": "chymical / chymerist",
+        "translation": "化学物质 / 化学家"
       },
       {
         "original": "Codex",
@@ -16163,6 +16207,10 @@
       {
         "original": "CODEX",
         "translation": "CODEX终端"
+      },
+      {
+        "original": "Codex-Link",
+        "translation": "CODEX链接"
       },
       {
         "original": "consentacles",
@@ -16177,14 +16225,6 @@
         "translation": "光幕"
       },
       {
-        "original": "ExtraNet",
-        "translation": "外联网"
-      },
-      {
-        "original": "extranet",
-        "translation": "外联网"
-      },
-      {
         "original": "DEE-SL",
         "translation": "DEE-SL"
       },
@@ -16193,32 +16233,72 @@
         "translation": "数字饮料分配器"
       },
       {
+        "original": "Dong Drainer",
+        "translation": "肉棒榨汁器"
+      },
+      {
+        "original": "extranet",
+        "translation": "外联网"
+      },
+      {
+        "original": "ExtraNet",
+        "translation": "外联网"
+      },
+      {
+        "original": "Extraplanetary Guardian Galleon",
+        "translation": "星外守护者巨舰"
+      },
+      {
         "original": "FlexMetal",
         "translation": "柔性金属"
       },
       {
-        "original": "Geckoglue",
-        "translation": "壁虎胶"
+        "original": "flush vents",
+        "translation": "排放口"
+      },
+      {
+        "original": "Gabscript",
+        "translation": "加比脚本"
       },
       {
         "original": "GalLink",
         "translation": "银河缘"
       },
       {
-        "original": "Hardlight",
-        "translation": "硬光"
+        "original": "Geckoglue",
+        "translation": "壁虎胶"
       },
       {
-        "original": "Hologram",
-        "translation": "全息影像"
+        "original": "Gemu",
+        "translation": "格姆"
+      },
+      {
+        "original": "Geoffries tube / Geoffries tubes",
+        "translation": "杰弗里斯应急管道"
+      },
+      {
+        "original": "Grim-R",
+        "translation": "魔典-R"
+      },
+      {
+        "original": "Hardlight",
+        "translation": "硬光"
       },
       {
         "original": "holocam",
         "translation": "全息摄像机"
       },
       {
+        "original": "Hologram",
+        "translation": "全息影像"
+      },
+      {
         "original": "Horse-Cock",
         "translation": "马根药剂"
+      },
+      {
+        "original": "Investigative Viridiplantae Yard",
+        "translation": "绿植调查园"
       },
       {
         "original": "Kazimsta",
@@ -16265,8 +16345,28 @@
         "translation": "奥克索尼姆"
       },
       {
+        "original": "polysteel",
+        "translation": "聚合钢"
+      },
+      {
+        "original": "Project Zero",
+        "translation": "零号计划"
+      },
+      {
+        "original": "QuanComms",
+        "translation": "量子通讯"
+      },
+      {
         "original": "Repulsor",
         "translation": "反重力装置"
+      },
+      {
+        "original": "Seeder",
+        "translation": "播种舱"
+      },
+      {
+        "original": "Seeders",
+        "translation": "播种舱"
       },
       {
         "original": "spinarran silk",
@@ -16285,16 +16385,16 @@
         "translation": "亚光速引擎"
       },
       {
-        "original": "Seeder",
-        "translation": "播种舱"
-      },
-      {
-        "original": "Seeders",
-        "translation": "播种舱"
+        "original": "tholettobimium",
+        "translation": "托莱托比姆元素"
       },
       {
         "original": "Tungsten Dome",
         "translation": "钨穹顶"
+      },
+      {
+        "original": "Ultra Dense Degenerate Matter Turbine",
+        "translation": "超高密度简并物质涡轮机"
       },
       {
         "original": "ultralastic",
@@ -16305,40 +16405,20 @@
         "translation": "虚拟智能"
       },
       {
-        "original": "Warp Gate",
-        "translation": "跃迁门"
-      },
-      {
-        "original": "Warp tunnel",
-        "translation": "曲速隧道"
+        "original": "V69 engine",
+        "translation": "V69引擎"
       },
       {
         "original": "wabeship",
         "translation": "韦布舰"
       },
       {
-        "original": "flush vents",
-        "translation": "排放口"
+        "original": "Warp Gate",
+        "translation": "跃迁门"
       },
       {
-        "original": "polysteel",
-        "translation": "聚合钢"
-      },
-      {
-        "original": "Advanced Intelligences Mechanisation",
-        "translation": "高级智能机械化区"
-      },
-      {
-        "original": "Investigative Viridiplantae Yard",
-        "translation": "绿植调查园"
-      },
-      {
-        "original": "Extraplanetary Guardian Galleon",
-        "translation": "星外守护者巨舰"
-      },
-      {
-        "original": "Codex-Link",
-        "translation": "CODEX链接"
+        "original": "Warp tunnel",
+        "translation": "曲速隧道"
       }
     ],
     "Media and Works": [

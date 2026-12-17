@@ -5239,6 +5239,20 @@
           "translation": "催情气体",
           "matchMode": "exact"
         }
+      ],
+      "Dynamic NPC Display": [
+        {
+          "original": "TamaniCorp Employee",
+          "translation": "塔玛妮公司员工",
+          "matchMode": "exact"
+        }
+      ],
+      "Quest Display Names": [
+        {
+          "original": "The Masque",
+          "translation": "假面舞会",
+          "matchMode": "exact"
+        }
       ]
     }
   },

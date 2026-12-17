@@ -1655,7 +1655,7 @@
                 "安珀处于热潮期间无法使用此选项。希望不会持续太久...",
               ),
           0 === e
-            ? addButton(1, "交谈", W, "交谈", "与安珀交谈")
+            ? addButton(1, "交谈", G, "交谈", "与安珀交谈")
             : addDisabledButton(
                 1,
                 "交谈",
@@ -1951,12 +1951,12 @@
           ),
           pc.changeLust(5));
       }
-      function W() {
+      function G() {
         (clearOutput(),
           amber.header(),
           output("你想和安珀谈些什么？"),
           clearMenu(),
-          addButton(0, "过去", G, "过去", "询问安珀的过去。"),
+          addButton(0, "过去", W, "过去", "询问安珀的过去。"),
           crew(!0) > 0 &&
             addButton(
               1,
@@ -2029,7 +2029,7 @@
             ),
           addButton(14, "返回", window.amberInTheHold));
       }
-      function G() {
+      function W() {
         if (
           (clearOutput(),
           amber.header(),
@@ -2382,7 +2382,7 @@
               "\n\n<b>安珀现在只会找你满足她的性欲。</b>",
             ),
             (flags.AMBER_CREW_SEX = 0));
-        (processTime(5), clearMenu(), addButton(0, "下一个", W));
+        (processTime(5), clearMenu(), addButton(0, "下一个", G));
       }
       function K(e) {
         (clearOutput(),
@@ -2405,7 +2405,7 @@
               )),
           processTime(5),
           clearMenu(),
-          addButton(0, "下一个", W));
+          addButton(0, "下一个", G));
       }
       function F() {
         (clearOutput(),
@@ -2693,7 +2693,7 @@
               (flags.AMBER_TALK_STAGE = 5),
               processTime(3),
               clearMenu(),
-              addButton(0, "下一个", W))
+              addButton(0, "下一个", G))
             : (amber.dumbfuckDoses() >= 4
                 ? output(
                     "<i>“哇！你还给我带了</i>更多<i>药片，[pc.name]？”</i>安珀惊叹着问道。",
@@ -2775,7 +2775,7 @@
                       ? "她已经服用了安全剂量的上限。"
                       : "你得先弄到一些悸动剂。",
                   ),
-              addButton(14, "返回", W)));
+              addButton(14, "返回", G)));
       }
       function J() {
         (clearOutput(),
@@ -3192,7 +3192,7 @@
                     "\n\n<i>“好吧，”</i>安珀耸耸肩。<i>“想好了就告诉我，[pc.name]。”</i>",
                   )),
           clearMenu(),
-          addButton(0, "下一个", W));
+          addButton(0, "下一个", G));
       }
       function $() {
         switch ((clearOutput(), amber.header(), amber.throbbDoses())) {
@@ -7621,16 +7621,16 @@
           ),
           processTime(1),
           clearMenu(),
-          addButton(0, "招募", We, "招募", "再次让安珀登船。"),
+          addButton(0, "招募", Ge, "招募", "再次让安珀登船。"),
           addButton(
             1,
             "只是探望",
-            Ge,
+            We,
             "只是探望",
             "只是来打声招呼。",
           ));
       }
-      function We() {
+      function Ge() {
         (clearOutput(),
           amber.header(),
           author("Wsan"),
@@ -7669,7 +7669,7 @@
           clearMenu(),
           addButton(0, "下一个", mainGameMenu));
       }
-      function Ge() {
+      function We() {
         (clearOutput(),
           amber.header(),
           author("Wsan"),
@@ -11182,8 +11182,8 @@
         Lt,
         qt,
         _t,
-        Wt,
         Gt,
+        Wt,
         Dt,
         Rt,
         Kt,
@@ -27507,8 +27507,8 @@
                   author("William"),
                   output(
                     textify(
-                      Wt ||
-                        (Wt = (0, m.Z)([
+                      Gt ||
+                        (Gt = (0, m.Z)([
                           "\n\t\t你轻轻放下狗狗女孩，摇了摇头，拍了她屁股一巴掌，随后把她打发走。<i>“我晚些时候会来享用它！”</i>\n\t\t\n\t\t<i>“啊呜！人家甚至特意打扮过了！”</i>她撅嘴抱怨，但在走回不知什么地方时仍刻意大幅扭动胯部。看上去永远像条需要肉骨头的母狗。\n\t\t\n\t\t好女孩。\n\t\t",
                         ])),
                     ),
@@ -27533,8 +27533,8 @@
             author("William"),
             output(
               textify(
-                Gt ||
-                  (Gt = (0, m.Z)([
+                Wt ||
+                  (Wt = (0, m.Z)([
                     "\n\t回到<i>[pc_ship.theName]</i>上，你伸展双臂，随后注意到一个俗气的硬光显示屏，上面写着<b>“请舰长前往房间报到”</b>。屏幕仿佛察觉到你已经阅读并理解信息，随即滋滋消散，变成一枚机械小饰品。[var0\n\t\t|好吧，你愿意配合她们。\n\t\t|你翻了个白眼，脸颊却涌起淫荡的热意。\n\t]\n\t",
                   ])),
               ),
@@ -27657,8 +27657,8 @@
         Lo,
         qo,
         _o,
-        Wo,
         Go,
+        Wo,
         Do,
         Ro,
         Ko,
@@ -27894,8 +27894,8 @@
             rand(2)
               ? (output(
                   textify(
-                    Wo ||
-                      (Wo = (0, m.Z)([
+                    Go ||
+                      (Go = (0, m.Z)([
                         "你刚离开窗边向前冲，便突然涌起一阵恐惧。不仅前进方向完全陌生，身体大部分还必须经过自己正试图远离的那扇窗。果不其然，一双无比坚决的手抓住你的后躯，攥住任何够得着、适合充当把手的部位。\n\n\t\t你像上钩的鱼一样被拖回，后躯越过窗台进入房间，[pc.legsNoun]落地时徒劳踢动。你既无杠杆也无抓握点，根本无法抵抗身体被强行操纵；没过多久，你便半截挂在房屋外面，前腿和上半身除了扭动外什么也做不了。那双有力的手离开身体，但此时你已经几乎卡死，根本没有实际逃脱选择。你象征性地尝试几次，前后摇摆、努力伸展，却毫无成果。\n\n\t\t双手再次回来，把[pc.tail]扫到旁边，分开臀瓣，暴露[pc.asshole]和[pc.groin]。此刻你并不真正意外，但这仍是紧张时刻，尤其因为根本看不见袭击者。你没有等待太久。\n\n\t\t[pc.hasVagina\n\t\t\t|一分钟前还陷入皮肤、把你拖进来的粗糙手指，如今穿过阴唇径直插进肉穴；他意识到内部空间多么充裕后，整只手也迅速跟进。肉壁本能夹紧，他则扭动手指和拇指，从多个角度同时爱抚。你用鼻子喷气，摇摆后躯，为各处不一的快感刺激而喘息。\n\t\t\t|一大团浓稠唾液拍上括约肌，一根不耐烦的拇指紧随其后。他只旋转几圈涂开口水，便抵住[pc.asshole]，穿过肉环深入直肠。突然动作让你倒吸凉气，但仍在承受范围内。总体而言，这是稳定的热身；经过爱抚和更多唾液加入后，你觉得自己可以承受他计划施加的一切。\n\t\t]\n\n\t\t特拉根人从通道抽出，花了几秒做某件你看不见的事；还没来得及思考，龟头那无法错认的形状与触感便滑进臀缝，抵住后门。压力逐渐增加，随后胯部一推，你的肉环屈服于这不容拒绝的存在。\n\n\t\t粗大肉棒进入通道[pc.analVirgin|，探索从未有人触及的部位]时，你的后腿绷紧，肉壁本能夹住[creature.cockShape]入侵者。安诺的肉穴汁液黏滑地厚涂其上，让插入过程顺畅，但你仍必须承受他纯粹的尺寸，以及尖锐果断的动作。",
                       ])),
                   ),
@@ -27904,8 +27904,8 @@
                 output(
                   "\n\n" +
                     textify(
-                      Go ||
-                        (Go = (0, m.Z)([
+                      Wo ||
+                        (Wo = (0, m.Z)([
                           "\n\t\t他不给你任何热身机会；第一下只是接纳，从那以后便按照心意尽情猛干，凶狠地扩张你。双手抓住外墙，手指压在坚实表面以稳定飘飘欲仙的思绪，强烈感觉在半人马身体中扩散。即使咬紧牙关，呻吟与呜咽仍从嘴里逃出；后庭遭受的冲击过于猛烈，无论是否愿意都无法独自忍受。\n\n\t\t他的节奏从未放慢，以旺盛决心猛撞[pc.asshole]，将[pc.butt]当作身体刹车；那里能承受多少，他就施加多少，以所能做到的最少克制撞进你。仿佛臀瓣还不够红，他的掌心偶尔也会猛扇屁股，引出一声肯定能被他听见的尖叫，而这大概正是他的目的。模式简单却有效：他又操又打，你则尝试并失败地压低声音。\n\n\t\t持续数分钟的扩张中，他一次都没碰[pc.groin]，完全满足于使用这只吞食肉棒的屁股。你想为此生气，可考虑到相遇情况，似乎没资格合理提出要求。幸运的是，尽管他丝毫不在乎你是否享受，却拥有特殊天赋；高潮撕裂全身时，你不禁发出闷哼。\n\n\t\t[pc.hasCock|一股股浓稠凌乱的[pc.cumNoun]从棒身喷射而出，被你承受的惩罚性操弄以及前列腺上的巨大压力榨出。前腿很快被浸透，涂成全世界都能看见的醒目[pc.cumColor]。]\n\t\t[pc.hasVagina|他的睾丸拍上阴唇；配合屁股所承受的猛操，这恰好足以把你推过临界点。你感觉肉穴眨动，一缕缕[pc.girlCumVisc]沿[pc.leg]流下。]\n\n\t\t最后一次撞击标志着他的体力耗尽；[creature.cockNounComplex]在直肠肉壁间膨胀搏动，结束蹂躏并把洪流灌进肠道。你数到几股浓稠喷流，随后还有更多较弱搏动；他终于放松，向后退开，毫无仪式地从屁股拔出。你仍在搏动高潮中逐渐恢复，转头试图看清情况，猜想他是否会帮你脱离这个困境。\n\n\t\t后躯被抬起时，你睁大双眼，惊慌地挥舞手臂；他把你的后半身推出窗户，让你翻倒在地。身体瘫落地面时你闷哼一声，没有受伤，却不断流出陌生人的精液，尊严也荡然无存。你刚望向窗户，它便砰然关上，窗帘立即拉起，把你彻底隔绝在外。[pc.nmh|这本来无礼得离谱，不过你确实未经邀请跟踪他回家，还看着他猛操约会对象。|好吧，看来他已经打烊；下次或许应该询问营业时间。|真他妈是个混蛋。]\n\t\t",
                         ])),
                     ),
@@ -28726,7 +28726,7 @@
           addButton(
             1,
             "性爱",
-            void 0 !== flags.SEXED_ARDIA || ardia.immuneTo() ? Wn : _n,
+            void 0 !== flags.SEXED_ARDIA || ardia.immuneTo() ? Gn : _n,
           ),
           "ARDIA" === getCrewSleepWith()
             ? addButton(
@@ -29933,7 +29933,7 @@
                   "\n\n你捧住她的脸颊打断她，狠狠吻了下去。阿尔迪娅那根覆着角质的小鸡巴惊讶地一跳，一股血同时涌进它和她的脸颊。",
                 ),
                 output("\n\n现在...你想怎么享用她？"),
-                Gn());
+                Wn());
             },
             "当然要",
             "你愿意为她冒这个险。",
@@ -29963,7 +29963,7 @@
             "你不愿意冒那个险。至少现在还不愿意。",
           ));
       }
-      function Wn() {
+      function Gn() {
         switch (
           (clearMenu(),
           clearOutput(),
@@ -30085,7 +30085,7 @@
                 "\n\n阿尔迪娅伴着湿漉漉的摩擦声抽了出来，把龟头拍在你脸颊上擦干。<i>“哦，没错，”</i>她呻吟着，抓住你的肩膀把你拉起来。<i>“这可真把我撩起来了。这顿操，你算挣得名副其实！”</i>",
               ),
               void (void 0 !== flags.ARDIA_CHOICE
-                ? Gn()
+                ? Wn()
                 : addButton(0, "下一个", function () {
                     rand(6) < 2
                       ? RandomInCollection(
@@ -30250,9 +30250,9 @@
                   }))
             );
         }
-        Gn();
+        Wn();
       }
-      function Gn() {
+      function Wn() {
         var e = ardia.domLevel() > 3;
         function t(e) {
           (clearMenu(),
@@ -35869,7 +35869,7 @@
                         0,
                         "下一个",
                         void 0 !== flags.SEXED_ARDIA || ardia.immuneTo()
-                          ? Wn
+                          ? Gn
                           : _n,
                       ));
                   }
@@ -37424,7 +37424,7 @@
                           output(
                             "\n\n你捧住她的脸颊打断她，狠狠吻了下去。阿尔迪娅那根覆着角质的小鸡巴惊讶地一跳，一股血同时涌进它和她的脸颊。 ",
                           )));
-                    (output("\n\n现在...你想怎么享用她？"), e(), Gn());
+                    (output("\n\n现在...你想怎么享用她？"), e(), Wn());
                   },
             ));
         }),
@@ -38389,8 +38389,8 @@
               (flags.AZRA_SEX_KNOWN = 1),
               processTime(5),
               clearMenu(),
-              addButton(0, "棒极了", Wa),
-              addButton(1, "好吧", Ga),
+              addButton(0, "棒极了", Ga),
+              addButton(1, "好吧", Wa),
               addButton(2, "古怪", Da))
             : azra.professional() || void 0 === flags.AZRA_SEXED
               ? (output("<i>“做一个[herm|npc|f]...那是什么感觉？”</i>"),
@@ -38541,7 +38541,7 @@
               pc.changeLust(10),
               ri()));
       }
-      function Wa() {
+      function Ga() {
         (clearOutput(),
           azra.showAll(),
           output("<i>“很棒。"),
@@ -38575,7 +38575,7 @@
             return Pa(!0);
           }));
       }
-      function Ga() {
+      function Wa() {
         (clearOutput(),
           azra.showAll(),
           output(
@@ -42302,12 +42302,12 @@
           addButton(
             1,
             "使用蛮力",
-            Wi,
+            Gi,
             "使用蛮力",
             "靠你们俩的体格，说不定真能把它撬开。失败的话可能会很累...",
           ));
       }
-      function Wi() {
+      function Gi() {
         (clearOutput(),
           azra.showAll(),
           output(blockHeader("得寸进尺")),
@@ -42349,7 +42349,7 @@
               (flags.RASKDOOR_BROKE = 1),
               processTime(2),
               clearMenu(),
-              addButton(0, "下一个", Gi),
+              addButton(0, "下一个", Wi),
               bn.H6.checkpointCombat())
             : (pc.hasStatusEffect("RASKDOOR_ATTEMPT")
                 ? output(
@@ -42375,14 +42375,14 @@
               addButton(
                 1,
                 "使用蛮力",
-                Wi,
+                Gi,
                 "使用蛮力",
                 "靠你们俩的体格，说不定真能把它撬开。失败的话可能会很累...",
               ),
               addButton(2, "继续前进", qi)),
           bn.H6.checkpointCombat());
       }
-      function Gi() {
+      function Wi() {
         (clearOutput(),
           azra.showAll(),
           output(blockHeader("掩体")),
@@ -42545,7 +42545,7 @@
               )),
           (flags.RASKDOOR_HACKED = 1),
           clearMenu(),
-          addButton(0, "下一个", Gi),
+          addButton(0, "下一个", Wi),
           bn.H6.checkpointCombat());
       }
       function Ui() {
@@ -46399,7 +46399,7 @@
       }
       function _s() {
         (clearOutput(),
-          Ws(),
+          Gs(),
           output(blockHeader("战斗")),
           moveToRoom("ARA ARA.MHEN’GA.OVERGROWN ROCK 3"),
           (flags.AZRA_MHENGAED = 0),
@@ -46435,17 +46435,17 @@
           kn.V.setFriendlyActors(pc, azra),
           kn.V.setHostileActors(new pa.F(), new ma.g()),
           kn.V.victoryScene(Us),
-          kn.V.lossScene(Gs),
+          kn.V.lossScene(Ws),
           kn.V.displayLocation("NALEEN BROS"),
           clearMenu(),
           addButton(0, "下一个", kn.V.beginCombat));
       }
-      function Ws() {
+      function Gs() {
         (showBust("NALEEN_BROS"), showName("纳林兄弟"));
       }
-      function Gs() {
+      function Ws() {
         (clearOutput(),
-          Ws(),
+          Gs(),
           output("纳林逼近。一个对付你，一个对付阿兹拉"),
           azra.lust() >= 100
             ? output("，她正疯了似的撸着自己那根巨大的鸡巴。")
@@ -46492,7 +46492,7 @@
       }
       function Ds() {
         (clearOutput(),
-          Ws(),
+          Gs(),
           output(
             "有人在你鼻子下拔开一只瓶塞，仅凭气味你就差点高潮。那种令人狂喜的甜味气体令你兴奋颤抖，阿兹拉身上发生的事也没有任何帮助。你神志迷乱，根本不在乎自己没有选择，她同样没有。你能看见的只有罪恶体液交换；她的舌头让一根又一根鸡巴弹进嘴里，好收集顶端滴下的乳白液体。",
           ),
@@ -46526,7 +46526,7 @@
       }
       function Rs() {
         (clearOutput(),
-          Ws(),
+          Gs(),
           output(
             "阿兹拉远比你或任一纳林更早爆发。在疯狂操脸的声音中，你勉强能听见。股股精种重重拍上树皮的响亮湿声绝不会听错，一个高潮猛烈到可能因此上瘾的女人发出的尖锐哀鸣同样不会。",
           ),
@@ -46544,7 +46544,7 @@
       }
       function Ks() {
         (clearOutput(),
-          Ws(),
+          Gs(),
           pc.hasCock() &&
             (output("操——，[pc.cocks] "),
             1 === pc.cockTotal() ? output("正") : output("都"),
@@ -46646,7 +46646,7 @@
       }
       function Us() {
         (clearOutput(),
-          Ws(),
+          Gs(),
           output(blockHeader("胜利")),
           output("最后一个纳林终于倒进泥土。"),
           azra.HP() <= 1
@@ -49174,8 +49174,8 @@
         Lr = o(63592),
         qr = o(73541),
         _r = o(43073),
-        Wr = o(32739),
-        Gr = o(9505),
+        Gr = o(32739),
+        Wr = o(9505),
         Dr = o(22570);
       function Rr(e) {
         var t = (function () {
@@ -49832,18 +49832,18 @@
                                   "\n\n热意涌上肌肤，心跳每秒都在加快，似乎与藤蔓的动作同步；植物信息素流入血液时，你晕乎乎地呻吟。",
                                 ))
                             : combatAppend(
-                                ""
+                                "\n\n"
                                   .concat(
                                     zt.m.capitalize(e.getCombatName(), !1),
-                                    " struggle",
+                                    " 挣扎",
                                   )
                                   .concat(
                                     e.isPlayer() || e.isPlural ? "" : "了",
-                                    " briefly before the dense, bulbous head worms into ",
+                                    " 片刻之后，那颗密实而膨大的头部便钻进了 ",
                                   )
                                   .concat(
                                     e.getCombatPronoun("hisher"),
-                                    " mouth, ejaculating a thick load of white semen!",
+                                    " 嘴里，射出一大股浓稠的白色精液！",
                                   ),
                               ),
                           e.loadInMouth(this),
@@ -49866,12 +49866,12 @@
                     null,
                     this,
                   ),
-                    Gr.P.SingleMeleeAttackImpl({
+                    Wr.P.SingleMeleeAttackImpl({
                       attacker: this,
                       target: e,
                       append: !0,
                     }),
-                    Gr.P.SingleMeleeAttackImpl({
+                    Wr.P.SingleMeleeAttackImpl({
                       attacker: this,
                       target: e,
                       append: !0,
@@ -50105,14 +50105,14 @@
                                   " 被擒抱</b>！",
                                 ),
                             ),
-                            Gr.P.applyGrapple(e, 1e3)));
+                            Wr.P.applyGrapple(e, 1e3)));
                         break;
                       default:
                         combatAppend(
                           "\n\n该死的抓斗坏了。为了科学，向我提交 bug 报告啊啊啊啊啊！",
                         );
                     }
-                    (0, Wr.LU)({
+                    (0, Gr.LU)({
                       baseDamage: t,
                       attacker: this,
                       target: e,
@@ -50299,14 +50299,6 @@
             (e.tailFlags = [GLOBAL.FLAG_CHITINOUS]),
             (e.hipRatingRaw = 6),
             (e.buttRatingRaw = 6),
-            (e.balls = 0),
-            (e.cumMultiplierRaw = 10),
-            (e.cumQualityRaw = 1),
-            (e.cumType = GLOBAL.FLUID_TYPE_CUM),
-            (e.ballSizeRaw = 0),
-            (e.ballFullness = 100),
-            (e.ballEfficiency = 4),
-            (e.refractoryRate = 9991),
             (e.minutesSinceCum = 635),
             (e.timesCum = 255),
             (e.cockVirgin = !0),
@@ -50323,7 +50315,6 @@
             (e.milkRate = 1),
             (e.ass.wetnessRaw = 0),
             (e.ass.loosenessRaw = 1),
-            (e.cocks = []),
             (e.vaginas = []),
             e.createVagina(),
             (e.vaginas[0].type = GLOBAL.TYPE_INHUMAN),
@@ -50342,6 +50333,7 @@
             e.createPerk("Desperation"),
             e.createStatusEffect("Flee Disabled"),
             e.inventory.insertItem(new $r.y()),
+            e.setCockType(),
             e.setSexPreferoonis(),
             (e.noExtraDesc = !0),
             e
@@ -50355,6 +50347,34 @@
                 key: "getClassName",
                 value: function () {
                   return o.getClassName();
+                },
+              },
+              {
+                key: "setCockType",
+                value: function () {
+                  ((this.cocks = []),
+                    (this.cumMultiplierRaw = 10),
+                    (this.cumQualityRaw = 1),
+                    (this.cumType = GLOBAL.FLUID_TYPE_HONEY),
+                    (this.balls = 0),
+                    (this.ballSizeRaw = 0),
+                    (this.ballFullness = 100),
+                    (this.ballEfficiency = 4),
+                    (this.refractoryRate = 9991),
+                    void 0 !== flags.BOSHRA_COCK_GROWN &&
+                      (this.createCock(),
+                      0 === flags.BOSHRA_COCK_GROWN
+                        ? ((this.cocks[0].cType = GLOBAL.TYPE_EQUINE),
+                          this.cocks[0].addFlag(GLOBAL.FLAG_FLARED),
+                          this.cocks[0].addFlag(GLOBAL.FLAG_SHEATHED),
+                          this.cocks[0].addFlag(GLOBAL.FLAG_BLUNT))
+                        : (this.cocks[0].cType = GLOBAL.TYPE_INHUMAN),
+                      (this.cocks[0].cockColor = "red"),
+                      (this.cocks[0].cLengthRaw = 16),
+                      (this.cocks[0].cThicknessRatioRaw = 1.2),
+                      (this.balls = 2),
+                      (this.ballSizeRaw = Math.floor(3 * Math.PI)),
+                      (this.cockVirgin = !1)));
                 },
               },
               {
@@ -50405,7 +50425,17 @@
               {
                 key: "bustDisplay",
                 get: function () {
-                  return "BOSHRA";
+                  return this.bustString(!!this.hasCock());
+                },
+              },
+              {
+                key: "bustString",
+                value: function () {
+                  var e =
+                    arguments.length > 0 &&
+                    void 0 !== arguments[0] &&
+                    arguments[0];
+                  return window.boshraBustString(e);
                 },
               },
               {
@@ -50494,7 +50524,7 @@
                           e.getCombatName(),
                         ),
                     ),
-                      (0, Wr.LU)({
+                      (0, Gr.LU)({
                         baseDamage: new _r.x({ electric: 34 + rand(5) }),
                         attacker: this,
                         target: e,
@@ -50513,7 +50543,7 @@
                             ),
                         ),
                         (t = !0),
-                        Gr.P.applyStun(e, 1)),
+                        Wr.P.applyStun(e, 1)),
                       e.easyTripSave(e.reflexes(), this.level)
                         ? combatAppend(
                             " 幸好，网从你身上滑脱 ".concat(
@@ -50541,7 +50571,7 @@
                                 " 被绊倒了！</b>",
                               ),
                           ),
-                          Gr.P.applyTrip(e)));
+                          Wr.P.applyTrip(e)));
                   }
                 },
               },
@@ -50549,7 +50579,7 @@
                 key: "gasGrenadeAttack",
                 value: function (e, t, o) {
                   ((this.level = 1),
-                    Gr.P.GasGrenade.execute(e, t, this, o),
+                    Wr.P.GasGrenade.execute(e, t, this, o),
                     (this.level = 10),
                     this.createStatusEffect("Gas Grenade Cooldown", 5));
                 },
@@ -50557,13 +50587,13 @@
               {
                 key: "stealthFieldz",
                 value: function (e, t, o) {
-                  Gr.P.StealthFieldGenerator.execute(e, t, this, o);
+                  Wr.P.StealthFieldGenerator.execute(e, t, this, o);
                 },
               },
               {
                 key: "fuckingAntStimms",
                 value: function (e, t, o) {
-                  Gr.P.SmuggledStimulant.execute(e, t, this, o);
+                  Wr.P.SmuggledStimulant.execute(e, t, this, o);
                 },
               },
               {
@@ -50605,7 +50635,7 @@
                           : combatAppend(
                               " 那个吻里掺了红色毒液！",
                             ),
-                        (0, Wr.LU)({
+                        (0, Gr.LU)({
                           baseDamage: new _r.x({ drug: 15 + rand(4) }),
                           attacker: this,
                           target: e,
@@ -50863,7 +50893,7 @@
                     var r = window.getCombatRoundCount() % 2 == 0;
                     this.HP() / this.HPMax() < 0.4 &&
                     !this.hasStatusEffect("Used Second Wind")
-                      ? Gr.P.SecondWind.execute(e, t, this, o)
+                      ? Wr.P.SecondWind.execute(e, t, this, o)
                       : r
                         ? n.isDisarmed() ||
                           0 !== rand(5) ||
@@ -50912,7 +50942,7 @@
                                   : "看起来淫荡得可疑的颜色...",
                               ),
                             ),
-                        (0, Wr.LU)({
+                        (0, Gr.LU)({
                           baseDamage: new _r.x({
                             kinetic: 45 + rand(6),
                             tease: 4,
@@ -50971,7 +51001,7 @@
                             "</b>！",
                           ),
                         ),
-                        Gr.P.applyDisarm(e, 3),
+                        Wr.P.applyDisarm(e, 3),
                         this.createStatusEffect("Disarm Cooldown", 6)));
                 },
               },
@@ -51035,7 +51065,7 @@
                         ),
                       this.createStatusEffect("Teasy Peasy Baybee")),
                     t ||
-                      (0, Wr.LU)({
+                      (0, Gr.LU)({
                         baseDamage: new _r.x({ tease: 10 + rand(6) }),
                         attacker: this,
                         target: e,
@@ -51099,7 +51129,7 @@
                               " 不为那充满侵略性的情色展示所动摇。",
                             ),
                         )
-                      : (0, Wr.LU)({
+                      : (0, Gr.LU)({
                           baseDamage: new _r.x({ tease: 16 + rand(6) }),
                           attacker: this,
                           target: e,
@@ -51155,8 +51185,8 @@
         Lu,
         qu,
         _u,
-        Wu,
         Gu,
+        Wu,
         Du,
         Ru,
         Ku,
@@ -51209,8 +51239,8 @@
         Lh,
         qh,
         _h,
-        Wh,
         Gh,
+        Wh,
         Dh,
         Rh,
         Kh,
@@ -51263,8 +51293,8 @@
         Ll,
         ql,
         _l,
-        Wl,
         Gl,
+        Wl,
         Dl,
         Rl,
         Kl,
@@ -51317,8 +51347,8 @@
         Ld,
         qd,
         _d,
-        Wd,
         Gd,
+        Wd,
         Dd,
         Rd,
         Kd,
@@ -51372,17 +51402,22 @@
               : showName("克莱安莎与博什拉"));
       }
       function Sc() {
-        return (
-          "CLEANTHA" +
-          (arguments.length > 0 && void 0 !== arguments[0] && arguments[0]
+        return "CLEANTHA".concat(
+          arguments.length > 0 && void 0 !== arguments[0] && arguments[0]
             ? "_NUDE"
-            : "")
+            : "",
         );
       }
       function Ac() {
-        var e = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          t = (void 0 !== flags.BOSHRA_COCK_GROWN ? "_COCK" : "") + "_NUDE";
-        return "BOSHRA" + (e ? t : "");
+        var e = "BOSHRA";
+        return (
+          arguments.length > 0 &&
+            void 0 !== arguments[0] &&
+            arguments[0] &&
+            (void 0 !== flags.BOSHRA_COCK_GROWN && (e += "_COCK"),
+            (e += "_NUDE")),
+          e
+        );
       }
       function Tc() {
         (clearOutput(),
@@ -51997,7 +52032,7 @@
           addButton(
             1,
             "本能",
-            Gc,
+            Wc,
             "本能",
             "用机智和直觉来选择你的行动。\n\n（中等难度的智力检定，可排除其中一个选项。）",
           ),
@@ -52049,7 +52084,7 @@
           addButton(
             1,
             "本能",
-            Gc,
+            Wc,
             "本能",
             "用机智和直觉来选择你的行动。\n\n（中等难度的智力检定，可排除其中一个选项。）",
           ),
@@ -52075,13 +52110,13 @@
               ? "paper"
               : "scissors";
       }
-      function Wc() {
+      function Gc() {
         var e = [0, 1, 2];
         return (e.splice(flags.RPH_HAND, 1), e[rand(e.length)]);
       }
-      function Gc() {
+      function Wc() {
         (clearOutput(), kc(), author("Fenoxo"));
-        var e = Wc();
+        var e = Gc();
         pc.intelligence() / 2 + rand(20) + 1 >= 20
           ? (output(
               "你仔细观察他，根据性格、过去行动以及迄今了解到的一切进行判断。\n\n<b>他不会出 " +
@@ -52096,7 +52131,7 @@
       }
       function Dc() {
         (clearOutput(), kc(), author("Fenoxo"));
-        var e = Wc();
+        var e = Gc();
         pc.reflexes() / 2 + rand(20) + 1 >= 35
           ? (output(
               "你从他的手势形状中发现了破绽，在最后一秒出手！\n\n<b>他不会出 " +
@@ -52228,8 +52263,8 @@
           1 === flags.CUNTBRO_RPH_WINS
             ? output(
                 (0, bc.zI)(
-                  Wu ||
-                    (Wu = (0, m.Z)([
+                  Gu ||
+                    (Gu = (0, m.Z)([
                       "尼瑞亚人漆黑双眼凝视你的[pc.eyes]，并以挑衅笑容盯住你。<i>“最后一轮了。”</i>\n\t\t\t\t\t\n\t\t\t\t\t你也回以微笑，决心获胜。",
                     ])),
                 ),
@@ -52237,8 +52272,8 @@
             : 1 === flags.CUNTBRO_RPH_LOSSES &&
               output(
                 (0, bc.zI)(
-                  Gu ||
-                    (Gu = (0, m.Z)([
+                  Wu ||
+                    (Wu = (0, m.Z)([
                       "<i>“你瞧瞧！看来这局是我赢了，”</i>那名尼瑞亚说，努力不让自己对这场胜利显得<i>太</i>高兴。显然，他很少有机会这样尽情享受；这几乎让你想故意输掉。几乎。",
                     ])),
                 ),
@@ -52821,7 +52856,7 @@
                     } else
                       output(
                         "然而没过多久，他内壁绞榨着你的 ".concat(
-                          e >= 0 ? "全息" : "",
+                          e < 0 ? "全息" : "",
                           "肉棒带来的刺激终于超过极限，你感觉自己的高潮正迅速逼近。",
                         ),
                       );
@@ -53351,8 +53386,8 @@
           pc.hasCock()
             ? output(
                 (0, bc.zI)(
-                  Wh ||
-                    (Wh = (0, m.Z)([
+                  Gh ||
+                    (Gh = (0, m.Z)([
                       "[pc.multiCocks]硬挺[s|]，[pc.isCrotchExposed|[s||]自己翘了起来，滴着|在你的[pc.isCrotchExposedByArmor|[pc.lowerUndergarment]|衣物]里顶得老高，蹭得那上面湿了一片，渗出]一缕[pc.cumVol 0 200||[pc.cumVisc]、丰沛的]前液[pc.isHerm|，而你的[pc.vaginasNoun]也在淫荡的期待中湿成一片[s|]]。",
                     ])),
                 ),
@@ -53360,8 +53395,8 @@
             : pc.hasVagina()
               ? output(
                   (0, bc.zI)(
-                    Gh ||
-                      (Gh = (0, m.Z)([
+                    Wh ||
+                      (Wh = (0, m.Z)([
                         "[pc.vaginas]因淫荡期待而湿润[s|s][pc.isCrotchExposed|，[pc.wetnessRange 0 3||如河般的][pc.girlCumVisc]润液顺着大腿[pc.hasLegs|流下]。|，用你的[pc.isCrotchExposedByArmor|[pc.lowerUndergarment]|装备]沾满[pc.wetnessRange 0 3||如河般的][pc.girlCumVisc]润液。]",
                       ])),
                   ),
@@ -54485,8 +54520,8 @@
           author("Skom"),
           output(
             (0, bc.zI)(
-              Gl ||
-                (Gl = (0, m.Z)([
+              Wl ||
+                (Wl = (0, m.Z)([
                   "既然你没兴致与触手玩耍，便决定替阿兹拉放哨。毕竟你们仍在面对外星生物；没人知道它何时会决定动手动脚...或者说，动触手动脚。\n\n\t\t阿兹拉当然毫不浪费时间。她找到一处成年卷须密度较低的位置，拿出一把带硬光刃的匙形泥铲，开始挖出一块寄居着许多幼苗的岩石。与此同时，你举起手电照明，避免她不慎切断任何根部。从母藤没有暴力反应来看，你猜它们并不太在意幼苗，或者本能知道她没有恶意。这种生物就算拥有某种共情能力，你也不会意外。附近几根触手肉棒轻轻戳她的护甲或脸，邀请苏拉玩耍，但她第三次挥开后，它们便放弃了。\n\n\t\t阿兹拉逐一取出附着幼苗的岩石，放进一个令你想起猫咪旅行笼、只是孔洞更小的箱子里。好奇的小生物并不害怕或困惑，反而试图从她指间滑过，逼得阿兹拉小心把手解开。<i>“好了，这个样本量应该足够建立新群落，”</i>她终于说道，擦去额头汗水。<i>“谢谢你， ",
                   "",
                 ])),
@@ -54750,25 +54785,25 @@
                 "长出鸡巴",
                 Lg,
                 "长出鸡巴",
-                "一个没有雄性后宫替她的卵受精的米尔女王？好吧，你正好知道一种东西，能帮助她的红米尔伴侣完成这项工作！<i>（需要悸动剂、肉棒萌芽剂或合成肉套。）</i>",
+                "一位米尔女王竟没有一群雄性为她的卵受精？你正好知道一种东西，能帮助她那位红米尔伴侣胜任此事！<i>（需要悸动剂、肉棒萌芽剂或合成肉套。）</i>",
               )
             : addDisabledButton(
                 2,
                 "长出鸡巴",
                 "长出鸡巴",
-                "一个没有雄性后宫替她的卵受精的米尔女王？好吧，你正好知道一种东西，能帮助她的红米尔伴侣完成这项工作！<i>（需要悸动剂、肉棒萌芽剂或合成肉套。）</i>",
+                "一位米尔女王竟没有一群雄性为她的卵受精？你正好知道一种东西，能帮助她那位红米尔伴侣胜任此事！<i>（需要悸动剂、肉棒萌芽剂或合成肉套。）</i>",
               ),
           addButton(
             3,
             "唤起自尊",
-            Wg,
+            Gg,
             "唤起自尊",
             "也许只要提醒她们曾经失去的自尊，她们就能恢复理智。",
           ),
           addButton(
             4,
             "唬骗",
-            Gg,
+            Wg,
             "唬骗",
             "也许一些传统的威吓手段能在这种情况下派上用场...",
           ),
@@ -54932,7 +54967,6 @@
           arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
         (clearOutput(),
           Ic(),
-          (flags.BOSHRA_COCK_GROWN = e),
           author("Skom"),
           output(
             (0, bc.zI)(
@@ -54952,6 +54986,13 @@
                   ])),
               ),
           ),
+          0 !== e ||
+            w.dI.entryUnlocked("SynthSheath") ||
+            (output(
+              "\n\n你的CODEX终端响起警报，提醒你这件类似假阳具的装置——“异源生物科技合成肉套一型”——可能不可逆地改变使用者的生理结构。一想到要强化西尔维的生殖器，你便苦笑着皱起眉头。",
+            ),
+            w.dI.unlockEntry("SynthSheath"),
+            output("\n\n")),
           processTime(5),
           clearMenu(),
           addButton(0, "下一个", function () {
@@ -54960,8 +55001,8 @@
                 arguments.length > 0 && void 0 !== arguments[0]
                   ? arguments[0]
                   : 0;
-              (clearOutput(),
-                Ic(!0),
+              switch (
+                (clearOutput(),
                 author("Skom"),
                 output(
                   (0, bc.zI)(
@@ -54991,6 +55032,22 @@
                 ),
                 (flags.MET_CLEANTHA_AND_BOSHRA = 1),
                 processTime(15),
+                (flags.BOSHRA_COCK_GROWN = e),
+                e)
+              ) {
+                case 0:
+                  pc.inventory.removeItemByClass(An.K);
+                  break;
+                case 1:
+                  pc.inventory.removeItemByClass(I.Q);
+                  break;
+                case 2:
+                  pc.inventory.removeItemByClass(Lr.U);
+              }
+              if (inCombat()) {
+                kn.V.getHostileActors()[0].setCockType();
+              }
+              (Ic(!0),
                 pc.lust(25),
                 azra.lust(5),
                 clearMenu(),
@@ -55026,7 +55083,7 @@
           clearMenu(),
           addButton(0, "下一个", ay));
       }
-      function Wg() {
+      function Gg() {
         (clearOutput(),
           Ic(),
           author("Skom"),
@@ -55046,7 +55103,7 @@
             return Rg(3);
           }));
       }
-      function Gg() {
+      function Wg() {
         (clearOutput(),
           Ic(),
           author("Skom"),
@@ -55115,8 +55172,8 @@
               : 2 === e
                 ? t.netLauncher(azra)
                 : 3 === e
-                  ? Gr.P.applyBerserk(t, 15, -5)
-                  : 4 === e && Gr.P.applyStagger(t, 2)),
+                  ? Wr.P.applyBerserk(t, 15, -5)
+                  : 4 === e && Wr.P.applyStagger(t, 2)),
           kn.V.combatContainer.generateCombatMenu(!0));
       }
       function Kg() {
@@ -55470,7 +55527,7 @@
               ),
           ),
           pc.hasGenitals()
-            ? (output(" shatter what was left of your self control—your ]"),
+            ? (output(" 击碎你仅存的自制力——你的 "),
               pc.hasCock()
                 ? output(
                     "[pc.cocks]立即回应[s|s]，以[pc.cumVol 0 200 1000|一缕接一缕[pc.cumVisc]的|一股股绵长丰沛的[pc.cumVisc]|一阵又一阵[pc.cumVisc]的][pc.cumNoun]涂满她乳房下方。",
@@ -55524,11 +55581,15 @@
                 Ed ||
                   (Ed = (0, m.Z)([
                     "<i>“我也赞同，”</i>阿兹拉幸福地叹息道。<i>“我们开局那么糟糕，谁能想到最后会变成这样？每次都是这样吗，",
-                    "\n\n\t\t<i>“这种事发生得比你想象的更频繁，”</i>你一边回答，一边[pc.isBimbo|咯咯笑|轻笑]，抚摸装满蜜液的肚子。\n\n\t\t女王也笑了起来。<i>“我想下次和外星人打交道时，该把这一点记在心里，尤其是在你没收了我们的武器之后。”</i>\n\n\t\t有那么一会儿，你考虑找人把她们偷运出星球，但考虑到米瑞利昂两大阵营都对她们抱有敌意，而且这对情侣还有针对行星开拓者的犯罪记录，她们的处境相当棘手。想成功做到这一点，需要太多同谋。\n\n\t\t幸好阿兹拉插话提出了潜在解决办法：<i>“相信我，许多行星开拓者都会非常乐意用东西交换你的蜜液，更别提你和伴侣还能提供其他，呃，服务。你们甚至可以当向导和保镖。这比拦路抢劫安全多了——或者就这次来说，是拦洞抢劫。”</i>\n\n\t\t金米尔与红米尔交换一个眼神，后者点头回应。<i>“我想值得一试。尤其是如果其他行星开拓者也像你们两个这么...有趣...”</i>\n\n\t\t一切解决后，你和阿兹拉花几分钟收拾物品，并尽可能清洁身体，随后向这对前强盗告别。",
+                    "\n\n\t\t<i>“这种事比你想的常见得多，”</i>你一边抚摸着盛满蜜液的肚子，一边[pc.isBimbo|咯咯笑着|轻笑着]回答。\n\n\t\t女王也笑了起来。<i>“看来下次和外星人打交道时，我得记住这一点",
+                    "。”</i>\n\n\t\t有那么一瞬间，你考虑找人把她们偷运出星球，但她们处境微妙：米瑞利昂两大阵营都对她们怀有敌意，而这对伴侣又曾对淘金者犯下劫掠罪行。要办成这件事，你得找来太多帮手。\n\n\t\t幸好，阿兹拉兴冲冲地提出了一个办法：<i>“相信我，很多淘金者都很乐意拿东西交换你们的蜜液，更不用说你和伴侣还能提供其他，呃，服务。你们甚至可以当向导和保镖。这可比拦路抢劫安全多了——在这里，该说是洞穴抢劫吧。”</i>\n\n\t\t金米尔看向红米尔，后者点头回应。<i>“我想值得一试。尤其是其他淘金者也像你们俩一样……有趣……的话。”</i>\n\n\t\t事情谈妥后，你和阿兹拉花了几分钟收拾东西，尽可能清理干净，才向这对前强盗道别。",
                   ])),
                 azra.professional()
                   ? "[pc.name]船长？”</i>"
                   : "[pc.name]?”</i>",
+                inCombat()
+                  ? "，尤其是你已经没收了我们的武器"
+                  : "",
               ),
           ));
         var e = window.myrAddiction(),
@@ -55729,8 +55790,8 @@
                             (output(
                               "\n\n" +
                                 (0, bc.zI)(
-                                  Wd ||
-                                    (Wd = (0, m.Z)([
+                                  Gd ||
+                                    (Gd = (0, m.Z)([
                                       "收拾装备、向蚁族情侣告别后，你和阿兹拉踏上返回飞船的路。你们大概不会再见到她们，但你愿意相信，她们会[pc.isNice|放弃强盗生涯，]找到一个能够共同获得幸福的地方。",
                                     ])),
                                 ),
@@ -55760,8 +55821,8 @@
           (pc.defaultCockIndex = e),
           output(
             (0, bc.zI)(
-              Gd ||
-                (Gd = (0, m.Z)([
+              Wd ||
+                (Wd = (0, m.Z)([
                   "甘露的邀请固然诱人，你却告诉她们，自己更想与博什拉好好独处一番。\n\n\t\t<i>“哦、哦，我吗？”</i>红蚁族惊讶地问。<i>“当然，我是说……”</i>她说到一半，看向女王寻求许可。\n\n\t\t克琳莎宽厚地微笑。<i>“去玩吧，亲爱的，你值得。与此同时……”</i>她转向阿兹拉，<i>“想尝尝我的甘露吗？你已经偷瞄我的胸部好一会儿了。”</i>\n\n\t\t苏拉轻笑。<i>“抱歉，有那么明显吗？我想这确实一直在我脑中；毕竟，这种体验具有实证价值。”</i>\n\n\t\t你笑着告诉她没关系——满足好奇心并不需要学术理由。\n\n\t\t阿兹拉带着困惑的微笑看你。<i>“哦， ",
                   " 即使我无法从中获得任何个人享受，单是科学知识也已经值得了。至于我确实会享受，嗯，那只是附带的美好收益——我很乐意沉浸其中……”</i>她的声音渐渐低下，目光投向女王，后者把一条手臂环上苏拉的肩。克琳莎和阿兹拉很快消失在洞窟的一条走廊中，只留下你与博什拉独处。\n\n\t\t红蚁族随意脱下冲锋者夹克和内衣，露出颇为丰腴的身体：纤细腰肢、曲线优美的胯部与挺翘的D罩杯。博什拉的甲壳板仅覆盖前臂，六块腹肌和线条紧实的四肢都清晰可见——更别提身体各处来自子弹和劈砍武器的众多战疤。如果你对她是不是战争老兵仍有任何怀疑，现在也彻底确信了。\n\n\t\t你自然投桃报李。当你[pc.isNude|用[pc.hasPaddedHands|爪子|[pc.hasClawedHands|带爪的]手]抚过|脱下[pc.hasArmor|装备|衣物]，展露]自己的[pc.chest]和[pc.hasCock|[pc.multiCocks]。|[pc.vaginas]。]时，她深色的双眼贪婪吞噬着你的身体。[pc.hasCocks|既然你有不止一件工具，便挑出她该专注的那根，诱人地套弄几下。]\n\n\t\t",
                 ])),
@@ -56359,7 +56420,7 @@
                     " 天啊，距离上次这么做也没过多久，可你就是对她欲罢不能；简直就像你的鸡巴[pc.hasCocks||]对她那有毒的骚穴上瘾了似的！",
                   )),
           output(
-            "\n\n你几乎无法控制冲动，[pc.isHeight 96|尽管她体重惊人|尽管她比你高得多]，仍将阿兹拉扑倒在床上，立刻爬到她身上[pc.isTaur|，用[pc.isDrider|蛛形|牛兽形]下半身]，让[pc.dickSkin]在苏拉湿润的阴唇和巨大的睾丸上摩擦[pc.isTaur||，同时含住她[azra.canLactate|渗奶的乳头|一侧乳房]吮吸了好一会儿]。插进去的冲动每秒都在增强，但你想尽量延长这一刻，于是专心感受舌头上金色乳头的触感[azra.isLactating|，以及她桃子味乳汁；你毫不掩饰饥渴地大口吞咽]。\n\n\t\t阿兹拉巨大的翅膀裹住你的[pc.isTaur|牛兽形侧腹|[pc.toneRange 0 70||结实]后背]。她开始用柔软的大腿摩擦你的[pc.cock12b|[pc.cockRange 0 5 10 14 20|小巧|漂亮|硕大|巨大|庞大][pc.cockThicknessRange 0 2.5||、粗壮]肉棒|双根肉棒|一束肉棒]，回应你的热情。她小穴里催情的触手立刻缠上你的工具[pc.hasCocks|们]，令[pc.hasCocks|它们|它]因需求而剧烈<i>搏动</i>。你不确定自己一生中是否曾如此坚硬。与此同时，她自己的肉棒被夹在[pc.isPregnant|[azra.isPregnant|你们怀孕的肚腹之间|她柔软的腹部与你[pc.isTaur|怀孕的下半身|的[pc.belly]]之间]|你的[pc.isTaur|下半身|[pc.belly]]和她[azra.isPregnant|怀孕的腹部|柔软的小腹]之间]，像不要钱似的滴着前液。\n\n\t\t塞壬的手指从你的[pc.isTaur|牛兽形]腰部向上滑动，抚摸你的身体两侧[pc.isTaur|。<i>“我喜欢你野兽般的身体~”</i>她欣赏地低语。|，直至胸口，再向内滑去。[pc.cupRange flat A|[pc.toneRange 0 70|她的指甲划过你的皮肤，令兴奋的战栗沿脊背窜起。|她挤压着你[pc.thicknessRange 0 30 70|健壮|强壮|厚实魁梧]的胸肌。<i>“真强壮[pc.mfn|，又有男子气概||]~”</i>她欣赏地低语。]|她轻轻揉弄你的[pc.breasts]，令兴奋的战栗沿脊背窜起。]]\n\n\t\t很快，你的自制力已接近极限。<i>“我要进去了[pc.isBro|，”</i>你警告道。|[pc.isErect|，”</i>你警告道|，可以吗？”</i>你问道]]，[pc.isTaur|看着|抬起身看向]阿兹拉紫色的双眼。\n\n\t\t",
+            "\n\n你几乎无法控制自己的欲望，尽管[pc.isHeight 96|她的身躯沉重|她比你高大得多]，你还是差点把阿兹拉扑倒在床上，立刻爬到她身上[pc.isTaur|，用你[pc.isDrider|蛛形|兽形]的下半身压住她]，让你的[pc.dickSkin]在这位苏拉人的湿润蜜穴和硕大睾丸上摩擦[pc.isTaur||，同时含住她一侧[azra.canLactate|渗出乳汁的乳头|乳房]吮吸]了好一会儿。插入她的冲动越来越强烈，但你想让这一刻持续得更久，于是专心感受她金色乳头在舌尖的触感[azra.isLactating|，以及你贪婪吞咽的乳汁所带来的蜜桃香甜]。\n\n\t\t阿兹拉宽大的双翼环住你的[pc.isTaur|兽形腰胯|[pc.toneRange 0 70||结实的]后背]，她也以同样的热情，把你的[pc.cock12b|[pc.cockRange 0 5 10 14 20|小巧|适中|粗大|硕大|巨大][pc.cockThicknessRange 0 2.5||、粗壮的]阴茎|两根阴茎|一束阴茎]夹在柔软的大腿间摩擦。她蜜穴里带有催情效果的触手立刻缠上你的器具[pc.hasCocks|]，让[pc.hasCocks|它们|它]因渴望而<i>搏动</i>。你不记得自己这辈子有没有这么硬过。与此同时，她自己的肉棒被夹在[pc.isPregnant|[azra.isPregnant|你们怀孕的肚子之间|她柔软的腹部与你[pc.isTaur|怀孕的下半身|[pc.belly]]之间]|你的[pc.isTaur|下半身|[pc.belly]]与她[azra.isPregnant|怀孕的肚子|柔软的腹部]之间]，不断淌出前液。\n\n\t\t这位海妖的手指从你的[pc.isTaur|兽形]腰间向上滑动，抚摸你的身体两侧[pc.isTaur|。<i>“我爱你这野性的身体~”</i>她赞赏地低语。|，直到来到胸前，向内滑去，[pc.cupRange flat A|[pc.toneRange 0 70|指甲划过皮肤，令你兴奋得浑身一颤。|捏住你[pc.thicknessRange 0 30 70|健壮|结实|厚实强壮]的胸肌。<i>“真强壮[pc.mfn|，也真有男子气概||]~”</i>她赞赏地低语。]|轻轻抚摸你的[pc.breasts]，令你兴奋得浑身一颤。]]\n\n\t\t很快，你就快忍到极限了。<i>“我要进去了[pc.isBro|，”</i>你提醒她。|[pc.isErect|，”</i>你提醒她|，好吗？”</i>你问道]]，[pc.isTaur|抬眼|仰头]望进阿兹拉紫色的眼睛。\n\n\t\t",
           ),
           void 0 === flags.AZRA_RAW_DOGS
             ? output(
@@ -56393,7 +56454,7 @@
                 vc(!0),
                 author("Skom"),
                 output(
-                  "你再也忍不住，向后拉动[pc.isTaur|后躯|髋部]，开始挺动，让[pc.cockType]在她蠕动的通道中来回抽送。[pc.cock12b||同时，另一根工具滑过她光滑硕大的睾丸缝隙，几乎可称为睾丸交。|同时，其他工具滑过她光滑睾丸的缝隙，或夹在苏拉的阴囊与大腿间；从你的位置甚至很难分辨。]不到半分钟，[pc.mfn|低吼|呻吟|呻吟]便从你口中传出，她也紧随其后。\n\n\t\t<i>“啊~”</i>、<i>“对！~”</i>、<i>“别停！”</i>鲨鱼女性不断发出幸福的叫喊，极大地鼓舞了你[pc.cockRange 0 11|，于是你调整角度，让[pc.cockHead]不停猛击她的敏感点|。凭借你[pc.cockRange 0 14 20|硕大|巨大|庞大]的尺寸，[pc.cockHead]每次刻意挺动都会[pc.hasCockFlags flared|猛击|紧贴]她的宫颈]，令她的叫声变成悦耳的啁啾，真正配得上其种族“塞壬”的称号。[pc.cockRange 0 11||有些女孩或许不适应如此深入的插入，但阿兹拉？她简直因快感颤抖！经验丰富的女人果然最棒……]看着她在你身下抓紧床单、喘息呻吟，必定是你迄今人生最美妙的时刻之一。\n\n\t\t[pc.isHeight 96|阿兹拉虽是个巨人般的女人，但你[pc.isHeight 109|更加高大|自己也相当高大]；你们仿佛天生属于彼此！这个念头|[pc.isHeight 75|按通常标准你或许相当高挑，但从|从]你的视角看来，你再次意识到阿兹拉是个巨人般的女人！与一个远比自己高大的女人交配，有某种难以言喻的魅力，]触发了你脑中的原始本能。她各方面都如此完美：聪明、强壮、风趣、体贴……你非得<i>要</i>让".concat(
+                  "你再也按捺不住，把[pc.isTaur|后半身|胯部]向后撤去，开始挺动，让你的[pc.cockType]阴茎在她蠕动的蜜道里来回抽送。[pc.cock12b||与此同时，你的另一根肉棒滑过她光滑而硕大的睾丸间隙，几乎算得上用睾丸给你口交了。|与此同时，你的其他肉棒滑过这位苏拉人光滑的睾丸之间，或她阴囊与大腿之间；以你现在的位置，连你都难以分辨。]不到半分钟，[pc.mfn|低吼|呻吟|呻吟]便从你口中逸出，她也紧随其后。\n\n\t\t<i>“啊~”</i>、<i>“对！~”</i>、<i>“别停！”</i>，这位鲨鱼女子发出种种欢愉的叫喊，让你更加卖力[pc.cockRange 0 11|，于是你调整角度，让[pc.cockHead]不停撞击她的敏感处|。凭借你[pc.cockRange 0 14 20|粗大|硕大|巨大]的尺寸，你的[pc.cockHead][pc.hasCockFlags flared|重重撞上|紧贴着]她的子宫颈，每一下都目标明确]，让她的声音变成悦耳的啁啾，真正配得上这个种族“海妖”的称呼。[pc.cockRange 0 11||有些姑娘可能受不了如此深入的插入，可阿兹拉呢？她简直在快感中发抖！经验丰富的女人果然最棒……]看着她在你身下喘息呻吟、攥紧床单，这一定是你至今最美好的时刻之一。\n\n\t\t[pc.isHeight 96|阿兹拉确实是位高大得惊人的女人，但你[pc.isHeight 109|比她还高大|自己也相当高大]；你们简直是天生一对！这个念头|[pc.isHeight 75|按常见标准，你也算很高了，但从|从]你的角度看，你再次意识到阿兹拉有多么高大！与一位比自己高大许多的女人交合，有一种奇妙的感觉，]唤醒了你脑海中的原始本能。她处处都那么完美：聪慧、强壮、风趣、体贴……你<i>一定</i>要让".concat(
                     pc.cumQuality() > 0
                       ? " 跟她生个孩子！"
                       : "她尖叫你的名字！",
@@ -56600,12 +56661,19 @@
                                             "<i>“所以，这意味着我们以后都可以不戴套了吗？”</i>你顽皮地笑着问，令她再次咯咯发笑。\n\n\t\t\t<i>“噢，你这色鬼！我想淋浴性爱时可以用安全套，在卧室里则不戴，保持花样多变。而且稍微忍耐一下，释放的那一刻会更加甜美，你知道吗？”</i>她带着妩媚笑容说完，轻轻点了一下你的鼻尖。\n\n\t\t\t<i>“我当然不会抱怨，”</i>你说道，努力板着脸，尽管她顽皮的触碰让你想像[pc.isBimbo|一个傻白甜那样咯咯笑。等等，你不就是吗？<i>“嘻嘻！”</i>|兴奋的青少年一样咯咯笑。]\n\n\t\t\t",
                                           )));
                                       (output(
-                                        "懒散地躺了几分钟后，你和阿兹拉终于积攒起力气，起身洗澡。再来一次的念头".concat(
-                                          pc.libido() >= 66
-                                            ? " 确实闪过你的脑海，但"
-                                            : " 甚至完全没在你脑海中闪过；",
-                                          " 此刻，你非常乐意帮助苏拉清洗她九英尺身体的每一寸，从后背到乳房下侧。她自然也投桃报李，没多久，你们便神清气爽地走出淋浴间。\n\n\t\t<i>“真是一段美好时光！谢谢你，[pc.name]，”</i>她微笑着说道。\n\n\t\t<i>“彼此彼此，”</i>你回答，再次亲吻她，随后各自离去。",
-                                        ),
+                                        "懒散地躺了几分钟后，你和阿兹拉终于积攒起力气，起身洗澡。再来一次的念头"
+                                          .concat(
+                                            pc.libido() >= 66
+                                              ? " 确实闪过你的脑海，但"
+                                              : " 甚至完全没在你脑海中闪过；",
+                                            " 此刻，你非常乐意帮助苏拉清洗她九英尺身体的每一寸，从后背到乳房下侧。她自然也投桃报李，没多久，你们便神清气爽地走出淋浴间。\n\n\t\t<i>“真是一段美好时光！谢谢你，[pc.name]，”</i>她微笑着说道。\n\n\t\t<i>“彼此彼此，”</i>你回答，再次亲吻她",
+                                          )
+                                          .concat(
+                                            t
+                                              ? ""
+                                              : "，随后各自离去",
+                                            "。",
+                                          ),
                                       ),
                                         IncrementFlag("AZRA_RAW_DOGS"),
                                         (flags.AZRA_RAW_DOGS_TIMESTAMP =
@@ -58342,25 +58410,25 @@
           ),
           clearMenu(),
           addButton(0, "吸出来", _y),
-          addButton(1, "挤出来", Wy),
-          addButton(2, "进去", Gy),
+          addButton(1, "挤出来", Gy),
+          addButton(2, "进去", Wy),
           addButton(3, "什么都不说", qy));
       }
       function qy() {
         var e = pc.cumQ();
         e < 1e3
           ? 0 === rand(2)
-            ? Wy()
+            ? Gy()
             : _y()
           : e < 5e3
             ? 0 === rand(3)
-              ? Wy()
+              ? Gy()
               : 0 === rand(2)
-                ? Gy()
+                ? Wy()
                 : _y()
             : 0 === rand(2)
-              ? Wy()
-              : Gy();
+              ? Gy()
+              : Wy();
       }
       function _y() {
         (clearOutput(),
@@ -58594,7 +58662,7 @@
           clearMenu(),
           addButton(0, "下一个", mainGameMenu));
       }
-      function Wy() {
+      function Gy() {
         (clearOutput(),
           celise.showAll(),
           output(
@@ -58747,7 +58815,7 @@
           clearMenu(),
           addButton(0, "下一个", mainGameMenu));
       }
-      function Gy() {
+      function Wy() {
         (clearOutput(),
           celise.showAll(),
           output(
@@ -58772,7 +58840,7 @@
           clearMenu(),
           addButton(0, "是", Dy),
           addButton(1, "不，吸我", _y),
-          addButton(2, "不，给我挤奶", Wy));
+          addButton(2, "不，给我挤奶", Gy));
       }
       function Dy() {
         (clearOutput(),
@@ -61195,44 +61263,45 @@
           return (0, Tt.Z)(this, o);
         };
       }
-      ((window.startTheMyrellionExpeditionWivAzrals = function () {
-        var e =
-          arguments.length > 0 && void 0 !== arguments[0]
-            ? arguments[0]
-            : void 0;
-        (clearOutput(),
-          vc(),
-          author("Skom"),
-          e
-            ? output(
-                "你斩钉截铁地告诉她，自己真的准备好了。这次旅程不容失败！",
-              )
-            : output(
-                (0, bc.zI)(
-                  ru ||
-                    (ru = (0, m.Z)([
-                      "你告诉阿兹拉，你准备好帮她去米瑞利昂探险了。",
-                    ])),
+      ((window.boshraBustString = Ac),
+        (window.startTheMyrellionExpeditionWivAzrals = function () {
+          var e =
+            arguments.length > 0 && void 0 !== arguments[0]
+              ? arguments[0]
+              : void 0;
+          (clearOutput(),
+            vc(),
+            author("Skom"),
+            e
+              ? output(
+                  "你斩钉截铁地告诉她，自己真的准备好了。这次旅程不容失败！",
+                )
+              : output(
+                  (0, bc.zI)(
+                    ru ||
+                      (ru = (0, m.Z)([
+                        "你告诉阿兹拉，你准备好帮她去米瑞利昂探险了。",
+                      ])),
+                  ),
                 ),
-              ),
-          output(
-            "\n\n" +
-              (0, bc.zI)(
-                uu ||
-                  (uu = (0, m.Z)([
-                    "<i>“太好了！”</i>阿兹拉高声说道，明显兴奋地开始收拾科学仪器。\n\n\t\t从动作的精准程度看，她显然早已准备充分。<i>“你一直很期待这件事？”</i>\n\n\t\t<i>“当然！一看到我们要去米瑞利昂，我便开始查阅冲袭者报告，并获得了两个</i>非常<i>有趣物种的资料，”</i>她一边解释，一边计算需要多少空瓶。<i>“第一种是白色地衣，红米尔传统医学曾用它来‘减肥’，不过如今战争拖垮了经济，你大概见不到丰满的米尔。如果理论正确，这种地衣会释放抑制食欲的孢子，以免被捕食。想象一下，会有多少公司争抢开发全新的体重控制产品！”</i>\n\n\t\t你缓缓点头，试图想象肥胖的红米尔；迄今见过的任何一个都相差甚远。即便肥胖曾是她们的社会问题，那大概也是很久以前。<i>“第二种呢？”</i>\n\n\t\t阿兹拉停顿片刻，略微脸红，却很快恢复公事公办的镇定。<i>“第二种是强奸水螅的稀有亚种，也就是外行俗称的‘鸡巴藤’。此类藤蔓通常具有攻击性，至少还能稍微移动，但这个亚种温顺而固定，会附着洞壁等待自愿猎物。不仅如此，它还进化出催情液与吸盘来获取营养；考虑到尼瑞亚卵和米尔花蜜的营养价值，这完全不奇怪。”</i>\n\n\t\t<i>“你想要那些催情液？”</i>你试探着问。\n\n\t\t<i>“不，并非如此；市场上直接或间接增强性欲的产品已经饱和。我想要的是藤蔓的治愈特性。为弥补无法移动，这个亚种具有惊人恢复力，据说即使整片群落被火焰喷射器清除也能再生。运气好的话，它的酶可能有助于伤口恢复与预防疤痕。我敢说冲袭者和外科医生都会非常感兴趣，更别提银河联合邦联军方。”</i>\n\n\t\t<i>“我确实希望你先联系斯蒂尔科技，”</i>你说道，想起父亲过去尽管采取严密安保措施，仍总抱怨海盗袭击与采矿事故。他在冲袭者岁月里也留下不少伤疤。\n\n\t\t阿兹拉轻笑。<i>“会发出报价邀请。战利品归最高出价者，”</i>她说道",
-                    "。<i>“总之，我准备好了。你呢？”</i>",
-                  ])),
-                azra.professional()
-                  ? ""
-                  : "，转向你，在你左脸上突然亲了一口",
-              ),
-          ),
-          processTime(5),
-          clearMenu(),
-          addButton(0, "是", Tc),
-          addButton(1, "否", window.nopeOutOfTarkusVenture));
-      }),
+            output(
+              "\n\n" +
+                (0, bc.zI)(
+                  uu ||
+                    (uu = (0, m.Z)([
+                      "<i>“太好了！”</i>阿兹拉高声说道，明显兴奋地开始收拾科学仪器。\n\n\t\t从动作的精准程度看，她显然早已准备充分。<i>“你一直很期待这件事？”</i>\n\n\t\t<i>“当然！一看到我们要去米瑞利昂，我便开始查阅冲袭者报告，并获得了两个</i>非常<i>有趣物种的资料，”</i>她一边解释，一边计算需要多少空瓶。<i>“第一种是白色地衣，红米尔传统医学曾用它来‘减肥’，不过如今战争拖垮了经济，你大概见不到丰满的米尔。如果理论正确，这种地衣会释放抑制食欲的孢子，以免被捕食。想象一下，会有多少公司争抢开发全新的体重控制产品！”</i>\n\n\t\t你缓缓点头，试图想象肥胖的红米尔；迄今见过的任何一个都相差甚远。即便肥胖曾是她们的社会问题，那大概也是很久以前。<i>“第二种呢？”</i>\n\n\t\t阿兹拉停顿片刻，略微脸红，却很快恢复公事公办的镇定。<i>“第二种是强奸水螅的稀有亚种，也就是外行俗称的‘鸡巴藤’。此类藤蔓通常具有攻击性，至少还能稍微移动，但这个亚种温顺而固定，会附着洞壁等待自愿猎物。不仅如此，它还进化出催情液与吸盘来获取营养；考虑到尼瑞亚卵和米尔花蜜的营养价值，这完全不奇怪。”</i>\n\n\t\t<i>“你想要那些催情液？”</i>你试探着问。\n\n\t\t<i>“不，并非如此；市场上直接或间接增强性欲的产品已经饱和。我想要的是藤蔓的治愈特性。为弥补无法移动，这个亚种具有惊人恢复力，据说即使整片群落被火焰喷射器清除也能再生。运气好的话，它的酶可能有助于伤口恢复与预防疤痕。我敢说冲袭者和外科医生都会非常感兴趣，更别提银河联合邦联军方。”</i>\n\n\t\t<i>“我确实希望你先联系斯蒂尔科技，”</i>你说道，想起父亲过去尽管采取严密安保措施，仍总抱怨海盗袭击与采矿事故。他在冲袭者岁月里也留下不少伤疤。\n\n\t\t阿兹拉轻笑。<i>“会发出报价邀请。战利品归最高出价者，”</i>她说道",
+                      "。<i>“总之，我准备好了。你呢？”</i>",
+                    ])),
+                  azra.professional()
+                    ? ""
+                    : "，转向你，在你左脸上突然亲了一口",
+                ),
+            ),
+            processTime(5),
+            clearMenu(),
+            addButton(0, "是", Tc),
+            addButton(1, "否", window.nopeOutOfTarkusVenture));
+        }),
         (window.lichenCavernsApproaching = xc),
         (window.azraExpedition33NyreaSegmentStart = Ec),
         (window.blackJackCuntBroIntroStart = Mc),
@@ -61260,8 +61329,8 @@
               author("Skom"),
               output(
                 (0, bc.zI)(
-                  Wl ||
-                    (Wl = (0, m.Z)([
+                  Gl ||
+                    (Gl = (0, m.Z)([
                       "<i>“好吧，至少这件事解决了。现在我们只需要...”</i>你逐渐住口，眼角瞥见一个小东西在某个败敌旁边的洞壁上移动。<i>“那有可能就是我们要找的吗？”</i>你指向一簇紫色小触手。\n\n\t\t<i>“好吧，只有一个办法能确认...”</i>科学家坐到墙前，拿出一件边缘带硬光、类似泥铲的工具雕凿墙壁，缓慢切开岩石。过程艰难迟缓，令你满怀期待，直到她终于取出一株幼苗。幸好它没有变绿。为了消除最后疑虑，顶端张开，露出一个饥渴寻找东西吮吸的小吸盘。太可爱了！<i>“看来我们中了大奖， ",
                       " 事情对你来说总是这么顺利吗？”</i>\n\n\t\t你耸耸肩。<i>“差不多。”</i>\n\n\t\t<i>“这运气真不错，”</i>阿兹拉说着，小心地把幼苗存放进一个类似猫咪旅行笼的小盒子，只是孔洞更小。<i>“这要花些时间，所以如果你有兴趣，可以随意...探索当地文化，”</i>她满脸通红地补充道",
                       "。\n\n\t\t好吧，既然鸡巴藤已经处理完毕，[pc.isNice|受害者也已获救，]满足自己的肉欲将完全安全，不过建议阿兹拉也照顾自己的需求或许很有趣。你甚至能再替她收集一些样本，以防万一。",
@@ -62383,8 +62452,8 @@
         Lp,
         qp,
         _p,
-        Wp,
         Gp,
+        Wp,
         Dp,
         Rp,
         Kp,
@@ -62946,8 +63015,8 @@
         (am(!0),
           output(
             textify(
-              Wp ||
-                (Wp = (0, m.Z)([
+              Gp ||
+                (Gp = (0, m.Z)([
                   "\n\t[flags.DIZZY_ANAL\n\t\t|每次前来探望她时，你眼中从来都只有一样东西。\n\t\t|你眼中一直只有一样东西。\n\t]这也有些无可避免：每次她背对你，你都会直面从她[diz.atNursery\n\t\t|深色长裤臀部鼓出的巨大梨形肉团，在严谨束缚之下依旧涌动着壮丽而无可否认的肉欲\n\t\t|黑色紧身制服臀部鼓出的巨大梨形肉团，在光滑材料下躁动不休\n\t]。凯斯利特人双腿包裹的长袜或许是陈词滥调，却确实有效，必然将你的目光一路引向深色内裤下方那道美味的柔软苍白肌肤。你想把双手和[pc.cock]深深塞进那硕大肥厚的屁股。\n\t\n\t<i>“想用肮脏的方式来吗，小甜豆？”</i>迪兹用放荡的耳语说出那个词，针状牙齿心照不宣地闪亮。<i>“哦，年轻的脏小狗总是这样。他们对此着迷。老师从黑板前转过身时...他们全都得把眼睛重新抬起来。”</i>\n\t\n\t胖乎乎的凯斯利特人侧躺在床上，伸出双臂。起初你以为她只是在向你展示身体——饱满宽阔的乳房、柔韧的小腹，一切都在乞求你的手触摸——但随后你发现，她正伸手去够杂乱摆满瓶子与性玩具的床头柜（它们是新买的，还是从过去的工作地点顺来的？）。她取回一瓶透明液体。\n\t\n\t<i>“过来，甜心，”</i>她低声说着，转为双膝跪地。<i>“如果我们要用那种方式...如果你觉得自己有足够[pc.manWoman]的本事，把老师按倒在讲桌上，狠狠<b>肏她的屁眼</b>...让她一整天都坐不下来...那就必须先让你准备好。”</i>\n\t\n\t你在床上向她挪去[pc.hasLowerGarment\n\t\t|，一路开心地脱下[pc.lowerGarments]\n\t]，任由[pc.cocks]自由垂落。[diz.name]那双漂亮猫眼紧盯着你，张开嘴，往里面倒入大量润滑液；你顿时屏住呼吸。她鼓着双颊俯下身，目光始终不离开你，牢牢握住[pc.cockNoun]。\n\t\n\t几下甜美套弄令血液真正奔涌，随后...当你的厨师向前俯身，迎接你的肉棒进入一个黑暗、丝滑、旋转着温暖液体的世界时，你闭上双眼，缓缓呼气。你张开[pc.thighs]尽情享受；她涂着口红的嘴唇沿肉棒越滑越深，最终发出湿黏声，用黏滑的嘴将整根完全吞没。温热油润的液滴顺着你的[pc.hasBalls\n\t\t|[pc.ballsNoun]\n\t\t|[pc.knot]\n\t]流下。\n\t\n\t她平静地注视你的脸，略微上下吞吐，用丰满嘴唇紧紧箍住肉棒根部，留下一个暗红圆环...随后滑脱，缕缕油液沿[pc.cock]落下，仿佛浇满融化巧克力的甜点。\n\t\n\t<i>“好了，”</i>喘息几口后，她说道。她用手指沿你滚烫沉重的肉棒下侧向上划过，在灯光下闪亮，脸上带着淫荡笑容。<i>“我会说已经准备好了，你觉得呢？”</i>她在床上转身，将背后那片广阔雪白的臀肉展示给你，合成尾巴高高扬起，又回头朝你微笑。<i>“让我们看看勇敢的[pc.boy]能不能完成剩下的事。”</i>\n\t",
                 ])),
             ),
@@ -62961,8 +63030,8 @@
             (am(!0),
               output(
                 textify(
-                  Gp ||
-                    (Gp = (0, m.Z)([
+                  Wp ||
+                    (Wp = (0, m.Z)([
                       "\n\t\t欲火在体内激荡，你抓住她粗壮的腰，将抹满油、硬挺到极点的[pc.cockNoun]塞进她两片各有几英尺宽的臀瓣之间。最初片刻，你只是在里面前后滑动，尽情享受那深邃空间与欣然接纳的柔顺触感；她丰满的肉体将油腻棒身夹在中间。\n\t\t\n\t\t<i>“快嘛，”</i>迪兹低沉地笑道。<i>“你就打算在后面玩玩，还是说？哦。”</i>你向后抽身，将[pc.cockHead]抵上她苍白蛛形屁眼时，柔软肉山间突然产生阻力，她微微绷紧。感觉沿[pc.cockNoun]颤动而上，搅动你内心阴暗欲望，驱使你继续前进。你向内沉入时，手指消失在她丰满腰间；你缓慢却坚定地撑开她，沉入括约肌的紧密挤压之后。温暖肉环沿抹满油而滚烫的肉棒进一步滑动，紧紧挤压套弄；你向后抽动时，龟头甚至被逼出前液，令你轻声呻吟。[pc.cockRange 15\n\t\t\t|操...她里面如此宽敞，训练得如此出色。你感觉自己可以让越来越多[pc.cock]不断沉入她体内；这条母狗生来就适合承受你这种尺寸惊人的客人。\n\t\t]\n\t\t\n\t\t欲火流遍全身，你开始专心宠爱那个厚实后穴。它宛如黑洞，深藏在一个其他部分似乎全由丰腴、纵情而柔顺肉体构成的存在中；你要将其据为己有。[pc.hips]撞入枕头般的脂肪，[pc.cockNounSimple]则挺进坚实顽固的紧箍；这令人目眩的组合令你更加渴望，炽热野性将你淹没，驱使你粗暴地把凯斯里特奴隶操进床单。 \n\t\t\n\t\t你扩张她时，她发出低沉细碎的喘息。大腿拍击掀起海啸般的运动，从她身体一路向上传递；她脑袋向后仰去，头发随之晃动。发髻中交叉的两根黑棒在你面前摇晃，而它们实在...诱人得令人无法抗拒。你向前伸手抓住它们，顽皮拉扯光滑的合成材料，尽情享受由此引发的响亮而即时的反应。\n\t\t\n\t\t<i>“噢噢噢，不，别碰那里，小甜心！”</i>迪兹呻吟道。她猛然收紧，被困住的[pc.cockNoun]随之搏动；她用替代尾巴抽打你的脸，而你握住牢牢固定的交叉触控笔时，她几乎用爪子抓挠床铺。虚空啊，感觉太棒了...怎么可能忍住不碰？<i>“那里非——常敏感，噢噢，不要啊啊啊啊！”</i>\n\t\t\n\t\t你从根部到尖端抚摸嫁接的义体，恣意揉弄。这是再典型不过的典范公司改造，实用、残酷又淫荡的结合体，毫无疑问\n\t\t非常好玩。你一边粗暴地操她屁股，一边玩弄它们更有趣；现在你便熟练地这么做，用[pc.hips]全力挺动，摇撼她柔软的身躯，深深撞进那只可爱肉枕，同时拉扯触角，让苍白丰腴美人的脑袋与肌肤充满强烈刺激。\n\t\t\n\t\t她呻吟、尖叫，在你的硬挺肉棒周围愉悦扭动；后庭被如此彻底地掠夺，带来的反馈好得无与伦比。欲火沿棒身向上奔涌[pc.hasBalls|，直抵[pc.sack]，令其中充满液态热意、不断胀大]。她翠绿色的阴户因兴奋液而闪闪发亮。\n\t\t\n\t\t<i>“你喜欢屁股被操，对吧，老师？”</i>你对着一只毛茸茸的三角耳朵低吼。<i>“你喜欢每天午餐时间把肥屁股卖给所有男生。说出来。”</i>\n\t\t\n\t\t<i>“我——我喜欢被你操，小甜心...”</i>你拿捏精准地轻扯她的触角，她发出妓女般无比欢愉的呻吟，仰头朝天花板嚎叫。<i>“我喜欢卖屁股！哦，我是个肮脏姑娘，狠狠操我吧，我的学生，让我努力挣到它！”</i>\n\t\t\n\t\t这似乎更像她的幻想，而非你的，不过好幻想就是好幻想。它将流遍全身的兽性欲望提炼得更加纯粹、更具冲击力，令你的肌肉与筋腱紧绷。高潮将你淹没，你张开嘴，[pc.nipples]也在其冲击下[pc.isLactating|滴出乳汁|变得硬挺]。你将她的头向后拉，把[pc.cockRange 17|相当一截巨根|整根[pc.cockNoun]]推过括约肌的紧箍，猛烈高潮；你像受伤的傻瓜般低吼呻吟，将[pc.cum]汹涌灌入她体内。\n\t\t\n\t\t[pc.cumVol 1000\n\t\t\t|你从过度兴奋的肉棒中将精液喷射进她体内；这一次，你没有立刻灌满她、浸透床单、自己以及方圆一英里内的一切。[diz.name]是个大姑娘，体内有许多空间需要填满。你一次次激情挺入，将[pc.cumFlavor]味的美妙精液灌满她的肠道；她淫荡呻吟，尾巴来回摆动。直到最后，你感觉精液在搏动的[pc.cockNoun]周围晃荡，才终于离开她的屁眼，任其不断渗出浓稠精液，对这份圆满完成的工作感到心满意足。\n\t\t\t|你感觉自己仿佛把一桶桶精液射入她体内，将[pc.hasBalls\n\t\t\t\t|[pc.ballsNoun]\n\t\t\t\t|自己\n\t\t\t]彻底排空进温暖扭动的深处；可当你终于无力后仰，从她臀部晃动肉山中抽出萎软的[pc.cockNoun]时，只有极细的一缕[pc.cumColor]液体随你流出。她简直是个无底洞。\n\t\t]\n\t\t\n\t\t你松开两根义体发棒时又抚摸了一下，这动作令她发出介于愉悦与恼怒之间的咕哝。 \n\t\t\n\t\t<i>“噢，你真是个坏[pc.boy]，”</i>她皱着眉，侧过身撅嘴看你。<i>“你答应过不抓我的触角！我该拿你怎么办？”</i>\n\t\t\n\t\t[var0\n\t\t\t|<i>“用藤条抽我吧，老师，”</i>你立刻回答。\n\t\t\t\n\t\t\t<i>“你会享受的惩罚根本算不上惩罚！”</i>凯斯里特厉声说道，轻轻扇了你一巴掌。\n\t\t\t|<i>“我也没办法不做个坏[pc.boy]，”</i>你露出迷人笑容回答，<i>“就像你也没办法不让脑袋后面内置那些义体骚货玩意。”</i>\n\t\t]\n\t\t\n\t\t<i>“你保证不会再玩它们？”</i>她严肃地问，努力不让笑容浮上脸庞。\n\t\t\n\t\t<i>“我保证，”</i>你开朗地撒谎。\n\t\t\n\t\t<i>“很好。”</i>[diz.name]重新整理头发，脸上再次浮现笑容。<i>“那么——你想再来一轮吗？你好像有太多无处发泄的精力，小甜豆。”</i>\n\t\t",
                     ])),
                 ),
@@ -63609,8 +63678,8 @@
         Lm = o(34885),
         qm = o(40784),
         _m = o(70198),
-        Wm = o(48849),
-        Gm = o(855),
+        Gm = o(48849),
+        Wm = o(855),
         Dm = o(97702),
         Rm = o(13195),
         Km = o(54227),
@@ -65830,15 +65899,15 @@
           output(
             "\n\n<i>“再次欢迎你，[pc.name]·斯蒂尔。很高兴见到你，”</i>他说着，亲切地拍了拍你的肩膀，朝你微笑。你在心里承认，得到他这样的关注感觉很好；你真切感到他欢迎你，并把你视为朋友。<i>“这次我能为你做些什么？”</i>",
           ),
-          Wf());
+          Gf());
       }
-      function Wf() {
+      function Gf() {
         (clearMenu(),
           addButton(0, "外观", If),
           addButton(
             1,
             "交谈",
-            Gf,
+            Wf,
             "交谈",
             "对一个来自没有电力的社会的人来说，埃坦谈吐不错，而且很有主见。找个话题，让他讲一个吧！",
           ),
@@ -65955,7 +66024,7 @@
             ? addButton(14, "离开", mainGameMenu)
             : addButton(14, "失陪", Pf));
       }
-      function Gf() {
+      function Wf() {
         (clearMenu(),
           clearOutput(),
           eitan.header(),
@@ -66007,7 +66076,7 @@
               addButton(t++, n, mb));
           }
         }
-        addButton(14, "返回", (eitan.isCrew(), Wf));
+        addButton(14, "返回", (eitan.isCrew(), Gf));
       }
       function Rf() {
         (clearMenu(),
@@ -68445,14 +68514,14 @@
           addButton(
             3,
             "其他部族",
-            Ww,
+            Gw,
             "其他部族",
             "向乌拉打听其他科尔贡部落。",
           ),
           addButton(
             4,
             "讲解：枪械",
-            Gw,
+            Ww,
             "解释: 枪械",
             "向乌拉讲解枪械。",
           ),
@@ -71398,7 +71467,7 @@
             "你已经谈过这个了。",
           ));
       }
-      function Ww() {
+      function Gw() {
         (clearOutput(),
           showUla(),
           output("<i>“乌维托还有多少别的部落？”</i>"),
@@ -71503,9 +71572,9 @@
                 "杀龙氏族是唯一例外。强大族人。猎杀霜龙。所有猎人都穿全套鳞甲。甚至能挡住一些核心轰击。",
               ),
           output("”</i>"),
-          pc.inventory.armor.is(Gm.o) ||
+          pc.inventory.armor.is(Wm.o) ||
           pc.inventory.armor.is(Dm.t) ||
-          pc.inventory.armor.is(Wm.G)
+          pc.inventory.armor.is(Gm.G)
             ? output(
                 " 她用手指抚过你的盔甲。<i>“你知道，对吧？”</i>",
               )
@@ -71545,7 +71614,7 @@
             "你们已经谈过这个了。",
           ));
       }
-      function Gw() {
+      function Ww() {
         (clearOutput(),
           showUla(),
           output("<i>“不如我跟你讲讲枪吧？”</i>"),
@@ -77336,7 +77405,7 @@
                 e++,
                 "阴茎摩擦",
                 function () {
-                  return penisRouter(Gb, Ba.iM, !1, 0);
+                  return penisRouter(Wb, Ba.iM, !1, 0);
                 },
                 "阴茎摩擦",
                 "没什么比摸着猫咪鸡巴更好玩的事了。",
@@ -77369,7 +77438,7 @@
           addGatedButton(
             e++,
             "哺乳他",
-            Wb,
+            Gb,
             "哺乳他",
             "好孩子得有奶喝才能继续当乖孩子。",
             pc.isLactating(),
@@ -77799,7 +77868,7 @@
             "\n\n<i>“船长...”</i>精疲力竭的凯斯喘息道，仍将自己埋在你体内。",
           ),
           output(
-            "\n\n看来他想说的只有这些，或者只能勉强说出这些。你依然朝这个娘炮微笑，伸手捧住他的脸颊。你松开缠绕的[pc.legs]，以一条手臂环住他女性化的肩膀，将他拉下来亲吻。他满足地叹息，开心地俯身压在你身上，回抱并回吻。你已经能感觉凯斯的肉棒软下去，于是带着他侧翻，让你们舒适地紧贴彼此。没过片刻，他毛茸茸的松枝尾巴就缠住你的腰，像额外一双毛茸茸的手臂般抱紧你。",
+            "\n\n看来他想说的，或者说他能说出口的，就只有这些了。尽管如此，你还是仰头对这位伪娘笑了笑，伸手捧住他的脸颊。你松开[pc.legs]，用一只手臂环住他柔美的肩膀，把他拉下来吻住。他满足地轻叹，欣然俯下身，回拥你，也回吻你。你已经感觉到凯斯的阴茎渐渐软下来，于是带着他侧身翻过去，贴着恋人的身体找了个舒服的姿势。还没过多久，你便感觉到他毛茸茸的松树尾巴缠住你的腰，像多了几条毛绒绒的手臂一样拥着你。",
           ),
           output(
             "\n\n然后，在温柔的亲吻与拥抱之间，你和你的下属不知不觉沉入温暖而安宁的睡眠。",
@@ -77816,7 +77885,7 @@
           IncrementFlag("KASE_SEXED"),
           addButton(0, "下一个", mainGameMenu));
       }
-      function Wb() {
+      function Gb() {
         (clearAll(),
           author("William"),
           kase.showAll(!0),
@@ -77885,7 +77954,7 @@
             "",
           ));
       }
-      function Gb(e) {
+      function Wb(e) {
         (clearOutput(),
           author("HugsAlright"),
           kase.showAll(!0),
@@ -78638,7 +78707,7 @@
                 ),
                 output("\n\n你知道的，只要你想。"),
                 (flags.BEEN_TO_EITANS_TRIBE = 1),
-                Wf())
+                Gf())
               : (author("B"),
                 output(blockHeader("埃坦的部落")),
                 output(
@@ -78654,7 +78723,7 @@
             !0
           );
         }),
-        (window.eitanMenu = Wf),
+        (window.eitanMenu = Gf),
         (window.miloSparringIsCancelled = function () {
           (clearMenu(),
             clearOutput(),
@@ -98996,7 +99065,7 @@
                     ? addButton(
                         5,
                         "看色情片",
-                        Wk,
+                        Gk,
                         "一起看色情片",
                         "一起观看你（还有琪罗！）所钟爱的那位催眠斯莱维伦女主人。",
                       )
@@ -99170,14 +99239,14 @@
           ? addButton(
               e,
               "吮吸精液",
-              Gv,
+              Wv,
               "吮吸精液",
               "你需要精液，[kiro.name]正好产精。这是天作之合！趴下去好好吸吧！",
             )
           : addButton(
               e,
               "口交",
-              Gv,
+              Wv,
               "口交",
               "[kiro.name] 有一根又大又硬的花瓶女鸡巴，已经准备好被吸了。何不给她吸一吸？",
             );
@@ -99201,7 +99270,7 @@
               addButton(
                 0,
                 "普通寸止",
-                Wk,
+                Gk,
                 "普通寸止",
                 "关闭大脑，启动[pc.oneCock]。",
               ),
@@ -101630,7 +101699,7 @@
           clearMenu(),
           addButton(0, "下一个", mainGameMenu));
       }
-      function Wk() {
+      function Gk() {
         (clearOutput(),
           kiro.showAll(),
           author("BobSamade"),
@@ -101696,9 +101765,9 @@
           pc.libido(1),
           pc.changeLust(pc.lustMax()),
           clearMenu(),
-          addButton(0, "下一个", Gk));
+          addButton(0, "下一个", Wk));
       }
-      function Gk() {
+      function Wk() {
         (clearOutput(),
           kiro.showAll(),
           author("BobSamade"),
@@ -106085,7 +106154,7 @@
           addButton(
             1,
             "欺负枫",
-            Wv,
+            Gv,
             "欺负枫",
             "与[kiro.name]联手，给枫一个毕生难忘的夜晚！",
           ));
@@ -106391,7 +106460,7 @@
           clearMenu(),
           addButton(0, "下一个", mainGameMenu));
       }
-      function Wv() {
+      function Gv() {
         (clearOutput(),
           showBust(kiro.bustString(!0), kaede.bustString(!0)),
           output(
@@ -106527,7 +106596,7 @@
           clearMenu(),
           addButton(0, "下一个", mainGameMenu));
       }
-      function Gv() {
+      function Wv() {
         if (
           (clearOutput(),
           kiro.showAll(),
@@ -108854,7 +108923,7 @@
           output("。你想象不出比这更舒服的打盹之处。"),
           processTime(30),
           pc.orgasm(),
-          GI(),
+          WI(),
           pc.milkInMouth(mitzi),
           clearMenu(),
           addButton(0, "下一个", function () {
@@ -108953,7 +109022,7 @@
             "\n\n米兹哞叫着，仿佛表示同意，你则热烈吸吮作为回应。随着肚子被填满，时间不断流逝，你却仍继续饮用；牛叫与偶尔低声说出的英语单词不断怂恿着你。[pc.belly]的皮肤或许已绷紧，胃也胀大，但你仍坚持近整整一小时，直到再也喝不下。",
           ),
           processTime(60),
-          GI(),
+          WI(),
           pc.milkInMouth(mitzi),
           pc.changeLust(5),
           clearMenu(),
@@ -109136,9 +109205,9 @@
           processTime(30),
           pc.orgasm(),
           clearMenu(),
-          addButton(0, "下一个", WI));
+          addButton(0, "下一个", GI));
       }
-      function WI() {
+      function GI() {
         (clearOutput(),
           mitzi.showAll(!0),
           showImage("MitziAhegaoLick"),
@@ -109152,11 +109221,11 @@
             "\n\n你答应会这样做，不过现在最好先等一阵。",
           ),
           processTime(4),
-          GI(),
+          WI(),
           clearMenu(),
           addButton(0, "下一个", mainGameMenu));
       }
-      function GI() {
+      function WI() {
         (IncrementFlag("MITZI_GUSHED"),
           (mitzi.breastRows[0].breastRatingRaw += 1 + rand(3)),
           pc.createStatusEffect("Mitzi_Gushed_Out"),
@@ -113230,7 +113299,7 @@
               ? addButton(
                   e++,
                   "绮罗",
-                  WS,
+                  GS,
                   "绮罗",
                   "邀请那位大摇大摆的海盗骚货来和米兹找点乐子。",
                 )
@@ -113262,7 +113331,7 @@
               ),
           addButton(14, "返回", TI));
       }
-      function WS() {
+      function GS() {
         (clearOutput(),
           showBust(kiro.bustString(!0), mitzi.bustString(!0)),
           showName("琪罗与米兹"),
@@ -113341,9 +113410,9 @@
                 "双重夹击",
                 "这需要一根阴茎。",
               ),
-          addButton(1, "算了", GS, "算了", ""));
+          addButton(1, "算了", WS, "算了", ""));
       }
-      function GS() {
+      function WS() {
         (clearOutput(),
           showBust(kiro.bustString(!0), mitzi.bustString(!0)),
           showName("琪罗与米兹"),
@@ -120194,7 +120263,7 @@
                                   output("\n\n真棒。"),
                                   processTime(300),
                                   clearMenu(),
-                                  addButton(0, "下一个", WA));
+                                  addButton(0, "下一个", GA));
                               }
                               function n() {
                                 (clearOutput(),
@@ -123050,7 +123119,7 @@
             (processTime(1), clearMenu(), addButton(0, "下一个", CT));
           }));
       }
-      function WA() {
+      function GA() {
         var e = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if ((clearOutput(), paige.header(), e)) {
           var t = getCurrentRoom();
@@ -123380,7 +123449,7 @@
               }));
           }));
       }
-      function GA() {
+      function WA() {
         var e = InShipInterior();
         (clearOutput(),
           paige.header(),
@@ -134859,7 +134928,7 @@
             flags.PAIGE_TALK_SELF >= 4 &&
             void 0 === flags.SEXED_PAIGE
           )
-            return (GA(), !0);
+            return (WA(), !0);
           if (
             isHalloweenish() &&
             void 0 === flags.PAIGE_GHOSTED &&
@@ -135026,7 +135095,7 @@
             ),
             clearMenu(),
             addButton(0, "下一个", function () {
-              return WA(!0);
+              return GA(!0);
             }));
         }),
         (0, xa.V)(xa._.FirstTimePaigeCrewHihiEvent, function () {
@@ -135194,7 +135263,7 @@
               flags.PAIGE_TALK_SELF >= 4 &&
               void 0 === flags.SEXED_PAIGE
             )
-              return GA();
+              return WA();
             (output(
               "你走到佩姬的住舱门前，敲了敲门。隔着金属墙壁，你能听见她正轻声和某人说话。伴随一声嘶响，门滑开了，将你迎入她的私人住舱。",
             ),
@@ -137259,8 +137328,8 @@
         LT,
         qT,
         _T,
-        WT,
         GT,
+        WT,
         DT,
         RT,
         KT,
@@ -137313,8 +137382,8 @@
         LY,
         qY,
         _Y,
-        WY,
         GY,
+        WY,
         DY,
         RY,
         KY,
@@ -137519,7 +137588,7 @@
           (flags.PAULETTE_MYR_DATE_TS = GetGameTimestamp()));
         var e = 0;
         (addButton(e++, "一同探索", qx, "一同探索", ""),
-          addButton(e++, "下次吧", Gx, "下次吧", ""));
+          addButton(e++, "下次吧", Wx, "下次吧", ""));
       }
       function qx() {
         (zx(),
@@ -137539,7 +137608,7 @@
           processTime(8));
         var e = 0;
         (addButton(e++, "双人哺乳", _x, "双人哺乳", ""),
-          addButton(e++, "离开阿玛兰瑟", Wx, "离开阿玛兰瑟", ""),
+          addButton(e++, "离开阿玛兰瑟", Gx, "离开阿玛兰瑟", ""),
           addGatedButton(
             e++,
             "泌乳乳交",
@@ -137568,7 +137637,7 @@
         var e = 0;
         addButton(e++, "下一个", mainGameMenu, "下一个", "");
       }
-      function Wx() {
+      function Gx() {
         (zx(),
           output(
             textify(
@@ -137583,7 +137652,7 @@
         var e = 0;
         addButton(e++, "下一个", mainGameMenu, "下一个", "");
       }
-      function Gx() {
+      function Wx() {
         (zx(),
           output(
             textify(
@@ -138029,8 +138098,8 @@
               (window.lithiumFlowerClear(),
                 output(
                   textify(
-                    WY ||
-                      (WY = (0, m.Z)([
+                    GY ||
+                      (GY = (0, m.Z)([
                         "\n\t你赤身裸体地醒来，躺在冰冷的金属表面上。两股尖锐的痛楚肆虐着你的头骨，令人衰弱的电击使你浑身瘫痪，而戴着乳胶手套的双手正把温热灼烫的液体涂遍你的身体。口枷塞满你的嘴，眼罩令你陷入黑暗，哀鸣的引擎与机器则竭尽所能地折磨着你，以及可能和你一起被关在这里的其他人。时间一分一秒过去，未知物质侵蚀着你的细胞，早已麻木的肌肉逐渐从你的意识中消失。偶尔会有一道猛烈电流撼动你被镇静的躯体，但与持续冲击你理智的无情海啸相比，也不过是一阵微弱潮汐。\n\t\n\t数小时过去，让你有时间适应这种抹除过程，以及脑中永不停歇的擂鼓声。某个人——或者更准确地说，某个东西——在你身旁口吐白沫、疯狂挣扎；那东西狂暴、燥热、失控，宛如一团势不可挡的纯粹愤怒与仇恨，渴望摧毁挡在路上的一切。你听见它反抗束缚，拽得锁链叮当作响，还试图扭弯足以抵御恒星武器的金属，而橡胶般的指节正把你的脖颈、面孔和[pc.ears]封进焦油般的膏体中。 \n\t\n\t那种奇异液体刚一干透，光明便重新透过你的[pc.eyes]涌入——当然，是极其人造的电子光。你依旧一动也不能动，但至少可以从上方光洁的镜子里瞥见周遭的一角。这里像是医院与工厂的混合体，而你被困在一层闪亮紧身、力量涌动的外壳中——也许是织入了微型外科机器人的布料？两名身穿典范制服的技术奴仆检查着你的生命体征和...系统...，在发着绿光的全息板上到处调整游标。突然间，你脑中的疼痛消失了，被一连串坚硬的金属冲击彻底击碎；那些东西深深钉入你的意识，并从漆黑的第二层皮肤下凸显出来。一名仆从取下你嘴里的口枷，留下一个柔软、大张、随时供人使用的淫荡孔洞。\n\t\n\t讽刺的是，你最后才注意到的变化，恰恰也是最显眼的。一块坚硬金属挡住了你的视线，但经过强化并接入系统的视觉告诉你：你的躯干完全被一对硕大、弹软、不断溢奶的乳房占据。遮蔽你特征的无缝焦油深渊里，只有一颗颗坚挺乳头露在外面。处境中最令人不安的，是看到自己这副模样时，你竟完全没有任何本能反应——仿佛你的神经元认定眼前一切都是...自然的。\n\t\n\t<i>“[pc.HeShe]已经准备好进入第二阶段了，奥里安女主人。”</i>\n\t\n\t<i>“那就开始吧，铁罐脑袋。我已经在你身上浪费够多宝贵时间了。”</i>\n\t\n\t你立刻认出了那悦耳的声音，它属于你的女主——不，是锂花那裹着蜜糖的毒液。恶心的话语令你怒火中烧，驱使你做着毫无意义的抵抗。你还没来得及尝试挣脱紧身束缚，镀铬挂钩便拽着受缚的双臂将你提起、固定在原地，机械臂同时把一副结实背架铆在你的背上。金属装置融进不断起伏的紧身衣，成为你身体的新部分；长着触手的对等体来到你面前，还带来另一个被锁链吊着、遭到重度改造的生物。\n\t\n\t认出核心单——佩姬那失去四肢的身体后，一声虚弱喘息从你被撑开的嘴里逸出。她和你一样被裹在贴身紧身衣里，只不过她身上那件是白色的，而且仅让她的阴缝、肛门、嘴巴和漏着精液的尾巴暴露在室内凉爽的空气中。一只thi[silly\n\t\t\t|c\n\t\t\t|k\n\t]、带有进食管和呼吸管的口枷遮住她大半张脸，防止她窒息或咬伤任何靠得太近的人。如今装饰在你身上的那些粗钝控制植入物，她同样也有，只是她的发着鲜红光芒。她不断低吼、扭动，哪怕橡胶牢笼必然令她无比虚弱，也仍拼命想挣脱出去。\n\t\n\t<i>“很壮观，不是吗？我本想把你们悲惨破损的身体改造成配得上最无情执行官的形态，可这个可鄙的小贱人已经无可挽救。所以我决定在她身上试试我们的新发明，”</i>锂花咯咯笑着，用伸长的伪足敲击排列在你们头骨上的金属钉。<i>“我的婊子之爪在她身上效果非凡。遗憾的是，它们太过强大，任何植入它们的扎伊卡都会变成无法控制的狂暴生物。这时候就该你登场了，我亲爱的核心单元B。”</i>\n\t\n\t强力机器低声轰鸣，把一座巨大、形如石棺的结构运过房间；它上面排列着与女主人相同、仿佛生殖器尾巴般的长鞭。钢铁外壳的上半部被塑造成一名巨大而美丽的扎伊卡，仿佛赛博铁处女；下半部则更像半人马形态的蝎子。<i>“你们两个将成为我最高杰作的核心：由两名改造驾驶员操纵的无阻破坏单元，”</i>她笑着说道，同时把核心单元A的残余锁在你背后。<i>“里面应该不会太幽闭——说实话，就算会我也不在乎。为了实现我的构想而调整你那异星解剖结构可是一项挑战，不过你会变得非常出色。[pc.hasSnakeByte\n\t\t\t|你这条改造过的喉咙非常适合吞咽同伴单元的汁液\n\t\t\t|我已经改造了你的喉咙和内脏，让你能靠同伴单元的汁液维生\n\t]。”</i>\n\t\n\t眨眼之间，核心单元A灵活的尾巴猛然贯穿般撑开你的脸，把鼓胀、积压已久的扎伊卡肉棒深深结在其中。一秒后，粗大带棱的肉柱堵住你的[pc.asshole][pc.hasVagina\n\t\t\t|和[pc.vaginas]\n\t]，随后成群挤奶器吸附到你酸痛的乳头上[pc.hasCock\n\t\t\t|以及[pc.cocks]\n\t]。愉悦浪潮摇撼着感官受限的身体，把你推向高潮边缘，疯狂机器则从你淫荡的乳丘中榨取乳白精华。快乐电流逼出几声堕落呻吟，但那声音很快便被一股温热精液洪流堵住；液体撑胀了你的胃与喉咙。\n\t\n\t<i>“太棒了！你的乳汁会喂养核心单元A，而她的‘乳汁’则会为你提供燃料。是不是很可爱？不，别回答，你的话语不配抚摸女主人的耳朵，”</i>她咯咯笑着，一套蝎形装置将你的[pc.legs]吞入镀铬、缀满触手的底盘。<i>“你得动用全部意志力才能操纵这件科技奇迹，所以我们自作主张，只保留了你最有用的肌肉活动能力——而且还让它们敏感了许多。好好侍奉我，你们两个就能享受极乐天堂；令我失望，等待你们的便是无底苦海。”</i>她补充道。随即，一块华美精致的护板合拢，把你封进狭窄牢笼；护板外侧雕着宁静圣洁的精灵天使，内侧则布满电极。\n\t\n\t灼热电流如雪崩般冲击你的神经元，重新连接你的认知功能，让你能更好地侍奉女主人。被紧紧包裹的四肢瘫软下来，孔洞里扭动的长物在你体内触发一场强烈到令脚趾蜷曲的高潮。敏感部位传来的狂喜浪潮、核心单元A高潮传来的幸福信号，以及强制心智重编程同时压来，远远超出你的意识所能承受。这股混杂感受的海啸抹去了你最后残留的理智，而光洁的赛博外壳也在你们两人身上闭合。狂喜旋涡中，赛博铁处女的各个部件化作了你新的手臂、双腿、眼睛、耳朵与皮肤。\n\t\n\t无法承受这场痛苦欢愉的风暴，你们成对的意识一同沉睡过去。\n\t",
                       ])),
                   ),
@@ -138048,8 +138117,8 @@
                     (window.lithiumFlowerClear(),
                       output(
                         textify(
-                          GY ||
-                            (GY = (0, m.Z)([
+                          WY ||
+                            (WY = (0, m.Z)([
                               "\n\t不知过了多久，你再次醒来，正一动不动地站在一处黑暗而华美的地方；你的战斗系统判断，这里是一间宽敞、拥挤的大厅。镀铬肢体藏在红色天鹅绒帷幕后方，融合后的意识中直接显示着发光指令，命令你等待女主人召你上前。尽管身体充满养分、饱胀充实，你却依然口渴、饥饿、空虚，渴求着某种已经数日、甚至数年未曾得到的滋养。外表的你美丽、克制而辉煌...内在却酸痛、焦躁又麻木，哪怕那些撞入核心单元的肉棒感觉如此美妙。它们带来的些许欢愉，对这些长期缺乏爱抚的器官而言几乎成了一种痛苦。很快就轮到你的主人登上聚光灯下了。\n\t\n\t<i>“这场展览实在太——无聊了。我很怀疑，这个小不点工程师的项目能不能挽救这场灾难，”</i>观众席中响起一个轻蔑的声音，无疑来自一名如同参加这场豪华聚会的许多人一样的明水对等体。所有高层都带着护卫来到这里，那些较弱的执行官根本无法对抗你的强化护盾与装甲板。女主人触手肢体熟悉的叮当声传进你的电子耳朵，她登上了舞台。\n\t\n\t<i>“各位对等体同胞，请容我向你们介绍赛博执法领域的新明珠：[silly\n\t\t\t|UWU\n\t\t\t|坚不可摧破坏单元\n\t]！”</i>\n\t\n\t信号来了。帷幕向两侧分开，将你闪亮的镀铬之美展现在惊讶的观众面前。<i>“这台赛博战斗平台能抵挡一切！你们再也不需要成群执行官保护，只需一台我的哥特杰作便已足够，”</i>她大胆吹嘘，展示着你精致的曲线、敏捷的长腿与坚固外壳。聚集的扎伊卡们却更为怀疑。有些欣赏你的模样、赞叹不已，有些则鄙夷地啐口水——还有些流露出本能的恐惧。核心单元B的瞄准系统已经就绪，锁定了她们的尾巴与嘴巴，等待锂花下令——盛宴很快便会开始。\n\t\n\t人群某处，一名经过重度强化的乌托邦天空对等体发出干笑，粗粝的声音腐蚀着你的人工耳朵。<i>“哦，真的吗？我倒想看看，这个装腔作势的东西能不能对付我们任何一名保镖，”</i>她反驳道。数十道声音随她之后一同响起，要求亲眼看看那些承诺是否属实。\n\t\n\t<i>“那就试试看吧，”</i>触手对等体答道，命令你走下舞台，迈向一片更为宽敞的空地。大约三十名执行官进入房间，拔出武器将你团团包围。<i>“你们所有赛博战士对阵我的强化步行机。听起来很公平。”</i>她补充道；核心单元A的战斗系统嗡鸣启动，锁定了机器人敌人的弱点。\n\t\n\t眨眼之间，数百条末端鼓胀的强力触手从你的躯壳中涌出，袭向冲锋的维和官，碾碎她们的强化部件、撕开锁住尾巴的套子，继而用你敏感的伪阴茎侵入刚刚暴露的性器官与淫荡的甜甜圈状嘴唇。每一次无情抽送落在受辱守卫身上，都会有成千上万道幸福电流冲击你的内在欢愉，让有机部位重新焕发生机。对，就是这样！被侵入的孔洞如天鹅绒般包裹你扭动的伪足，是供你填满、宣泄压抑挫折的美丽肉鞘。 \n\t\n\t战斗开始约一分钟后，核心单元B终于迎来第一次微弱高潮，将发光蓝色精华深深泵进残破受害者被撑开的仿生穴与弹性喉咙。相连的器官愉悦颤抖，推动融合意识一同释放，而你无情的肢体则让那些不堪重负、不断扭动的人偶在生理与机械层面彻底失去抵抗。为了完整彰显你对她们的胜利，你又给每个落败人偶涂上一层冰凉、快速硬化的黏液，把她们封进耗尽精液形成的泥泞沼泽。这道开胃菜很不错：一次支配如此多弱小战士，感觉美妙极了。\n\t\n\t刚才挑衅女主人的那些傲慢对等体站在那里，显然对你的破坏潜力印象深刻。<i>“没想到这台华丽机器竟如此残暴。它甚至没有试图干扰或电击我们的执行官。”</i>\n\t\n\t锂花大笑着抚摸你坚实的侧腹。<i>“因为它运行的并非普通扎伊卡科技所用的软件。凭借独特设计，我的[silly\n\t\t\t|UWU\n\t\t\t|咆哮步行机\n\t]完全免疫电子与灵能战。顺便，我还有另一项功能要展示给你们，”</i>她咯咯笑道。周围高层皱起眉头，既对你主人的盘算好奇，又感到不安。<i>“核心单元B，执行六十九号命令。”</i>\n\t\n\t终于轮到你的时刻了。随着电路与引擎启动的尖锐长鸣，核心单元A从遍布身体的隐藏接口中释放出另外数千条肢体，每一次横扫都能抓住数十名对等体。震惊的扎伊卡拼命还击，可触手解除她们的武装、将她们压制，再迅速填满她们多汁的身体，根本不给任何逃跑机会，尤其是在她们的强化维和官已经倒下之后。这一次，如同海啸般的幸福浪潮冲击你的核心，抹去附着在身上的痛苦麻木，代之以传遍每一个生物细胞的纯粹温暖狂喜。甜美的乳脂感与更为thi[silly\n\t\t\t|c\n\t\t\t|k\n\t]、更加香甜多汁的柔软感充盈感官，带来一种你早已遗忘的兴奋陶醉；那是亲密与依偎的感受，又被酸痛敏感的器官中涌出的液态爱意洪流进一步强化。 \n\t\n\t紫色生物一个接一个倒下，身体与心智都被类似于撼动你的浪潮淹没，只是又略有不同。你继续粗暴撞击、挤压，一路潜行逼近最后仍站立的女人：制造元帅本人。\n\t\n\t<i>“奥里安！立刻命令你的仆从停下，”</i>她呻吟道，随即被你和女主人的镀金触手解除武装、剥去衣服。\n\t\n\t<i>“我看不必。是时候更换领导者了，”</i>她咯咯笑道。\n\t\n\t<i>“奥里安！你这个叛逆的舔尾巴混——”</i>\n\t\n\t你末端张开的尾巴肉棒蜂拥扑向那位重度改造的元帅，同时堵住她所有孔洞，继而迎来又一场强烈高潮。数百名扭动呻吟的扎伊卡与这位高大女人一同颤抖，发光蓝色精液如喷泉般灌入她们的腹部、喉咙与子宫，用令人安宁的温暖将其撑胀。\n\t\n\t<i>“干得漂亮，宠物。把她们全部捆在一起，带去法罗设施。等她们在铬合金中重获新生，我们就会粉碎民众与最后几个对等体家系的任何反抗迹象，把这里变成它本该成为的赛博天堂。在那之前，你可以尽情蹂躏任何想要占有的孔洞，”</i>她低声说道，亲吻你装甲那雕像般的嘴唇；而你则满心欢喜地扑向下一轮，继续享用已经绑在哥特式底盘上喘息的紫罗兰色仿生穴。 \n\t\n\t沉浸在喜悦与幸福中的核心单元A和B，轻柔拥抱着女主人崇高的曲线，背着固定在蝎形背甲上的无数残破、沾满精液的肉块，向巨型工厂进发。\n\t",
                             ])),
                         ),
@@ -138381,8 +138450,8 @@
             (zx(),
               output(
                 textify(
-                  WT ||
-                    (WT = (0, m.Z)([
+                  GT ||
+                    (GT = (0, m.Z)([
                       "\n\t<i>“我[var0||曾经]和加拿大站的一些工作人员聊过；那个地方听起来很可爱。”</i>\n\t\n\t有意思。令她兴奋的是凉爽气候和顽强植物，还是那里数量众多的兽身居民？\n\t\n\t扎伊卡人的双颊染上深深的紫晶色。<i>“我、我不明白你是什么意思。我是真心喜欢定居者对[var0|这个|那个]地方所做的一切。他们的社会从一开始便围绕兽身与双足公民共处而设计，这项事实本身就是智慧与远见的可爱证明。真希望达尔也有同样的幸运。那样我们就能在翠绿丰饶的天堂里发展，而不是让黑暗的工业炼狱横跨整个世界的赤道。年轻时的我为了闻一闻松树或枫树独特的气味，什么都做得出来。至于生活在它们环绕之中，我会付出什么，就留给你想象吧。”</i>\n\t\n\t嗯，你明白她的意思。有些人为了摆脱枷锁，什么都愿意做。等你的任务结束，也许可以和她一起去维斯佩里亚度过一段应得的假期。\n\t\n\t<i>“算我一个。不过先警告你，我可能会迷上法兰绒衬衫和温暖的壁炉，”</i>她调侃道。\n\t",
                     ])),
                 ),
@@ -138400,8 +138469,8 @@
             (zx(),
               output(
                 textify(
-                  GT ||
-                    (GT = (0, m.Z)([
+                  WT ||
+                    (WT = (0, m.Z)([
                       "\n\t<i>“群星在上，[var0|这颗卫星|乌维托]比达尔的暗半球还冷。当地人不戴热能腰带也能扛住刺骨寒风，简直让我发疯！”</i>\n\t\n\t所以她宁愿待在[var0|这上面|远处]这个温暖舒适的地方？\n\t\n\t宝蕾特点点头。<i>“是啊，可有个刻薄的小家伙总在[var0||我们靠近那里时]逼我去星球表面，”</i>她抱怨着，狠狠瞪了达贝比斯一眼。漂浮的莱亚克冲她做了个嘲弄的鬼脸，惹得紫色执行官更加恼火。<i>“他比我更怕严寒，却总求着我带他穿过冰川寻找灵感。别误会，我很想在雪天下再看一次[flags.PAULETTE_UVETO_DATE\n\t\t\t|那片神奇的\n\t\t\t|一片\n\t]极光，可[silly\n\t\t\t|严寒真的让我很烦，去你的艾莎！！！！\n\t\t\t|我的装备不适合极地探险\n\t]。”</i>\n\t\n\t<i>“所以你是在说，那个可怕的机械战士害怕在雪地里出门？我还以为你更坚强呢。看来我交了个怕冷的胆小鬼朋友，”</i>你调侃道。\n\t\n\t这个全身植入体的可爱姑娘撅起嘴。<i>“我、我会让你看看谁才是怕冷的胆小鬼。[var0|下次我们去那里时，]我敢你到艾尔斯特德出口和我们来一次极地远足，到时候再看看谁会求着对方回船上，”</i>她吼道。这番虚张声势本想吓人，说出口却显得滑稽。\n\t\n\t<i>“只要达贝比斯戴上毛茸茸的帽子，我就很乐意和你一起穿越乌维托的永久冻土。”</i>\n\t",
                     ])),
                 ),
@@ -139565,7 +139634,7 @@
                       "\n\n\t\t\t<i>“那我呢？它们要是吃掉我唯一的食物，我会饿死的，”</i>达贝比埃斯撅嘴说道。\n\n\t\t\t宝拉揉乱室友带褶边的薄鳍。<i>“你最近胖了一点。稍微禁食一下没坏处。”</i>\n\n\t\t\t慌乱的莱亚克在她腿上蹦跳。<i>“我不想再失去理智！我又不是软趴趴的动物！”</i>\n\n\t\t\t<i>“好吧，好吧。我也会给你留一发，”</i>宝拉得意地补充道。",
                     ])),
                   void 0 === flags.PAULETTE_TENTACLE_FEEDING
-                    ? "宝拉靠近过来，双眼闪耀着孩子般的好奇。<i>“哦！我喜欢花！需要我做什么？给它们浇水？修剪枝叶？刷洗叶片，再给它们唱歌？还是说，你想让我帮助阿兹拉女士研究？”</i>\n\n\t\t\t\t<i>“那些触手嫩芽需要[pc.isBimbo|好多好多精液|[pc.isBrute|高蛋白液汁，而且需要很多|大量营养]]。如果你能喂养它们，就太好了。”</i>\n\n\t\t\t\t<i>“我...我想的可不是这个。你确定它们不会伤害我？而且我的精液比大多数物种都浓[silly|稠|稠]得多。说不定会用一发精液淹死它们！”</i>\n\n\t\t\t\t你摇摇头。<i>“别担心，它们不吃人造液汁，会让你的金属部件完好无损。你可以安全地发泄一番，把柔嫩乳房里晃荡的美味乳汁全部排空。”</i>\n\n\t\t\t\t这位前XO捏了捏紫色乳房。<i>“它们确实很胀，也很敏感。谁知道呢，也许我会喜欢。运气好的话，当我<i>探索</i>你这个异域储物间时，传感器还能收集到大量多汁数据。或许你可以做个好[pc.mf|男孩|女孩]，检查一下传感器，这样就能过来观看。”</i>"
+                    ? "波莱特凑近，眼中闪着孩子般的好奇。<i>“哦！我喜欢花！你想让我做什么？给它们浇水？修剪？刷刷叶子，再给它们唱歌？还是帮阿兹拉女士做研究？”</i>\n\n\t\t\t\t<i>“这些触手幼芽需要[pc.isBimbo|好多精液|[pc.isBro|大量高蛋白液体|大量养分]]。如果你能喂喂它们就好了。”</i>\n\n\t\t\t\t<i>“我……我想的可不是这个。你确定它们不会伤害我吗？而且我的精液比大多数物种都浓稠得多[silly|啊|呀]。我可能会用精液把它们淹死！”</i>\n\n\t\t\t\t你摇摇头。<i>“放心，它们不吃人工液体。你的金属部件会安然无恙。你可以放心地释放一下，把娇嫩乳房里晃荡的美味乳汁都排出来。”</i>\n\n\t\t\t\t这位前大副捏了捏自己紫色的乳房。<i>“它们的确胀得厉害，还很敏感。说不定我会喜欢呢。运气好的话，我的传感器还能在我<i>探索</i>你这间奇异的小房间时收集到一大堆有用数据。也许你能当个乖[pc.mf|男孩|女孩]，帮我检查传感器，再过来看我。”</i>"
                     : "宝拉坏笑起来。<i>“繁星啊，你根本想象不到我等了多久，才有机会再次享用它们。触手爱抚我的方式，它们滑入体内、从四面八方摩擦我的感觉，简直...哈嗯！”</i>\n\n\t\t\t\t<i>“我都不知道自己该不该嫉妒它们了，”</i>你开玩笑地回道。\n\n\t\t\t\t这位前XO咯咯笑了。<i>“当然不用，傻瓜。有些...感觉只有你能带给我，相比之下，就连一百次高潮也显得索然无味。别担心，我会专门为你留下一些火热多汁的东西。”</i>",
                 ),
               ),
@@ -139646,8 +139715,8 @@
         LB,
         qB,
         _B,
-        WB = o(93095),
-        GB = o(50339),
+        GB = o(93095),
+        WB = o(50339),
         DB = o(42908),
         RB = o(23665);
       function KB() {
@@ -140277,16 +140346,16 @@
               ),
               output(
                 "\n\n<i>“你好啊，我的" +
-                  (penny.inventory.armor instanceof GB.m ? "伴侣" : "船长") +
+                  (penny.inventory.armor instanceof WB.m ? "伴侣" : "船长") +
                   "，”</i>她温柔地说。她穿着" +
-                  (penny.inventory.armor instanceof GB.m
+                  (penny.inventory.armor instanceof WB.m
                     ? "她的便服：那件印有卡通人物、尺寸太小的T恤，以及剪短的牛仔裤"
                     : "她的警官制服：事实上，它看起来刚刚熨烫整齐，依然像你们初次见面那天一样无比合身") +
                   "。她毫不犹豫地抓住你的手腕，把你领进自己的舱室。你一进去，她就关上门，只剩你们两人独处。",
               ),
               output(
                 "\n\n你们一起在她的床沿坐下；她屈起一条腿，把脚收在膝盖下方，以随意的姿势向后倚坐。<i>“所——以，”</i>她懒洋洋地说道，" +
-                  (penny.inventory.armor instanceof GB.m
+                  (penny.inventory.armor instanceof WB.m
                     ? "把双手背在身后稳住身体，还挺起她那傲人的DD罩杯胸部，给你点东西大饱眼福"
                     : "双手交叠放在腿上，背挺得笔直 – 一如既往地专业，至少在她穿着那身制服的时候") +
                   "，<i>“你今天想让我做什么？”</i>",
@@ -140651,7 +140720,7 @@
             "你和佩妮这会儿都不太忙。你只是想跟她待一会儿。",
           ),
           output("\n\n"),
-          penny.inventory.armor instanceof GB.m
+          penny.inventory.armor instanceof WB.m
             ? output(
                 "佩妮‘哼’了一声，坐直身体，故意挺了挺胸，在你面前理了理上衣。以她的性欲，她大概本来盼着点更‘有看头’的事。" +
                   (penny.isHerm()
@@ -140677,7 +140746,7 @@
                     author("B"),
                     output("你打量佩妮身上的衣服。"),
                     output("\n\n"),
-                    penny.inventory.armor instanceof GB.m
+                    penny.inventory.armor instanceof WB.m
                       ? (output(
                           "她穿着一件过小的白色T恤，袖子只到手肘一半；下摆刚到肋骨下方，露出腹部；布料紧贴DD罩杯乳房，丝毫不给人留下想象空间。正面印着一个可爱的卡通角色——看起来像只粉色猫科生物，有着<i>巨大</i>的蓝眼睛，正摆出顽皮姿势，脚下踩着一些以你暂时看不懂的语言书写的文字。下身则穿着一条紧贴大腿的截短牛仔裤；裤腿也只到膝盖一半，让大片毛茸茸的腿暴露在飞船空气中",
                         ),
@@ -140722,7 +140791,7 @@
                       author("B"),
                       output(
                         "你问佩妮介不介意换身衣服。 " +
-                          (penny.inventory.armor instanceof GB.m
+                          (penny.inventory.armor instanceof WB.m
                             ? "她的军官制服确实给了她一种专业感，这种感觉你有时觉得自己的船上正缺"
                             : "虽然你很喜欢穿制服的姑娘，但说真的：你管的这艘船很松散，只要每个人都干好自己的活，你并不介意大家穿便服") +
                           "。",
@@ -140738,12 +140807,12 @@
                       ),
                       output(
                         "\n\n佩妮站起身，同时摆动髋部和蓬松长尾；她并拢双膝，双手色情地沿身侧向下抚摸。<i>“哦，好吧，”</i>她无精打采地说，仿佛这是什么苦差。她背对着你，双手勾住裤腰。<i>“但我这么做只是因为你是我的" +
-                          (penny.inventory.armor instanceof GB.m
+                          (penny.inventory.armor instanceof WB.m
                             ? "伴侣"
                             : "船长") +
                           "。”</i>",
                       ),
-                      penny.inventory.armor instanceof GB.m)
+                      penny.inventory.armor instanceof WB.m)
                     )
                       (output(
                         "\n\n你听见她解开纽扣的咔嗒声，随后是拉链被缓慢而撩人地向下拉开的声音；接着，她将手伸到身后，解开尾巴上方的牛仔布搭扣，让短裤仍挂在腰胯上。原本紧绷贴身、已经破损的牛仔裤松脱下来，却没有直接掉落；她不得不慢条斯理地向下拉扯，先脱下一条腿，再脱另一条，同时像蛇一样缓缓扭动，让裤子自然滑过柔软、毛茸茸而曲线优美的双腿。",
@@ -140781,11 +140850,11 @@
                         ),
                         processTime(10),
                         pc.changeLust(5),
-                        penny.inventory.armor instanceof GB.m
+                        penny.inventory.armor instanceof WB.m
                           ? (penny.inventory.unequipItem(penny.inventory.armor),
                             penny.inventory.equipItem(new DB.M()))
                           : (penny.inventory.unequipItem(penny.inventory.armor),
-                            penny.inventory.equipItem(new GB.m())),
+                            penny.inventory.equipItem(new WB.m())),
                         t());
                     else {
                       var e = function () {
@@ -140886,11 +140955,11 @@
                         ),
                         processTime(10),
                         pc.changeLust(5),
-                        penny.inventory.armor instanceof GB.m
+                        penny.inventory.armor instanceof WB.m
                           ? (penny.inventory.unequipItem(penny.inventory.armor),
                             penny.inventory.equipItem(new DB.M()))
                           : (penny.inventory.unequipItem(penny.inventory.armor),
-                            penny.inventory.equipItem(new GB.m())),
+                            penny.inventory.equipItem(new WB.m())),
                         e());
                     }
                     function t() {
@@ -141022,11 +141091,11 @@
                             ),
                             output(
                               "\n\n<i>“哈！我只是" +
-                                (penny.inventory.armor instanceof GB.m
+                                (penny.inventory.armor instanceof WB.m
                                   ? "他妈的"
                                   : "逗") +
                                 "你玩呢，" +
-                                (penny.inventory.armor instanceof GB.m
+                                (penny.inventory.armor instanceof WB.m
                                   ? "我的伴侣"
                                   : "船长") +
                                 "，”</i>佩妮笑道，向后仰去，善意地捶了一下你的胳膊。<i>“我没有生气。事实上，要是你身边</i>没有<i>一群欲火焚身的美人组成后宫，我反而会觉得奇怪！”</i>",
@@ -141036,7 +141105,7 @@
                             ),
                             output(
                               "\n\n<i>“听着，我分成三点讲给你听。第一，”</i>她竖起食指说道，<i>“你" +
-                                (penny.inventory.armor instanceof GB.m
+                                (penny.inventory.armor instanceof WB.m
                                   ? "到处乱搞"
                                   : "到处胡闹") +
                                 "并不会改变你为我做过的事。我们制止那场非法采矿行动、挖出那处奥克索尼姆矿藏时，我就知道自己想做什么、想和谁在一起，事情就是这样。第二，”</i>她竖起中指说道，<i>“我见识过你做爱的模样，你这个性感的" +
@@ -141048,7 +141117,7 @@
                             ),
                             output(
                               "\n\n她停下得和开始时一样突然，向后退开，重新摆出先前的坐姿。<i>“值得你好好想想，我的 " +
-                                (penny.inventory.armor instanceof GB.m
+                                (penny.inventory.armor instanceof WB.m
                                   ? "伴侣"
                                   : "船长") +
                                 "，”</i>她狡黠地说道。",
@@ -141344,11 +141413,11 @@
                       ),
                       output(
                         "\n\n她踢了踢放在你们两人之间地板上的行李箱。<i>“我，呃，算是偷偷带了几针悸动剂上船。你现在肯定知道悸动剂会对人产生什么作用了，对吧？我……”</i> " +
-                          (penny.inventory.armor instanceof GB.m
+                          (penny.inventory.armor instanceof WB.m
                             ? "她把两根食指对在一起，鼓起腮帮，怯生生地躲开，不敢与你对视。"
                             : "她把双唇抿向内侧，脑袋偏向一边，身体也随之倾斜，纠结着接下来想说的话。") +
                           " <i>“我之前... " +
-                          (penny.inventory.armor instanceof GB.m
+                          (penny.inventory.armor instanceof WB.m
                             ? "有点想知道"
                             : "有点希望") +
                           " 如果你不介意的话，我，呃，想用在自己身上。”</i>",
@@ -141361,7 +141430,7 @@
                       ),
                       output(
                         "\n\n她那双绿色大眼睛迎上你的视线，再次向你靠近；尾巴向上卷起，绕到身后盘住自己的腰。<i>“你觉得怎么样，" +
-                          (penny.inventory.armor instanceof GB.m
+                          (penny.inventory.armor instanceof WB.m
                             ? "我的伴侣"
                             : "船长") +
                           "？变成雌雄同体确实能给我们之间打开很多性方面的选项，可是... 你觉得我受得了吗？还是你觉得我不该？我的改造已经让我的性欲相当高了，而悸动剂可能很快就把这推到失控。可是... 我不知道。就来一针，也不会有什么坏处，对吧？”</i>",
@@ -141390,7 +141459,7 @@
                         ),
                         output(
                           "\n\n你问她现在身上究竟有多少。<i>“相信我，[pc.name]，你需要多少，我就有多少。”</i>她真诚地露齿一笑；显然，她很喜欢自己回答中暗含的意思。<i>“价格还是和以前一样，我的" +
-                            (penny.inventory.armor instanceof GB.m
+                            (penny.inventory.armor instanceof WB.m
                               ? "伴侣"
                               : "船长") +
                             "。”</i>",
@@ -141586,7 +141655,7 @@
                     ),
                     output(
                       "\n\n她咯咯笑起来，尾巴在身后愉快地摆动着。<i>“听着，[pc.name]，如果你只是想让我 " +
-                        (penny.inventory.armor instanceof GB.m
+                        (penny.inventory.armor instanceof WB.m
                           ? "狠狠干"
                           : "同床共枕") +
                         " 陪你过夜，本来直接开口就好。”</i>",
@@ -141599,7 +141668,7 @@
                     ),
                     output(
                       "\n\n<i>“好吧， " +
-                        (penny.inventory.armor instanceof GB.m
+                        (penny.inventory.armor instanceof WB.m
                           ? "‘船长，’"
                           : "船长，") +
                         "”</i>她咯咯笑道。<i>“我会尽早报到履行职责……也会尽早满足伴侣的需要。”</i>她身后的尾巴朝你甩了一下，几乎带着责怪的意味。<i>“今晚可别把我独自丢下，听见了吗？”</i>",
@@ -145282,7 +145351,7 @@
               ? addButton(0, "下一个", function () {
                   return FB(!0);
                 })
-              : addButton(0, "下一个", Gz));
+              : addButton(0, "下一个", Wz));
         }
         (clearOutput(),
           author("Abe E. Seedy"),
@@ -145375,7 +145444,7 @@
                     "佩妮已经在这样做了。",
                   ),
               void 0 === flags.PENNY_HIDING_CUMSLUTTERY
-                ? addButton(2, "藏起来", Wz)
+                ? addButton(2, "藏起来", Gz)
                 : addDisabledButton(
                     2,
                     "藏起来",
@@ -145944,7 +146013,7 @@
               addButton(
                 2,
                 "隐藏癖好",
-                Wz,
+                Gz,
                 "隐藏癖好",
                 "让佩妮尽可能对别人隐瞒自己日益失控的精液骚货癖。",
               )));
@@ -146180,7 +146249,7 @@
           output(" 她显然很享受这份关注。"),
           output(
             "\n\n你轻咬佩妮的一只耳朵，想引起她的注意。结果她却闭上双眼，猛抬臀部抵住飞机杯入口，尽可能用力地把自己压进去。她的舌头滑出口外，睫毛不停颤动。兽性的低吼从喉间传出，与女性渴求的喘息交织在一起。既然她已经彻底沉溺于情欲，你索性享受手中那对奶子的分量，隔着" +
-              (penny.inventory.armor instanceof GB.m
+              (penny.inventory.armor instanceof WB.m
                 ? "她那件动漫T恤的薄薄布料"
                 : "裹布与胸罩") +
               "。布料很快变得碍事，于是你把手钻进遮盖之下，更牢地抓住目标。你找到的乳头带着细小颗粒般的绝妙质感；你开心地把玩它，又拉又捏，观察佩妮脸上淫荡面具如何随之改变。",
@@ -148604,7 +148673,7 @@
       function Nz() {
         clearMenu();
         var e = 0;
-        (addButton(e++, "交谈", Gz),
+        (addButton(e++, "交谈", Wz),
           addButton(e++, "性爱", Fz),
           drbadger.isImprisoned()
             ? addDisabledButton(
@@ -148767,7 +148836,7 @@
                             penny.pennyQuestSetup(),
                             kn.V.setFriendlyActors(pc, penny),
                             penny.lust(1e3));
-                          var t = [new WB.t(), new WB.t(), new WB.t()];
+                          var t = [new GB.t(), new GB.t(), new GB.t()];
                           function o() {
                             function e() {
                               function e() {
@@ -149562,7 +149631,7 @@
           ),
           output("\n\n（<b>佩妮·井上加入了你的船员队伍！</b>）"),
           penny.inventory.unequipItem(penny.inventory.armor),
-          penny.inventory.equipItem(new GB.m()),
+          penny.inventory.equipItem(new WB.m()),
           (flags.PENNY_CREW_ASKED = 4),
           (flags.PENNY_ONBOARD = 1),
           clearMenu(),
@@ -149920,7 +149989,7 @@
           clearMenu(),
           addButton(0, "下一个", Dz));
       }
-      function Wz() {
+      function Gz() {
         (clearOutput(),
           author("Abe E. Seedy"),
           penny.showAll(!0),
@@ -149960,7 +150029,7 @@
           clearMenu(),
           addButton(0, "下一个", Dz));
       }
-      function Gz() {
+      function Wz() {
         (clearOutput(),
           penny.showAll(),
           output("你告诉佩妮，今天只是想谈谈一些事情。"),
@@ -151204,7 +151273,7 @@
                 ? addButton(0, "下一个", function () {
                     return oE(!1);
                   })
-                : (addButton(0, "交谈", Gz), addButton(1, "性爱", Fz)),
+                : (addButton(0, "交谈", Wz), addButton(1, "性爱", Fz)),
               addButton(14, "返回", mainGameMenu)));
       }
       function Vz() {
@@ -155398,7 +155467,7 @@
             clearMenu(),
             addButton(0, "下一个", Mz));
         }),
-        (0, xa.V)(xa._.TalkToGirfriendPenny, Gz),
+        (0, xa.V)(xa._.TalkToGirfriendPenny, Wz),
         (window.approachGirlfriendPenny = Dz),
         (window.whatSheLookedLikeBFour = Kz),
         (window.whineToPennyCauseYerABitch = Uz),
@@ -158876,7 +158945,7 @@
             ? addButton(
                 4,
                 "被操",
-                WE,
+                GE,
                 "被操",
                 "皮帕会用她的硬光假阳具操你。",
               )
@@ -159148,7 +159217,7 @@
             return e([xE.$.NEVERMIND]);
           }));
       }
-      function WE() {
+      function GE() {
         var e;
         (clearOutput(),
           clearMenu(),
@@ -159318,7 +159387,7 @@
           (flags.PIPPA_FUCKED_BY = 1),
           addButton(0, "下一个", mainGameMenu));
       }
-      function GE(e) {
+      function WE(e) {
         clearMenu();
         for (
           var t = xE.$.NEVERMIND,
@@ -160421,7 +160490,7 @@
                     addButton(
                       0,
                       "被操",
-                      WE,
+                      GE,
                       "被操",
                       "皮帕会用她的硬光假阳具操你。",
                     ),
@@ -160488,7 +160557,7 @@
             }),
             DE()
               ? addButton(2, "给食物", function () {
-                  return GE(e);
+                  return WE(e);
                 })
               : addDisabledButton(
                   2,
@@ -161170,7 +161239,7 @@
                       2,
                       "给食物",
                       function () {
-                        return GE(e);
+                        return WE(e);
                       },
                       "给食物",
                       "你有可以给皮帕的食物",
@@ -168189,8 +168258,8 @@
         Lj,
         qj,
         _j,
-        Wj,
         Gj,
+        Wj,
         Dj,
         Rj,
         Kj,
@@ -168313,7 +168382,7 @@
                 "她希望在这里至少待上 3 天。",
               ),
           sam.trust() >= 25 && addButton(e++, "宠爱她", PC),
-          sam.trust() >= 25 && addButton(e++, "性爱", GC, "性爱", ""),
+          sam.trust() >= 25 && addButton(e++, "性爱", WC, "性爱", ""),
           addButton(14, "离开", mainGameMenu, "离开", ""));
       }
       function wC() {
@@ -168542,8 +168611,8 @@
         (pC(),
           output(
             textify(
-              Wj ||
-                (Wj = (0, m.Z)([
+              Gj ||
+                (Gj = (0, m.Z)([
                   "\n\t你请萨姆谈谈她的过去。\n\t\n\t[sam.trustRange 0 25 75\n\t\t|<i>“好吧，”</i>她语气平淡地咕哝。这个奥萨尔女孩交叉抱起覆着金色毛发的双臂，以出人意料的怨毒语气说道：<i>“我叫萨穆伦丝·泰拉索。我曾是黑色虚空的海盗。后来你害我被捕，在我坐牢时操了我，[sam.hasKids\n\t\t\t|把我的孩子从身边夺走，\n\t\t]然后又买下我，亲自把我囚禁起来。还有什么遗漏的吗？”</i>萨姆平常总是很温顺，你的问题却似乎真的激怒了她。\n\n\t\t[pc.nmh\n\t\t\t|你安抚地举起双手，告诉这个肤色黝黑的技术员，如果不愿意，她不必开口。\n\t\t\t|你安抚地举起双手，告诉这个肤色黝黑的技术员，如果不愿意，她不必开口。\n\t\t\t|你对萨姆的回答翻了个白眼，告诉她不想说话就闭上嘴。\n\t\t]\n\n\t\t<i>“我很乐意，”</i>她厉声说道，背过身去。\n\n\t\t好吧，这本可以进行得更顺利。看来你得先让萨姆更加信任自己，她才会敞开心扉。<b>你明天应该再和她谈谈，借此建立信任。</b>\n\t\t|<i>“好吧，我想我可以告诉你一点，”</i>她轻声说道，尾巴柔和地摆动。<i>“我的全名是萨穆伦丝·泰拉索，今年24岁，是独生女。我以前是个黑客。黑色虚空麾下有银河中最优秀的一批工程师，而我自己也逐渐小有名气。我主要替感兴趣的客户伪造身份、编写蠕虫程序。\n\n\t\t我不但很小就展现出黑客天赋，而且周围到处都是合适的攻击目标。奥萨尔各国政府和公司对网络防御根本一窍不通，他们的安全措施常常连物理隔离都没有。”</i>萨姆轻声笑了起来，笑声中却带着嘲讽。\n\n\t\t",
                   "好吧，刚才有很多内容你完全没听懂。你礼貌地点点头，希望她转而谈些别的。\n\n\t\t<i>“我是父亲在黑色虚空里养大的，他也是个黑客。他或许是海盗，但也是个相当不错的爸爸，而我特别黏他。被捕以前，我一直和他保持联系。现在我又有自己的电脑了，也许会主动找他，毕竟不必担心通信遭到追踪。”</i>谈到父亲时，萨姆显得比平常放松许多；她显然陷入怀旧，回忆着最美好的往事，脸上挂着灿烂笑容。但没过多久，惯常的忧郁又笼罩眉间，尾巴也不再欢快摆动。<i>“嗯...关于我的过去就这些。以后或许会再告诉你一些。”</i>\n\n\t\t萨姆总体上心情不错，你决定不再追问，感谢她分享自己的经历。\n\n\t\t<i>“不客气，[pc.name]，”</i>她勉强笑道。\n\t\t|听见你的问题，萨姆重重叹气，露出疲惫的神情。不过她还是尽职地振作起来，咕哝道：<i>“我想现在可以把一切都告诉你了。可该从哪里说起呢？”</i>\n\n\t\t萨姆若有所思地揉着前臂，随后选定话题。<i>“那就说我脸上的伤疤吧。它们都来自我的第一任男友，有些直接，有些间接。你看，他是个奥萨尔男人，对我的占有欲很强...强得不健康。他控制欲极强，我如今才明白那是情感虐待。有天晚上我想离开他，他伸手来抓我的头发。结果没抓到，反而用爪子在我脸上划出了很深的伤口。”</i>\n\n\t\t想到有人如此恶劣地对待萨姆，甚至真的伤害她，你感到无比震惊。看到你的反应，萨姆连忙进一步解释；她安抚地挥动覆着金色毛发的双手，急着说明，话都说得结结巴巴。\n\n\t\t<i>“不是你想的那样！他不是故意抓伤我的，但那还是把我吓坏了，怕得那晚没敢离开。从那以后，我太害怕他，连离开的念头都不敢再有。我始终没机会知道他以后是否真会变得更加暴力，因为仅仅几个月后，一群敌对海盗袭击了我们居住的基地。我和男友被堵在房间里，与其他人隔绝，他竟拿我当诱饵，试图独自逃跑。”</i>\n\n\t\t萨姆的语气此刻满是愤怒。<i>“他逃跑时被枪打死了；我一个人守不住房门，脸又被一个高大的特拉根臭婊子的剑砍伤。仅仅几秒后，基地里的其他黑色虚空成员赶到，救下了我。如果他留下来陪我守住房间，他就不会死，我也不会留下其他伤疤。当时我为他哀悼过，但如今年纪大了，才意识到他是个多么糟糕的人。死得他妈真好！”</i>萨姆愤怒地龇牙，激烈的情绪令你有些惊讶。<i>“我还经历过其他糟糕的恋情，甚至有个女孩假装爱我，只为了偷走我的代码。但我对他们的恨都比不上对他的恨。”</i>\n\n\t\t你安慰地拍了拍萨姆的手臂，告诉她过去那些恋人根本配不上她。\n\n\t\t她的怒火顿时消失，被悲伤取代。<i>“我没有好到需要别人配得上，”</i>她低声咕哝。这个奥萨尔人把尾巴弯到身前，紧张地抚摸片刻，整理着思绪。最终，她开始解释：<i>“其实我出生在加斯蒂戈斯。我母亲被捕时已经身怀六甲，抵达监狱不久便生下了我。那次怀孕对她很辛苦，而我是她唯一的幼崽。虽然她没有加入生育计划，但加斯蒂戈斯仍会对监狱里出生的所有孩子进行一些基础基因改造，除非孩子是生育计划的产物，而且自由身份的父母选择退出。我没有获得所有常规强化，不过他们提高了我的智力和其他几项能力，还从基因组里删除了‘潜在犯罪’特征，比如暴力倾向。”</i>\n\n\t\t你甚至不确定自己是否该对此感到惊讶。非自愿产前改造在大多数星区极为罕见，但发生在加斯蒂戈斯似乎又没那么意外。\n\n\t\t萨姆停下来深吸一口气。这个话题显然令她情绪激动，但她仍勉力讲述，目光转向地板，试图隐藏痛苦。<i>“那并不是免费服务。如果没人支付改造费用，加斯蒂戈斯会扣留所有接受这种改造的婴儿，直到他们按所属种族的标准成年。可我父亲的钱不够同时替母亲交保释金和支付我的基因改造费。爸爸真的很爱妈妈，但她说，如果他把我留在监狱里长大，就永远不会原谅他，所以他选择了我。父亲还没攒够钱赎出母亲，就有个有钱混蛋突然出现，把她买走了。此后我们再也没见过她。只有诸神知道她可能遭遇了多么可怕的事情。”</i>\n\n\t\t萨姆继续讲述时已经快要哭出来。<i>“我一直责怪自己害得妈妈就这样被卖掉。如果我没有出生，爸爸就不用把所有钱浪费在我身上，本可以救下她。就连为自己的才能骄傲都会让我愧疚。那些才能全来自爸爸不得不付钱购买的该死愚蠢基因改造，而那笔钱原本可以用来赎回他深爱的女人。他总说自己不后悔这个选择，可他还是<b>非常想念</b>妈妈。我让他们就这样分离，心里难受极了；仿佛自己只是爸爸的负担，不断提醒他原本能够拥有什么。”</i>\n\n\t\t萨姆可怜地抽泣起来，滚烫的泪水开始沿满是伤疤的脸流淌。<i>“我是个糟糕的女儿、胆小的海盗，也是个恶劣的人。妈妈在某处沦为奴隶都是我的错。我不想亲手伤害别人，所以连合格的黑色虚空成员都当不了，但我用黑客技术以许多其他方式伤害了太多人。我毁掉了几百人的生活，也许有几千人，包括自己父母的人生。我不知道怎样才能弥补这一切。”</i>这个奥萨尔人双手掩面，低声啜泣。\n\n\t\t[pc.nmh\n\t\t\t|你不假思索地\n\t\t\t|你不假思索地\n\t\t\t|尽管并非本意，她的话仍打动了你，于是你\n\t\t]伸手紧紧抱住萨姆，安抚地抚摸她的犬耳。她没有像平常那样绷紧，反而融化在你的怀抱中，双臂紧紧搂住你，把脸埋进你的[pc.heightRange 0 72\n\t\t\t|颈窝\n\t\t\t|[pc.chest]\n\t\t]。她靠着你颤抖，你能感觉到滚烫泪水，于是温柔地低声安慰。你告诉她，能如此妥善地应对自己的处境，已经证明她非常勇敢；与她相处这么久，你也知道她是个善良的人。才能来自基因工程，并不会让它们变得不真实，因为她依然付出了努力，才达到如今的水平。她父亲或许思念她的母亲，但拥有这样一个如此关心他幸福、也关心素未谋面母亲幸福的优秀女儿，他不可能不感到骄傲。\n\n\t\t渐渐地，萨姆平静下来，不再哭泣。尾巴开始缓慢摆动，耳朵也在你的抚摸下微微竖起。她抽泣片刻，贴着你重重叹息。随后，她略微后退，望着[pc.heightRange 0 72\n\t\t\t|下方\n\t\t\t|上方\n\t\t]的你，而你们仍紧紧相拥。<i>“谢谢你，[pc.name]。我不知道自己能不能原谅自己，但如果你真的相信那些话，对我而言意义重大。”</i>\n\n\t\t你将一根手指抵在萨姆唇上，告诉她以后不许再怀疑自己。\n\n\t\t她刚想找借口，<i>“可是我-”</i>，你便用亲吻堵住她的话，让[pc.lipsChaste]贴紧她精致的嘴唇，保护般托住她的脸颊。萨姆神魂颠倒，彻底沉浸在亲吻中，闭起蓝色眼睛；你将[pc.tongue]探入她口中，她也顺从地接纳。你们热烈地品尝彼此，直到萨姆贴着你的吻轻轻呻吟，金色尾巴在空气中摇摆出声。两人喘息着分开，脸颊既因深情也因欲望而涨红。\n\n\t\t<i>“哇，”</i>萨姆低声说道，<i>“或许我该更经常崩溃大哭...”</i>她为自己的玩笑勉强一笑。\n\n\t\t你开玩笑地摇摇手指，告诉她每次这么做，都可以期待同样的“惩罚”。萨姆红了脸，笑容却变得更加灿烂。你感谢这个前海盗愿意如此敞开心扉。\n\n\t\t<i>“不客气，[pc.name]。我...我很高兴遇见了你。”</i>\n\t]\n\t",
                 ])),
@@ -168563,8 +168632,8 @@
         (pC(),
           output(
             textify(
-              Gj ||
-                (Gj = (0, m.Z)([
+              Wj ||
+                (Wj = (0, m.Z)([
                   "\n\t[sam.inBed\n\t\t|你轻轻走近萨姆，告诉她不能再和你一起睡了。\n\t\t\n\t\t[sam.trustRange 50 75\n\t\t\t|<i>“好吧，[pc.name]，我明白。”</i>她的话带着一丝悲伤，但这个金发奥萨尔人似乎并不怪你。你离开房间时，她用手指攥着自己的尾巴。\n\t\t\t|她不满地哼了一声，却仍保持冷静。<i>“我真的很喜欢和你一起睡，不过既然你这么说，那我明白了。”</i>她原地动了动，看起来已经重新振作。<i>“反正我们还是会到处上床，对吧？”</i>她咯咯笑道。\n\t\t]\n\t\t|你问萨姆是否愿意开始和你一起睡。\n\t\t\n\t\t[sam.trustRange 50 75\n\t\t\t|<i>“我...觉得那应该会很不错，[pc.name]。从今晚开始，我会睡在你的舱房里。”</i>她的尾巴开始轻柔摆动。\n\t\t\t|<i>“我很乐意，[pc.name]！希望今晚能见到你。”</i>她身后的金色尾巴摇成一片模糊残影。\n\t\t]\n\t]\n\t",
                 ])),
             ),
@@ -168605,7 +168674,7 @@
           addButton(e++, "否", jC, "否", ""));
       }
       function EC() {
-        GC();
+        WC();
       }
       function jC() {
         (pC(),
@@ -168735,7 +168804,7 @@
           sam.trust() >= 50 && addButton(e++, "给她刷毛", qC, "给她刷毛", ""),
           sam.trust() >= 50 &&
             addButton(e++, "给她按摩", _C, "给她按摩", ""),
-          sam.trust() >= 75 && addButton(e++, "洗澡", WC, "洗澡", ""));
+          sam.trust() >= 75 && addButton(e++, "洗澡", GC, "洗澡", ""));
       }
       function LC() {
         (pC(),
@@ -168783,7 +168852,7 @@
         var e = 0;
         addButton(e++, "下一个", mainGameMenu, "下一个", "");
       }
-      function WC() {
+      function GC() {
         (pC(!0),
           output(
             textify(
@@ -168798,7 +168867,7 @@
         var e = 0;
         addButton(e++, "下一个", mainGameMenu, "下一个", "");
       }
-      function GC() {
+      function WC() {
         clearMenu();
         var e = 0;
         (addGatedButton(
@@ -169123,8 +169192,8 @@
         (window.samPamperPet = LC),
         (window.samPamperBrush = qC),
         (window.samPamperMassage = _C),
-        (window.samPamperShower = WC),
-        (window.samSexMenu = GC),
+        (window.samPamperShower = GC),
+        (window.samSexMenu = WC),
         (window.samSexCuffedCowgirl = DC),
         (window.samSexCuffedCowgirl2 = RC),
         (window.samSexCuffedCowgirl3 = KC),
@@ -169188,12 +169257,12 @@
         qO,
         _O = o(22315);
       if (f.vq) {
-        var WO = function () {
+        var GO = function () {
             var e =
               arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
             (clearAll(), slyv.header(e));
           },
-          GO = function () {
+          WO = function () {
             clearMenu();
             var e = 0;
             (addButton(e++, "外观", DO, "外观", ""),
@@ -169262,7 +169331,7 @@
               addButton(14, "离开", mainGameMenu, "离开", ""));
           },
           DO = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   nO ||
@@ -169272,11 +169341,11 @@
                 ),
               ),
               processTime(5),
-              GO(),
+              WO(),
               setButtonDisabled("Appearance"));
           },
           RO = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   aO ||
@@ -169304,10 +169373,10 @@
                 "",
                 "这个长鳞的荡妇还没调教到懂得给你应有的尊敬。",
               ),
-              addButton(14, "返回", GO, "返回", ""));
+              addButton(14, "返回", WO, "返回", ""));
           },
           FO = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   iO ||
@@ -169321,7 +169390,7 @@
               setButtonDisabled("You"));
           },
           UO = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   sO ||
@@ -169335,7 +169404,7 @@
               setButtonDisabled("Her"));
           },
           VO = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   rO ||
@@ -169349,7 +169418,7 @@
               setButtonDisabled("Dicks"));
           },
           ZO = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   uO ||
@@ -169363,7 +169432,7 @@
               addButton(0, "下一个", JO));
           },
           JO = function e() {
-            WO();
+            GO();
             var t = getInputText();
             removeInput();
             var o = window.isNameIllegal(t);
@@ -169387,7 +169456,7 @@
               setButtonDisabled("Title"));
           },
           QO = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   lO ||
@@ -169432,7 +169501,7 @@
               ));
           },
           $O = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   dO ||
@@ -169452,7 +169521,7 @@
               addButton(e++, "继续", tN, "继续", ""));
           },
           eN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   cO ||
@@ -169468,7 +169537,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           tN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   gO ||
@@ -169484,7 +169553,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           oN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   yO ||
@@ -169504,7 +169573,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           nN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   pO ||
@@ -169521,7 +169590,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           aN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   mO ||
@@ -169539,7 +169608,7 @@
           },
           iN = function () {
             if (!flags.SLYV_FIRST_PUNISH_TS) return dN();
-            (WO(),
+            (GO(),
               output(
                 textify(
                   fO ||
@@ -169575,7 +169644,7 @@
               ));
           },
           rN = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   wO ||
@@ -169591,7 +169660,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           uN = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   bO ||
@@ -169610,7 +169679,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           hN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   kO ||
@@ -169628,7 +169697,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           lN = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   vO ||
@@ -169646,7 +169715,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           dN = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   IO ||
@@ -169661,7 +169730,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           cN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   SO ||
@@ -169679,7 +169748,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           gN = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   AO ||
@@ -169736,7 +169805,7 @@
               ));
           },
           pN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   TO ||
@@ -169753,7 +169822,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           mN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   YO ||
@@ -169768,7 +169837,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           fN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   xO ||
@@ -169785,7 +169854,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           wN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   BO ||
@@ -169803,7 +169872,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           bN = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   zO ||
@@ -169850,7 +169919,7 @@
           },
           kN = function () {
             ((flags.SLYV_OUTFIT = 1),
-              WO(),
+              GO(),
               output(
                 textify(
                   EO ||
@@ -169860,11 +169929,11 @@
                 ),
               ),
               processTime(5),
-              GO());
+              WO());
           },
           vN = function () {
             ((flags.SLYV_OUTFIT = 2),
-              WO(),
+              GO(),
               output(
                 textify(
                   jO ||
@@ -169874,11 +169943,11 @@
                 ),
               ),
               processTime(5),
-              GO());
+              WO());
           },
           IN = function () {
             ((flags.SLYV_OUTFIT = 3),
-              WO(),
+              GO(),
               output(
                 textify(
                   CO ||
@@ -169893,10 +169962,10 @@
                 (slyv.inventory.armor = new ct.t()),
                 pc.inventory.removeItemByClass(ct.t)),
               (flags.SLYV_STEELE = 1),
-              GO());
+              WO());
           },
           SN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   NO ||
@@ -169919,7 +169988,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           AN = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   MO ||
@@ -169934,7 +170003,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           TN = function () {
-            (WO(!0),
+            (GO(!0),
               output(
                 textify(
                   HO ||
@@ -169951,7 +170020,7 @@
             return (addButton(e++, "下一个", mainGameMenu, "下一个", ""), !0);
           },
           YN = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   PO ||
@@ -169966,7 +170035,7 @@
             addButton(e++, "下一个", mainGameMenu, "下一个", "");
           },
           xN = function () {
-            (WO(),
+            (GO(),
               output(
                 textify(
                   LO ||
@@ -169988,7 +170057,7 @@
             pc.hasCock()
           )
             return cN();
-          (WO(),
+          (GO(),
             slyv.isSub()
               ? output(
                   textify(
@@ -170007,12 +170076,12 @@
                   ),
                 ),
             processTime(3),
-            GO());
+            WO());
         }),
           (window.slavebreakerSpanking = rN),
           (0, xa.V)(xa._.SlavebreakerNoFeedingEvent, function () {
             if (slyv.obedience() < 66 || flags.SLYV_FEED_DENIED) return TN();
-            (WO(),
+            (GO(),
               output(
                 textify(
                   OO ||
@@ -170072,8 +170141,8 @@
         LN = o(73268),
         qN = o(2828),
         _N = o(75318),
-        WN = o(47495),
-        GN = o(81881),
+        GN = o(47495),
+        WN = o(81881),
         DN = o(34819);
       function RN() {
         var e = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
@@ -177714,8 +177783,8 @@
               "谢卡评论道，<i>“要是值得一用的东西我就买。”</i>\n"),
             (shekka.keeperGreeting =
               "谢卡耸耸肩。<i>“好吧，那你想要什么？”</i>\n"));
-        var e = [qN.Q, _N.s, NN.N, WN.v, HN.Y, PN.H];
-        (pc.statusEffectv1("Backpack Upgrade") < 5 && e.push(GN.T),
+        var e = [qN.Q, _N.s, NN.N, GN.v, HN.Y, PN.H];
+        (pc.statusEffectv1("Backpack Upgrade") < 5 && e.push(WN.T),
           shekka.isCrew() && e.push(MN.Q),
           pc.level >= 7 && e.push(LN.i),
           synthSheathAvailable() &&
@@ -180652,7 +180721,7 @@
                         ? output("贴在你自己的胸口上。")
                         : output("抵在你那对大得多的乳房上。")),
                   output(
-                    "\n\n你从未和谢卡一同醒来过，但她此刻的欲望似乎最为强烈...毫无疑问，正适合来一点晨勃活动。一次格外深入的插入中，她挺直坐起，因快感大叫，同时用力压下臀部，力道足以让较弱的" +
+                    "\n\n你以前从没和谢卡一起醒来，但看来她清晨的欲望格外旺盛……这倒正适合来一场晨间性爱。一次特别深入的挺入后，她猛地坐直，愉悦地叫出声，臀部重重压下，力道足以撞伤寻常的 " +
                       pc.mf("男人", "女人") +
                       "。<i>“来吧[pc.name]，我需要这个！来啊！他妈把我灌满，把我的床弄得一团糟！”</i>",
                   ),
@@ -190729,8 +190798,8 @@
       o(98724);
       var qM,
         _M,
-        WM,
         GM,
+        WM,
         DM,
         RM,
         KM,
@@ -193297,8 +193366,8 @@
           author("Azthra"),
           output(
             textify(
-              WM ||
-                (WM = (0, m.Z)([
+              GM ||
+                (GM = (0, m.Z)([
                   "[pc.isBimbo|<i>“简直太好吃了，女主人！我真的还想要更多，我想让你的精液全都进到我的肚肚里！”</i>|<i>“太棒了，女主人！如果你愿意给我，我还想再要一些！”</i>]\n\n\t\t<i>“是吗？那好吧，[wulfe.pcname]，我们再做几个把戏，然后你就能得到一大份美味的奖励。”</i>\n\n\t\t[pc.isBimbo|<i>“好耶！”</i>|<i>“谢谢你，女主人！”</i>]\n\n\t\t[wulfe.name]满怀爱意地对你微笑，接着指向她脚边的地面。<i>“躺下。”</i>\n\n\t\t你迅速服从命令，脸朝下尽可能平贴着地面趴好。\n\n\t\t<i>“乖[pc.boyGirl]，现在翻过来。”</i>\n\n\t\t你翻身仰躺[pc.hasWings|（尽管挡路的[pc.wings]让这个动作有些困难）]，迎面便看见女主人闪着粉色光芒的双眼，与自己的距离还不到一英尺。她俯下身，深金色长发从脑后垂落，环绕着你的头，让你的感官中除了她的存在之外再无他物。你凝视着她那双令人看不透的粉色发光眼眸，心跳漏了一拍。<i>“女...女主人...”</i>你才说出这几个字，便被她打断。\n\n\t\t她坏笑着，用沙哑而近乎阴森的声音低语道：<i>“真是一只乖巧又</i>听话<i>的小宠物，”</i>同时慢慢俯下饱满的黑色嘴唇，在你额头正中重重一吻。<i>“现在，待着别动，”</i>她命令道，随后直起身向前走了几步；你眼前那张完美而女性化的脸庞，随即被她气势逼人地耸立着、足以摧残母狗的巨根所取代。\n\n\t\t<i>“好了，小母狗，准备好享用奖励了吗？”</i>\n\n\t\t<i>“准-准备好了，女主人。”</i>\n\n\t\t<i>“那就求我给你。”</i>\n\n\t\t<i>“求求你了，[wulfe.name]女主人，让我得到奖励吧！我想要，我...我</i>需要<i>它！把你美味的精种给我吧！求你了！”</i>\n\n\t\t<i>“非常好，[wulfe.pcname]。现在张嘴领取奖励吧，这是你应得的。”</i>\n\n\t\t你刚一张开[pc.lips]，[wulfe.name]便猛力一挺，将那根巨物一直捅进你的喉咙，直至根部，[pc.canDeepthroat|你没有任何呕吐反射，因此完全不受阻碍。|彻底越过了你的呕吐反射。]她硕大的睾丸重重撞上你的脸，[wulfe.name]一动不动，尽情品味着你喉咙的温暖。接着她把后臀压到你的[pc.face]上，合成阴囊贴合着你的脑袋，将你完全闷在下面。不论她的睾丸是用什么材料制成，柔韧程度都着实惊人。\n\n\t\t<i>“就是这样，宝贝，现在你最喜欢的玩具已经深深安置在它专属的小鸡巴暖套里了。随你怎么把玩。玩得越卖力，就能越早吃到奖励，”</i>她一边挑逗，一边打开振动器。\n\n\t\t[wulfe.name]的阴囊蒙住你的双眼，持续不断的白噪音则灌满双耳，她的振动几乎把你的脑子搅成浆糊；于是，其他感官成了你感知现实世界的焦点。你试着吸气，却发现两英尺长的肉棒占满了已经变成鸡巴套的喉咙，而覆盖其余脸部的阴囊又堵住了鼻孔，空气供应几乎完全断绝。不过，一股弥漫四周的刺鼻气味占据了你的思绪，那是发情信息素独有的味道。[var0|她到底为什么会闻起来像一头新德州公牛？]她的气味令人如此沉醉，再加上振动不断冲击你过度刺激的大脑，你几乎完全失去了组织连贯思绪的能力。你只是在女主人深喉调教带来的、令思维麻木的极乐之海中随波漂流。",
                 ])),
             ),
@@ -193320,8 +193389,8 @@
           author("Azthra"),
           output(
             textify(
-              GM ||
-                (GM = (0, m.Z)([
+              WM ||
+                (WM = (0, m.Z)([
                   "<i>“你喜欢我的香水吗，[pc.name]？我觉得在给你配种时，它或许能让体验更上一层楼。让你进入，那个，正确的状态。喂？你到底有没有在听？好吧，那也许这样能吸引你的注意！”</i>[wulfe.name]宣布道，随即把振动器的强度拧到最大。\n\n\t\t它立刻在你身上产生了效果。女主人宽阔而充满女人味的胯部压住你的双肩，你的[pc.arms]又被她强壮的双腿制住，因此你只能徒劳地抓挠地面；你的[pc.isHerm| 坚硬-如铁的[pc.cocksLight]和湿润-透底的[pc.pussiesLight]把汁液喷得到处都是，洒满你的腹部和大腿。|[pc.hasCock| 坚硬-如铁的[pc.cocksLight]射向空中，随即给你的[pc.belly]裹上一层自己的精液。|[pc.hasVagina| 湿润-透底的[pc.pussiesLight]喷出一摊[pc.girlCumNoun]，浸透你的[pc.thighs]和地板。| 屁眼徒劳地紧缩。]]]现在振动强度已经提升，你终于感觉到了一件之前根本无暇察觉的事：震动从食道深处一路辐射到腹腔核心。[wulfe.name]那根前端渐细的狗鸡巴已经伸进你的胃里！\n\n\t\t<i>“无视你的女主人，还自己爽起来了....啧，也许这条小母狗根本不配得到奖励。干脆让我用你这个洞满足自己好了！”</i>\n\n\t\t你已经被快感操得神志不清，又因缺-氧而昏昏沉沉，除了[wulfe.name]释放出的阵阵致衰信息素与强烈震动外，对其他一切都毫无知觉。就在你感觉意识即将滑入黑暗时，女主人开始从你脸上抬起身体，把树干般粗壮的鸡巴从你喉咙里抽出，也让你的脸脱离她硕大睾丸的包夹。\n\n\t\t空气，甜美又清新的空气。你深吸一口气，试图恢复神智，换来的却是女主人一次又狠又深的挺刺，再度把自己埋进你体内，随后她拖在后面的沉重阴囊啪地抽在你脸上。[wulfe.name]又一次抽出一半，紧接着便狠狠捅回最深处。没过多久，你就让呼吸配合上[wulfe.name]漫长而机械-精准的抽插节奏；然而你勉强吸到的那点空气，丝毫无法抵抗那令人脑-髓融化的麝香，以及咽喉遭到无情蹂躏所带来的臣服狂喜。\n\n\t\t[wulfe.name]每一次让脖颈-鼓起的挺刺，都会令你轻声呻吟；她剧烈振动的肉棒按摩着你急切肉鞘的每一寸。她缓缓将肉棒抽出你的喉咙，随后又一路捅回你的腹中，只短暂停顿片刻，好让自己的睾丸安放在你[pc.eyes]圆润的眼窝上。每当她让根部紧贴你的[pc.lips]时，都会把胯部扭向略有不同的方位，让硕大肉棒的尖端撑开你那惨遭蹂躏的食道与被贯穿的胃里先前未曾触及之处。\n\n\t\t<i>“感觉到了吗，宠物？这样呢？这边舒服吗？这里又怎么样？哦，反应还真剧烈。呵呵，你真淫荡，[wulfe.pcname]。”</i>[wulfe.name]咯咯笑着，继续在你的胃里四处探索。\n\n\t\t终于，在承受了近半小时的残暴颜面性交，而且[wulfe.name]还不知怎么忍住了、始终没有把你渴望的奖励赐给你之后，振动器停了下来。她从你饱-受使用的咽喉中抽出，后退一步，观察你半-清醒的状态。她给了你片刻时间恢复，随后才开口。\n\n\t\t<i>“好了，[wulfe.pcname]，我会再给你最后一次机会，让你赢得我答应过的奖励。当然，前提是你还想要？”</i>\n\n\t\t你大张的喉咙空荡得令人难受，除了同意[wulfe.name]说的一切之外，你什么都不想做。你只能嘶哑地挤出一句：<i>“是，女主人。”</i>\n\n\t\t<i>“最后一个把戏。你要是听话，就能得到奖励。要是不听话...那——个嘛...我还是会爱你，但你”</i>还是得下次再努力挣得奖励。现在，做只听话的小宠物，替我</i>装死<i>，她命令道，随后跨到你身上，强行将自己一路埋进你那顺从的喉咙。你再一次被她散发着香水味的臀部与翻腾的阴囊压住、闷住，肺部完全吸不到空气。\n\n\t\t你力气尽失，也根本提不起意志去考虑反抗[wulfe.name]肆意使用你的脸，只能软绵绵地躺在她身下，保存自己所剩无几的体力。\n\n\t\t<i>“你做得真棒，[pc.name]！保持 - 呃啊...就这样再坚持一小 - 嗯嗯嗯啊...会儿。”</i>\n\n\t\t突然，你嘴唇后方有什么东西开始膨胀，撑开你的下颌，迫使舌头平贴在口腔底部。[wulfe.name]用肉结锁住了你的脸，让鸡巴牢牢卡在你黏滑的喉咙里，宣告它也成了她私人配种孔穴之一。\n\n\t\t<i>“要射 - 嗯啊...！了，[wulfe.pcname]。呃嗯啊...你想要多少香甜的小精精 - 嗯唔...！- 都有！”</i>\n\n\t\t那根占据你全部思绪、原木般粗壮的附肢扩张开来，为即将淹没你体内的合成精液洪流让路，你的喉咙也随之进一步鼓起。第一股精液以积蓄已久的猛烈力道撞入体内，感觉几乎像是被银河系最柔软的枕头重-击腹部。要是你还有气可喘，这一下足以把气都打出去。然而，奔涌而来的黏稠液体只带给你稳定而舒适的暖意，从身体核心向外扩散；她无休无止地射精所产生的压力，迫使你的胃不断膨胀。\n\n\t\t<i>“就是这样...我可爱的小宠物...这些全都是给你的。想要多少就拿多少。我有的是，足够把你喂饱。”</i>\n\n\t\t[wulfe.name]小心翼翼地把双手放在你高高隆起的腹部，慢慢抚过你的[pc.skinFurScales]。腹中仿佛有蝴蝶翩翩飞舞，你悄无声息地颤抖起来。这就是爱的感觉吗，还是女主人那根前端渐细的龟头又在搔弄你的胃壁？不管是哪一种，这都是宛如天堂的极乐，你希望它永远不要结束。",
                 ])),
             ),
@@ -196715,8 +196784,8 @@
         LH,
         qH,
         _H,
-        WH,
         GH,
+        WH,
         DH,
         RH,
         KH,
@@ -196769,8 +196838,8 @@
         LP,
         qP,
         _P,
-        WP,
         GP,
+        WP,
         DP,
         RP,
         KP,
@@ -196928,8 +196997,8 @@
                             (IL(),
                               output(
                                 textify(
-                                  WH ||
-                                    (WH = (0, m.Z)([
+                                  GH ||
+                                    (GH = (0, m.Z)([
                                       "\n\t\t你提到自己最近读了很多爱情小说，努力讲述那些令自己为之兴奋的深刻角色和暖心情节时，这个奥萨尔姑娘立刻狠狠调侃了你一番。她笑着说爱情小说不过是给女孩看的色情作品...但随后又害羞地补充道，她以前或许也读过几本。既然话匣子已经打开，你们很快便一起咯咯笑着聊起最喜欢的系列。\n\t\t",
                                     ])),
                                 ),
@@ -196947,8 +197016,8 @@
                             (IL(),
                               output(
                                 textify(
-                                  GH ||
-                                    (GH = (0, m.Z)([
+                                  WH ||
+                                    (WH = (0, m.Z)([
                                       "\n\t\t你告诉希莉，自己最爱的是悬疑小说：谋杀、哥特式城堡，还有冷硬派侦探。她竖起一只耳朵，补充说自己看过几部老侦探电影，但这类书在她的母星从未流行起来。很快，你开始向她全面介绍这个类型，分享最喜欢的作者和其中最出色的作品。你说话时，她抓起数据板开始滑动屏幕，按照你的推荐记下书名，准备以后阅读。\n\t\t",
                                     ])),
                                 ),
@@ -199454,8 +199523,8 @@
             showBust(syri.bustString(), anno.bustString()),
             output(
               textify(
-                WP ||
-                  (WP = (0, m.Z)([
+                GP ||
+                  (GP = (0, m.Z)([
                     " \n\t<i>“嘿，[pc.name]！”</i>\n\t\n\t你才刚从人群中认出双胞胎，两名摇着-尾巴的奥萨尔便抱住你，分别在两边脸颊上亲了一口。到了现在，伸手挠耳朵、抚摸浓密鬃发几乎已经成为本能——哪怕这会让希莉脸红抱怨。 \n\t\n\t<i>“真不敢相信我被骗来干这个，”</i>她气呼呼地说。<i>“你明明说我们是出来吃披萨的。”</i>\n\t\n\t安诺翻了个白眼。<i>“我们确——实会吃，你这个大宝宝。不过首先，姐姐需要几件新衣服[anno.isHuskar\n\t\t|来配这副厉害的新身体\n\t]，而你[syri.isHellhound\n\t\t|也正好有同样的问题，大姑娘。所以别抱怨了。\n\t\t|要是我想带你去任何地方，你就不能每天都只穿同一件外套。\n\t]而且，这是塔弗罗斯最好的服装店，由我付钱。”</i>\n\t\n\t<i>“我倒不是在抱怨，”</i>希莉看了看安诺，又看向门上招牌，<i>“不过这里不是内衣店吗？”</i>\n\t\n\t<i>“嗯，是啊，但艾丽丝也接受普通衣物的定制订单。就像我说的，她是这片银河最优秀的裁缝。再说，别告诉我你不想穿点性感衣服给船长看看。 ",
                     "”</i>\n\t\n\t希莉双颊涨得通红，可尾巴摇得更快了。你凑近一些，轻轻将她推向安诺。<i>“好、好吧，行，我们去买些可爱的东西，再打扮一番。为了[pc.name]。”</i>\n\t\n\t<i>“真的！？哇，几乎毫无抵抗！是[pc.name]说服你的吗？”</i>\n\t\n\t<i>“怎么，我就不能只是... 因为能和你一起做点事而开心吗？来吧，我们去穿可爱的内裤、蹭屁股什么的。”</i>\n\t\n\t安诺举起双臂欢呼。<i>“他妈的出发吧，小妹！来吧，老板，你也一起！”</i>\n\t\n\t[pc.mf\n\t\t|你不确定自己穿为多娜家身材裁剪的裙子会不会好看。\n\t\t\n\t\t<i>“我能解决！不过要是你宁愿坐在试衣间里，告诉我们最喜欢什么颜色，也没问题。然后你就能让塔弗罗斯最火辣的宝贝们挽着你的胳膊去吃午餐。接着我们可以去枫和我最喜欢的俱乐部，然后——”</i>\n\t\t|你也要？操，太好了，免费衣服。\n\t\t\n\t\t<i>“等我收拾好我们，我们就会成为塔弗罗斯最火辣的宝贝！”</i>安诺笑着，一条胳膊搂住你和希莉的肩膀。<i>“也许吃完披萨后，我能说服你们俩去枫和我最喜欢的女同俱乐部，然后——”</i>\n\t]\n\t\n\t<i>“... 别得寸进尺，”</i>希莉厉声说道。<i>“我是说，呃，除非[pc.name]想去。那我当然愿意。”</i>\n\t\n\t安诺吐出舌头。<i>“现在我<b>知道</b>你是在奉承我了。不过我接受。好了，去买衣服，走吧。”</i>\n\t",
                   ])),
@@ -199477,8 +199546,8 @@
                   ),
                   output(
                     textify(
-                      GP ||
-                        (GP = (0, m.Z)([
+                      WP ||
+                        (WP = (0, m.Z)([
                           "\n\t\t你们三人走进去没多久，[flags.MET_ALICE|阿丽丝|一名只穿着紧身胸衣和内裤、丰满得惊人的欧维尔人便迎上来，自我介绍叫阿丽丝，并]领着你们前往后方的私人试衣间。\n\t\t\n\t\t<i>“真的不能让我说服你们直接试长袜和吊袜带吗？”</i>阿丽丝关上身后的门。<i>“我正好有东西能让你们小狗天生的手套和袜子格外醒目。”</i>\n\t\t\n\t\t<i>“<b>这次</b>不行，”</i>安诺说道。<i>“不过如果你有什么想法，我和枫也许晚些时候会再来...但现在！我和妹妹需要可爱又相配的衣服去夜店。至少也得让她能见人。”</i>\n\t\t\n\t\t安诺拉扯希莉破旧的大衣，换来一声恼怒嘶叫。\n\t\t\n\t\t阿丽丝打量希莉，咂了咂舌。<i>“噢，亲爱的。别担心，我还能挽救。”</i>\n\t\t\n\t\t<i>“嘿-嘿！”</i>\n\t\t\n\t\t<i>“那就选蓝色吧。它能配你的眼睛，也许还能让你感觉更自在，多娜小姐。好了，脱衣服，该量量那些性感曲线了。”</i>\n\t\t\n\t\t这一次，脸红的人反而是安诺。<i>“呃，我没在这里看到隔板。”</i>\n\t\t\n\t\t<i>“怎么了，白雪公主？”</i>希莉说道，目光在你和安诺之间游移。<i>“[anno.isHuskar\n\t\t\t|害怕露一点皮肤？或者就你而言，是露<b>很多</b>。\n\t\t\t|又不是我以前没看过！\n\t\t]”</i>\n\t\t\n\t\t你冲她咧嘴。乖女孩。\n\t\t\n\t\t安诺翻了个白眼。<i>“一直害羞的人是你。我只是觉得你至少想遮住腰带以下。我从没为自己的身体感到羞耻。”</i>\n\t\t\n\t\t为了强调观点，安诺开始拉开拉链，屁股正对希莉扭动着脱下裤子。你接过黑发女孩的大衣，和她一起看着雪白小狗若无其事地向你们裸露后臀。尾巴从腰带孔滑出，卷到背上，仿佛要把你们的目光直接引向漂亮的粉色裂缝。阿丽丝看起来毫不在意，已经取出测量工具...希莉却瞥你一眼、咬住嘴唇，双手拇指已勾进腰带——你能看见腰带正压在逐渐隆起的鼓包上方。\n\t\t\n\t\t现在轮到你决定希莉成败了。\n\t\t",
                         ])),
                     ),
@@ -200070,14 +200139,14 @@
             : output(
                 "[tika.isCrew|你转向金发护士机器人船员，以[pc.isAss|快速|轻柔]的挥手引起她的注意。蒂卡的蓝眼睛望向你，金色合成嘴唇送来一个飞吻——对医生而言，这样迎接自己的救命恩人兼最喜爱的病人颇为反常，却也十分暖心。|你在金发护士机器人敞开的门上轻敲几下，随后走进她的办公室。蒂卡认出自己的救命恩人兼最喜欢的病人，惊讶的表情化作迷人的微笑]。 \n\n\t<i>“你好，[pc.name]，我能为你做什么？”</i>",
               ),
-          WL());
+          GL());
       }
-      function WL() {
+      function GL() {
         var e = InShipInterior(),
           t = InRoomWithFlag(Ba.tb.CREW);
         clearMenu();
         var o = 0;
-        (addButton(o++, "外观", GL),
+        (addButton(o++, "外观", WL),
           addButton(o++, "交谈", DL),
           (o = window.tikaMenu(o, HL)),
           addButton(o++, "拥抱", RL),
@@ -200097,7 +200166,7 @@
             ? addButton(14, "返回", PL)
             : addButton(14, "离开", UL, "离开", "结束这次诊疗。"));
       }
-      function GL() {
+      function WL() {
         (ML(),
           output(
             "蒂卡身高约六英尺四英寸，无论基座展开还是收起，她都保持着这个高度。她的身体虽是人造的，却颇具人形，而且十分赏心悦目：一头金色波波短发、水蓝色眼睛、小巧的鼻子，以及丰满的金色嘴唇。一顶带有红色蛇杖标志的可爱黑色贝雷帽，加上刻字颈环，清楚表明了她的指定职能，也让人一眼看出是谁制造了这张迷人的脸。她还有一条灵活的长舌头 - 随时进行深入检查的完美工具。\n\n纤细醒目的曲线勾勒出她的人造身体 - 一件至少小了两码的斯蒂尔科技定制连衣裙更突出了这些特征。黑金乳胶[tika.bigBoobs|根本包不住她西瓜般巨大的乳房和不断渗乳的深褐色乳头，却|很好地衬托出她圆润的C罩杯乳房与深褐色乳头，同时]为她平坦的腰腹提供了相当程度的遮掩。合成皮肤让她看起来几乎像一尊关节人偶；一位由手工打造、亲切友善且令人安心的纯洁天使医生。臀部以下，她的身体融入基座，但这不妨碍她拥有柔软如枕的大腿，供你需要柔软之处枕头时躺靠。",
@@ -200487,7 +200556,7 @@
           addButton(0, "下一个", HL ? PL : _L));
       }
       ((window.tikaEncounterPost14 = _L),
-        (window.tikaCrewMenu = WL),
+        (window.tikaCrewMenu = GL),
         (window.tankityTankityTika = FL),
         (window.approachTikaItem = function () {
           ((HL = !0),
@@ -200498,7 +200567,7 @@
             output(
               "\n\n<i>“好的，[pc.name]，我能为你做些什么？”</i>蒂卡站在你面前，等候你的要求。",
             ),
-            WL());
+            GL());
         }));
       var JL = 7e3;
       function QL() {
@@ -204300,4 +204369,4 @@
     },
   },
 ]);
-//# sourceMappingURL=content_follower.bf515715.js.map
+//# sourceMappingURL=content_follower.09942c79.js.map
