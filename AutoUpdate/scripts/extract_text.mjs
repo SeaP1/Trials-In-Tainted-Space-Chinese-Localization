@@ -4,7 +4,14 @@ import { fileURLToPath } from 'node:url';
 import { APP, EXTRACTED, parseJs, sha1, writeJson, option, rowUnits } from './pipeline.mjs';
 
 // Read the user's already formatted sources verbatim. No formatter or game code is executed.
-const displayProperties = new Set(['short', 'long', 'longName', 'fullName', 'description', 'descriptionm', 'desc', 'tooltip', 'title', 'text', 'label', 'message', 'locationName', 'roomName', 'caption', 'buttonName', 'menuName', 'plural', 'a', 'article', 'displayName', 'storageName', 'attackNoun', 'innerHTML', 'unlockedDescription', 'lockedDescription', 'perkDescription', 'customDodge', 'customBlock', 'ttH', 'ttB', 'ttBody', 'TooltipBody', 'subject', 'body', 'content', 'dttB', 'ttb', 'toolty', 'lookCloserTxt', 'OnTakeDamageOutput', 'keeperBuy', 'keeperSell', 'keeperGreeting', 'output', 'btnTTB', 'btnTB', 'footer', 'msg', 'poor', 'good', 'ownd', 'drinkMe', 'panty', 'tb', 'action', 'set', 'tt', 'from', 'data-body', '__html', 'req', 'th', 'menuButton', 'dataButton', 'quickSaveButton', 'statsButton', 'mailsButton', 'perksButton', 'levelUpButton', 'appearanceButton', 'buttonPageNext', 'buttonPagePrev', 'bufferPageNext', 'bufferPagePrev', 'U.Top Off', 'Shield Off', 'U.Wear Off', 'Melee Off', 'Armor Off', 'Ranged Off', 'Acc. Off']);
+const displayProperties = new Set(['short', 'long', 'longName', 'fullName', 'description', 'descriptionm', 'desc', 'tooltip', 'title', 'text', 'label', 'message', 'statusText', 'locationName', 'roomName', 'caption', 'buttonName', 'menuName', 'plural', 'a', 'article', 'displayName', 'storageName', 'attackNoun', 'innerHTML', 'unlockedDescription', 'lockedDescription', 'perkDescription', 'customDodge', 'customBlock', 'ttH', 'ttB', 'ttBody', 'TooltipBody', 'subject', 'body', 'content', 'dttB', 'ttb', 'toolty', 'lookCloserTxt', 'OnTakeDamageOutput', 'keeperBuy', 'keeperSell', 'keeperGreeting', 'output', 'btnTTB', 'btnTB', 'footer', 'msg', 'poor', 'good', 'ownd', 'drinkMe', 'panty', 'tb', 'action', 'set', 'tt', 'from', 'data-body', '__html', 'req', 'th', 'menuButton', 'dataButton', 'quickSaveButton', 'statsButton', 'mailsButton', 'perksButton', 'levelUpButton', 'appearanceButton', 'buttonPageNext', 'buttonPagePrev', 'bufferPageNext', 'bufferPagePrev', 'U.Top Off', 'Shield Off', 'U.Wear Off', 'Melee Off', 'Armor Off', 'Ranged Off', 'Acc. Off']);
+// These values are shown to the player, but the game also serializes or
+// compares them as internal identifiers. Keep extracting their translations,
+// while letting the apply step preserve the English JavaScript value and map
+// it only at display boundaries. Object-literal `short` labels remain ordinary
+// UI text; mutable `assignment.short` is the stateful character/ship field.
+const internalDisplayAssignmentProperties = new Set(['short', 'longName', 'storageName', 'attackNoun', 'locationName']);
+const internalDisplayObjectProperties = new Set(['longName', 'storageName', 'attackNoun', 'locationName']);
 const reviewProperties = new Set(['name']);
 const proseCalls = new Set(['output', 'outputB', 'outputText', 'combatOutput', 'combatAppend', 'textify', 'blockHeader', 'parseText', 'ParseText', 'AddLogEvent', 'ExtendLogEvent', 'addTooltip', 'setTooltip', 'setDescription', 'showText', 'setText']);
 const diagnosticCalls = new Set(['Error', 'TypeError', 'ReferenceError', 'Zb', '$v']);
@@ -89,10 +96,21 @@ function classify(node, stack) {
       const name = nameOf(p.callee), arg = p.arguments.indexOf(child);
       if (name === 'concat' && p.callee.type === 'MemberExpression') { child = p; continue; }
       if (arg < 0) return ['code', 'callee'];
+      // `hp` and `lust` are data keys when passed to a small internal stat renderer.
+      // They can be nested inside React.createElement, but must not inherit its visible-text context.
+      if (arg === 0 && p.callee.type === 'Identifier' && p.arguments.length >= 2 && /^(?:hp|lust)$/.test(String(node.value))) {
+        return ['code', `${name}[${arg}]`];
+      }
       if (isNonTextCallArgument(name, arg)) return ['code', `${name}[${arg}]`];
       if (diagnosticCalls.has(name)) return ['code', `${name}[${arg}]`];
       if (nonTextCalls.has(name)) return ['code', `${name}[${arg}]`];
-      if (textHelperCalls.has(name)) return ['ui_text', `${name}[${arg}]`];
+      // A bare `li(...)` can be a scene router in minified content code (for
+      // example Una's `li("one")` branches), while member calls such as
+      // `markup.li(...)` are the actual list/text helper. Do not translate a
+      // bare router argument as visible UI text.
+      if (textHelperCalls.has(name) && !(name === 'li' && p.callee.type === 'Identifier')) {
+        return ['ui_text', `${name}[${arg}]`];
+      }
       if (proseCalls.has(name) && (arg === 0 || name === 'textify')) return ['dialogue', `${name}[${arg}]`];
       if (name === 'showName' && arg <= 1) return ['speaker', `${name}[${arg}]`];
       if (name === 'addButton' && [1, 3, 4, 5].includes(arg)) return ['button_or_tooltip', `${name}[${arg}]`];
@@ -125,12 +143,12 @@ function classify(node, stack) {
     }
     if (p.type === 'AssignmentExpression' && p.right === child && p.left.type === 'MemberExpression') {
       const prop = nameOf(p.left);
-      return [displayProperties.has(prop) ? 'property_text' : reviewProperties.has(prop) ? 'review' : 'code', `assignment.${prop}`];
+      return [internalDisplayAssignmentProperties.has(prop) ? 'internal_display' : displayProperties.has(prop) ? 'property_text' : reviewProperties.has(prop) ? 'review' : 'code', `assignment.${prop}`];
     }
     if (p.type === 'Property') {
       if (p.key === child || p.computed || p.method) return ['code', 'object_key'];
       const prop = nameOf(p.key);
-      return [displayProperties.has(prop) ? 'property_text' : reviewProperties.has(prop) ? 'review' : 'code', `property.${prop}`];
+      return [internalDisplayObjectProperties.has(prop) ? 'internal_display' : displayProperties.has(prop) ? 'property_text' : reviewProperties.has(prop) ? 'review' : 'code', `property.${prop}`];
     }
     return ['code', fallbackContext || p.type];
   }

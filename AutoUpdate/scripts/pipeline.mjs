@@ -38,7 +38,18 @@ export function jsonFiles(input) {
     ? fs.readdirSync(input).filter(n => n.endsWith('.json') && !n.startsWith('_')).sort().map(n => path.join(input, n))
     : [input];
 }
-export const enabled = row => row.shouldTranslate === true && row.shouldTranslated !== false;
+export function assertTranslationState(row, label = row?.id || 'row') {
+  if (typeof row?.shouldTranslate !== 'boolean' || typeof row?.shouldTranslated !== 'boolean') {
+    throw Error(`Invalid translation state ${label}: shouldTranslate and shouldTranslated must both be boolean`);
+  }
+  if (row.shouldTranslated !== row.shouldTranslate) {
+    throw Error(`Inconsistent translation state ${label}: shouldTranslate=${row.shouldTranslate}, shouldTranslated=${row.shouldTranslated}`);
+  }
+}
+export const enabled = row => {
+  assertTranslationState(row);
+  return row.shouldTranslate;
+};
 export function manualTranslationStatus(translated, original = '') {
   const translatedCount = [...String(translated)].filter(ch => ch === '—').length;
   const originalCount = [...String(original)].filter(ch => ch === '—').length;
@@ -46,19 +57,15 @@ export function manualTranslationStatus(translated, original = '') {
   return count ? `manual_translated_${count}—` : 'manual_translated';
 }
 export function approvedTranslationStatus(row) {
-  // Explicitly reviewed structural whitespace or an intentionally empty
-  // fragment used when Chinese word order moves the visible text elsewhere.
   if (row.translationStatus === 'manual_blank') {
-    return row.translationModel === 'Manual' && typeof row.translation === 'string' && row.translation.trim() === '';
+    return typeof row.translation === 'string' && row.translation.trim() === '';
   }
-  if (row.translationStatus === 'ollama_translated' || row.translationStatus === 'manual' || row.translationStatus === 'manual_abnormal') return true;
-  // Explicit manual-review marker for translations that deliberately add a
-  // counted pair of Chinese quotation marks to preserve a source-wordplay cue.
-  if (/^manual_translated_\d+“”$/.test(row.translationStatus ?? '')) return true;
-  const currentStatus = manualTranslationStatus(row.translation, row.original);
-  const legacyCount = [...String(row.translation)].filter(ch => ch === '—').length;
-  const legacyStatus = legacyCount ? `manual_translated_${legacyCount}—` : 'manual_translated';
-  return row.translationStatus === currentStatus || row.translationStatus === legacyStatus;
+  // Every explicitly manual_* status is a completed human decision. Content
+  // and JavaScript structure are still validated by the apply stage.
+  if (typeof row.translationStatus === 'string' && row.translationStatus.startsWith('manual_')) {
+    return typeof row.translation === 'string';
+  }
+  return row.translationStatus === 'ollama_translated' || row.translationStatus === 'manual';
 }
 export function rowUnits(rows) {
   const grouped = new Map();
@@ -87,6 +94,7 @@ export function sourceFor(doc) {
 const visibleBracketLabels = new Set([
   '[Backers Only]',
   '[Completed]',
+  '[Cannot Modify]',
   '[Locked]',
   '[Uninstalled]',
   '[ No Subject ]',

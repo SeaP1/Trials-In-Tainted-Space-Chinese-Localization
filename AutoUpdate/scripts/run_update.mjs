@@ -136,6 +136,7 @@ function installDirectory(sourceDir, destinationDir, report) {
 function verifyInstalledToolchain(translatorRoot) {
   const required = [
     'apply_translations_to_app.mjs',
+    'cn_runtime_helpers.mjs',
     'pipeline.mjs',
   ];
   const checked = [];
@@ -150,7 +151,7 @@ function verifyInstalledToolchain(translatorRoot) {
   if (!applySource.includes('/^main\\.[\\da-f]+\\.js$/i.test(file)')) {
     throw new Error('Installed apply script still contains a version-specific main bundle check');
   }
-  for (const name of ['glossary_en_zh.json', 'mapping_en_zh.json', 'mapping_struction_en_zh.json']) {
+  for (const name of ['glossary_en_zh.json', 'mapping_en_zh.json', 'mapping_struction_en_zh.json', 'mapping_cnfunction.json']) {
     if (!fs.existsSync(path.join(translatorRoot, 'glossary', name))) {
       throw new Error(`Installed translator glossary is incomplete: ${name} is missing`);
     }
@@ -173,9 +174,10 @@ function installTranslatorToolchain(oldRoot, newRoot) {
       report,
     );
   }
-  // The updater owns the version-independent apply/pipeline pair. Do not copy
+  // The updater owns the version-independent Apply runtime modules. Do not copy
   // an older game's bundle-specific runtime anchors into the new version.
   installOneFile(path.join(scriptDir, 'apply_translations_to_app.mjs'), path.join(newTranslator, 'apply_translations_to_app.mjs'), report);
+  installOneFile(path.join(scriptDir, 'cn_runtime_helpers.mjs'), path.join(newTranslator, 'cn_runtime_helpers.mjs'), report);
   installOneFile(path.join(scriptDir, 'pipeline.mjs'), path.join(newTranslator, 'pipeline.mjs'), report);
   // Install the updater's metadata-free runtime copy. The old game's full
   // glossary remains the editable source and is never modified.
@@ -221,7 +223,7 @@ try {
     throw new Error(`Old game translated_json contains no translation JSON: ${baselineDir}`);
   }
   const oldVersion = versionOf(oldRoot), newVersion = versionOf(newRoot);
-  const overridePath = path.join(bundleRoot, 'manual_migration_overrides.json');
+  const overridePath = path.join(scriptDir, 'manual_migration_overrides.json');
   const manualOverrideArgs = fs.existsSync(overridePath)
     ? ['--manual-overrides', overridePath]
     : [];
@@ -256,6 +258,7 @@ try {
     ...(has('--resume') ? ['--overwrite'] : []),
   ]);
   runScript('verify_migration.mjs', ['--new-root', newRoot, '--baseline-dir', baselineDir]);
+  runScript('audit_unmigrated_translations.mjs', ['--new-root', newRoot, '--baseline-dir', baselineDir]);
   console.log(`\nMigration completed. Reports: ${path.join(translatorRoot, 'reports')}`);
 } catch (error) {
   console.error(error.stack || error);

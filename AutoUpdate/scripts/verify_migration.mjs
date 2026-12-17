@@ -23,8 +23,10 @@ let inheritedRows = 0;
 let newRows = 0;
 let inheritedTranslations = 0;
 let stateOverrides = 0;
+let normalizedLegacyMirrors = 0;
 let synchronizedStateFields = 0;
 let pendingTrue = 0;
+let manuallyCompletedNewRows = 0;
 
 for (const name of extractedNames) {
   const extracted = readJson(path.join(extractedDir, name));
@@ -47,20 +49,37 @@ for (const name of extractedNames) {
       }
       if (Object.hasOwn(right, field)) synchronizedStateFields += 1;
     }
+    for (const [label, row] of [['extracted', left], ['translated', right]]) {
+      if (typeof row.shouldTranslate !== 'boolean' || typeof row.shouldTranslated !== 'boolean') {
+        throw new Error(`${name}:${i}: ${label} translation state must be boolean`);
+      }
+      if (row.shouldTranslated !== row.shouldTranslate) {
+        throw new Error(`${name}:${i}: ${label} translation state is not synchronized`);
+      }
+    }
     if (right.migrationMatch) {
       inheritedRows += 1;
       if (typeof right.translation === 'string' && right.translation.trim()) inheritedTranslations += 1;
       const oldRow = oldById.get(right.previousId);
       if (!oldRow) throw new Error(`${name}:${i}: inherited source row was not found`);
       for (const [field, value] of Object.entries(oldRow)) {
-        if (protectedFieldSet.has(field)) continue;
-        if (JSON.stringify(value) !== JSON.stringify(right[field])) throw new Error(`${name}:${i}: inherited field changed: ${field}`);
+        if (protectedFieldSet.has(field) || field === 'previousId' || field === 'migrationMatch') continue;
+        const expected = field === 'shouldTranslated' ? oldRow.shouldTranslate : value;
+        if (JSON.stringify(expected) !== JSON.stringify(right[field])) throw new Error(`${name}:${i}: inherited field changed: ${field}`);
       }
+      if (oldRow.shouldTranslated !== oldRow.shouldTranslate) normalizedLegacyMirrors += 1;
       if (Boolean(oldRow.shouldTranslate) !== Boolean(right.shouldTranslate)) stateOverrides += 1;
     }
     else {
       newRows += 1;
-      if (right.translation !== '') throw new Error(`${name}:${i}: new/unmatched row unexpectedly has a translation`);
+      if (right.translation !== '') {
+        // After migration, a reviewer may split an old translation across
+        // newly extracted pieces. Keep the provenance explicit on those rows.
+        if (!right.shouldTranslate || !String(right.translationStatus || '').startsWith('manual_') || right.translationModel !== 'Manual') {
+          throw new Error(`${name}:${i}: new/unmatched translation lacks manual review metadata`);
+        }
+        manuallyCompletedNewRows += 1;
+      }
     }
     if (right.shouldTranslate === true && !(typeof right.translation === 'string' && right.translation.trim())) pendingTrue += 1;
   }
@@ -68,6 +87,6 @@ for (const name of extractedNames) {
   files.push({ file: name, rows: translated.rows.length, inherited: translated.rows.filter(row => row.migrationMatch).length });
 }
 
-const report = { verifiedAt: new Date().toISOString(), allChecksPassed: true, files: files.length, totalRows, inheritedRows, inheritedTranslations, newRows, stateOverrides, synchronizedStateFields, pendingTrue, details: files };
+const report = { verifiedAt: new Date().toISOString(), allChecksPassed: true, files: files.length, totalRows, inheritedRows, inheritedTranslations, newRows, manuallyCompletedNewRows, stateOverrides, normalizedLegacyMirrors, synchronizedStateFields, pendingTrue, details: files };
 writeJson(path.join(translatorRoot, 'reports', 'verification.json'), report);
 console.log(JSON.stringify(report, null, 2));

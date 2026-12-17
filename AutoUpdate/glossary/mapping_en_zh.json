@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
   "Characters": {},
-  "Locations": {},
+  "Locations": {
+    "Room Display Names": [
+      {
+        "original": "Fragrant Jungle",
+        "translation": "芬芳丛林",
+        "matchMode": "exact"
+      }
+    ]
+  },
   "Items": {},
   "Game & Engine Mechanics": {
     "Runtime Display Mapping": {
@@ -2849,11 +2857,6 @@
           "matchMode": "phrase"
         },
         {
-          "original": "soaked wyrm-cunt",
-          "translation": "湿透的龙穴",
-          "matchMode": "phrase"
-        },
-        {
           "original": "your humanoid waist",
           "translation": "你的人形腰部",
           "matchMode": "phrase"
@@ -2861,21 +2864,6 @@
         {
           "original": "Overall, your visage has",
           "translation": "总体而言，你的面容呈现出",
-          "matchMode": "beforeChinese"
-        },
-        {
-          "original": "Your slim middle",
-          "translation": "你纤细的腰腹",
-          "matchMode": "beforeChinese"
-        },
-        {
-          "original": "your ample",
-          "translation": "你宽阔的",
-          "matchMode": "beforeChinese"
-        },
-        {
-          "original": "your hefty",
-          "translation": "你粗壮的",
           "matchMode": "beforeChinese"
         },
         {
@@ -2927,11 +2915,6 @@
           "original": "scrotum",
           "translation": "阴囊",
           "matchMode": "component"
-        },
-        {
-          "original": "a pair of large gonads",
-          "translation": "一对硕大的性腺",
-          "matchMode": "phrase"
         },
         {
           "original": "prick",
@@ -4209,6 +4192,66 @@
           "original": "Credits",
           "translation": "信用点",
           "matchMode": "codexPhrase"
+        },
+        {
+          "original": "Modules",
+          "translation": "模块",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Weapons",
+          "translation": "武器",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Gadgets",
+          "translation": "装置",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Current Location",
+          "translation": "当前位置",
+          "matchMode": "codexExact"
+        },
+        {
+          "original": "It is possible to sleep here.",
+          "translation": "可以在此睡觉。",
+          "matchMode": "codexExact"
+        },
+        {
+          "original": "Advancement",
+          "translation": "成长",
+          "matchMode": "codexExact"
+        },
+        {
+          "original": "Times Bribed",
+          "translation": "贿赂次数",
+          "matchMode": "codexExact"
+        },
+        {
+          "original": "Times He Ate You Out",
+          "translation": "他为你舔阴的次数",
+          "matchMode": "codexExact"
+        },
+        {
+          "original": "Times Rode Him Vaginally",
+          "translation": "阴道骑乘他的次数",
+          "matchMode": "codexExact"
+        },
+        {
+          "original": "Kalas",
+          "translation": "卡拉斯",
+          "matchMode": "codexExact"
+        },
+        {
+          "original": "Captain’s Quarters",
+          "translation": "船长室",
+          "matchMode": "codexExact"
+        },
+        {
+          "original": "Captain's Quarters",
+          "translation": "船长室",
+          "matchMode": "codexExact"
         }
       ],
       "Encounter Log Display": [
@@ -5125,6 +5168,89 @@
         {
           "original": "Gryvain Jigglers",
           "translation": "格里文摇摇冻",
+          "matchMode": "exact"
+        }
+      ],
+      "Navigation And Core UI": [
+        {
+          "original": "Toggle Navigation Controls",
+          "translation": "切换导航控制",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Collapse Map",
+          "translation": "收起地图",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Full Map",
+          "translation": "完整地图",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Expand Map",
+          "translation": "展开地图",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Show Map",
+          "translation": "显示地图",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Move North",
+          "translation": "向北移动",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Move South",
+          "translation": "向南移动",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Move West",
+          "translation": "向西移动",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Move East",
+          "translation": "向东移动",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Hide the navigation control buttons.",
+          "translation": "隐藏导航控制按钮。",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Show the navigation control buttons.",
+          "translation": "显示导航控制按钮。",
+          "matchMode": "exact"
+        }
+      ],
+      "Dynamic Body And UI Additions": [
+        {
+          "original": "Use Nozzle",
+          "translation": "使用喷头",
+          "matchMode": "exact"
+        },
+        {
+          "original": "Aphro Gas",
+          "translation": "催情气体",
+          "matchMode": "exact"
+        }
+      ],
+      "Dynamic NPC Display": [
+        {
+          "original": "TamaniCorp Employee",
+          "translation": "塔玛妮公司员工",
+          "matchMode": "exact"
+        }
+      ],
+      "Quest Display Names": [
+        {
+          "original": "The Masque",
+          "translation": "假面舞会",
           "matchMode": "exact"
         }
       ]

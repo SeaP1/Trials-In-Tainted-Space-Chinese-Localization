@@ -128,6 +128,17 @@ function groupIndices(units) {
   return groups;
 }
 
+function synchronizeTranslationState(row, label) {
+  if (typeof row.shouldTranslate !== 'boolean') {
+    throw new Error(`${label}: shouldTranslate must be boolean`);
+  }
+  // shouldTranslate is the classification decision. shouldTranslated is kept
+  // as a schema-compatible mirror; translationStatus carries completion and
+  // publication approval semantics.
+  row.shouldTranslated = row.shouldTranslate;
+  return row;
+}
+
 function inheritRow(fresh, old, migrationMatch) {
   const result = { ...fresh };
   for (const [field, value] of Object.entries(old)) {
@@ -135,7 +146,7 @@ function inheritRow(fresh, old, migrationMatch) {
   }
   result.previousId = old.id;
   result.migrationMatch = migrationMatch;
-  return result;
+  return synchronizeTranslationState(result, `Inherited row ${old.id}`);
 }
 
 function syncClassification(fresh, translated) {
@@ -144,7 +155,7 @@ function syncClassification(fresh, translated) {
     if (Object.hasOwn(translated, field)) result[field] = translated[field];
     else delete result[field];
   }
-  return result;
+  return synchronizeTranslationState(result, `Extracted row ${fresh.id}`);
 }
 
 function matchUnits(oldUnits, newUnits, oldSource, newSource, module) {
